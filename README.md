@@ -1,5 +1,7 @@
 # UGC Validation Research
 
+[Allowed and blocked instance classes by asset type](INSTANCE_CLASSES.md) · [Studio attachment rules](instance_rules.json)
+
 Research into Roblox Studio's UGC validation pipeline, combining the validation modules shipped with Studio and focused native decompilation in IDA Professional 9.5.
 
 ## Findings and evidence

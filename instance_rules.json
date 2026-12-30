@@ -1,0 +1,242 @@
+{
+  "build": "0.751.0.7511608",
+  "layeredIds": [
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    76,
+    77
+  ],
+  "rules": {
+    "Torso": {
+      "parts": {
+        "LowerTorso": [
+          "LeftHipRigAttachment",
+          "RightHipRigAttachment",
+          "RootRigAttachment",
+          "WaistBackAttachment",
+          "WaistCenterAttachment",
+          "WaistFrontAttachment",
+          "WaistRigAttachment"
+        ],
+        "UpperTorso": [
+          "BodyBackAttachment",
+          "BodyFrontAttachment",
+          "LeftCollarAttachment",
+          "LeftShoulderRigAttachment",
+          "NeckAttachment",
+          "NeckRigAttachment",
+          "RightCollarAttachment",
+          "RightShoulderRigAttachment",
+          "WaistRigAttachment"
+        ]
+      }
+    },
+    "ShortsAccessory": {
+      "rigid": false,
+      "names": [
+        "WaistCenterAttachment"
+      ]
+    },
+    "EyelashAccessory": {
+      "rigid": false,
+      "names": [
+        "FaceCenterAttachment",
+        "FaceFrontAttachment"
+      ]
+    },
+    "LeftShoeAccessory": {
+      "rigid": false,
+      "names": [
+        "LeftFootAttachment"
+      ]
+    },
+    "FaceAccessory": {
+      "rigid": true,
+      "names": [
+        "FaceCenterAttachment",
+        "FaceFrontAttachment"
+      ]
+    },
+    "RightArm": {
+      "parts": {
+        "RightHand": [
+          "RightGripAttachment",
+          "RightWristRigAttachment"
+        ],
+        "RightUpperArm": [
+          "RightElbowRigAttachment",
+          "RightShoulderAttachment",
+          "RightShoulderRigAttachment"
+        ],
+        "RightLowerArm": [
+          "RightElbowRigAttachment",
+          "RightWristRigAttachment"
+        ]
+      }
+    },
+    "BackAccessory": {
+      "rigid": true,
+      "names": [
+        "BodyBackAttachment"
+      ]
+    },
+    "LeftLeg": {
+      "parts": {
+        "LeftUpperLeg": [
+          "LeftHipRigAttachment",
+          "LeftKneeRigAttachment"
+        ],
+        "LeftFoot": [
+          "LeftAnkleRigAttachment",
+          "LeftFootAttachment"
+        ],
+        "LeftLowerLeg": [
+          "LeftAnkleRigAttachment",
+          "LeftKneeRigAttachment"
+        ]
+      }
+    },
+    "ShoulderAccessory": {
+      "rigid": true,
+      "names": [
+        "LeftCollarAttachment",
+        "LeftShoulderAttachment",
+        "NeckAttachment",
+        "RightCollarAttachment",
+        "RightShoulderAttachment"
+      ]
+    },
+    "RightLeg": {
+      "parts": {
+        "RightLowerLeg": [
+          "RightAnkleRigAttachment",
+          "RightKneeRigAttachment"
+        ],
+        "RightFoot": [
+          "RightAnkleRigAttachment",
+          "RightFootAttachment"
+        ],
+        "RightUpperLeg": [
+          "RightHipRigAttachment",
+          "RightKneeRigAttachment"
+        ]
+      }
+    },
+    "Hat": {
+      "rigid": true,
+      "names": [
+        "HatAttachment"
+      ]
+    },
+    "SweaterAccessory": {
+      "rigid": false,
+      "names": [
+        "BodyFrontAttachment"
+      ]
+    },
+    "RightShoeAccessory": {
+      "rigid": false,
+      "names": [
+        "RightFootAttachment"
+      ]
+    },
+    "TShirtAccessory": {
+      "rigid": false,
+      "names": [
+        "BodyFrontAttachment"
+      ]
+    },
+    "DressSkirtAccessory": {
+      "rigid": false,
+      "names": [
+        "WaistCenterAttachment"
+      ]
+    },
+    "DynamicHead": {
+      "parts": {
+        "Head": [
+          "FaceCenterAttachment",
+          "FaceFrontAttachment",
+          "HairAttachment",
+          "HatAttachment",
+          "NeckRigAttachment"
+        ]
+      }
+    },
+    "PantsAccessory": {
+      "rigid": false,
+      "names": [
+        "WaistCenterAttachment"
+      ]
+    },
+    "NeckAccessory": {
+      "rigid": true,
+      "names": [
+        "NeckAttachment"
+      ]
+    },
+    "JacketAccessory": {
+      "rigid": false,
+      "names": [
+        "BodyFrontAttachment"
+      ]
+    },
+    "EyebrowAccessory": {
+      "rigid": false,
+      "names": [
+        "FaceCenterAttachment",
+        "FaceFrontAttachment"
+      ]
+    },
+    "LeftArm": {
+      "parts": {
+        "LeftUpperArm": [
+          "LeftElbowRigAttachment",
+          "LeftShoulderAttachment",
+          "LeftShoulderRigAttachment"
+        ],
+        "LeftLowerArm": [
+          "LeftElbowRigAttachment",
+          "LeftWristRigAttachment"
+        ],
+        "LeftHand": [
+          "LeftGripAttachment",
+          "LeftWristRigAttachment"
+        ]
+      }
+    },
+    "HairAccessory": {
+      "rigid": true,
+      "names": [
+        "HairAttachment"
+      ]
+    },
+    "ShirtAccessory": {
+      "rigid": false,
+      "names": [
+        "BodyFrontAttachment"
+      ]
+    },
+    "FrontAccessory": {
+      "rigid": true,
+      "names": [
+        "BodyFrontAttachment"
+      ]
+    },
+    "WaistAccessory": {
+      "rigid": true,
+      "names": [
+        "WaistBackAttachment",
+        "WaistCenterAttachment",
+        "WaistFrontAttachment"
+      ]
+    }
+  }
+}
