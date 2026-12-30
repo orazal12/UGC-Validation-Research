@@ -1,0 +1,34 @@
+{
+  "target": {
+    "filename": "RobloxStudioBeta.exe",
+    "file_version": "0, 751, 0, 7511608",
+    "bytes": 247120848,
+    "sha256": "AB41E558396AA81949342674B40FF0970E3E7EFCA62D81A6890BB3EEA87C4C42",
+    "installation_version": "version-0f7d2691d8c34f57"
+  },
+  "tooling": {
+    "IDA": "9.5",
+    "ida_mcp": "20261222.0.1",
+    "ida_nexus": "0.15.0",
+    "ida_domain_server_environment": "0.5.1"
+  },
+  "coverage": {
+    "source_snapshot_files": 491,
+    "general_validation_modules": 103,
+    "asset_quality_modules": 22,
+    "native_decompilations": 16,
+    "verified_annotations": 13,
+    "whole_program_analysis_complete": false
+  },
+  "database": {
+    "filename": "Studio_UGC.i64",
+    "bytes": 1500136375,
+    "sha256": "436c5881bd2fd9a4f02f73ba3d823976cb4609fea04db1d00be80dd6a556ff45"
+  },
+  "archive": {
+    "filename": "Studio_UGC_IDA.zip",
+    "bytes": 230572153,
+    "sha256": "c7aaf61c92b0d19318dbd2eb5919319df5dbe73ad5611ad847e9339fd387c65a",
+    "url": "https://github.com/orazal12/UGC-Validation-Research/releases/download/v0.1.0/Studio_UGC_IDA.zip"
+  }
+}

@@ -1,0 +1,3119 @@
+{
+  "source_root": "sources/UGCValidation",
+  "method": "Static regex inventory; comments can contain calls. No Luau execution, flag evaluation, or complete parser resolution.",
+  "module_count": 125,
+  "general_module_count": 103,
+  "asset_quality_module_count": 22,
+  "modules": [
+    {
+      "module": "AnimationPackNoDuplicateIds",
+      "group": "validationFolders",
+      "path": "validationFolders/AnimationPackNoDuplicateIds/AnimationPackNoDuplicateIds.lua",
+      "sha256": "828ef034105aedf20eec2814e5767945bfdbc609158b82c2fc3022f842c99940",
+      "categories": [
+        "ANIMATION_PACK"
+      ],
+      "required_data": [
+        "contentIds"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "ExpectedRootSchema"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AnimationPack_DuplicateAnimationId"
+      ]
+    },
+    {
+      "module": "AnimationWeightPositive",
+      "group": "validationFolders",
+      "path": "validationFolders/AnimationWeightPositive/AnimationWeightPositive.lua",
+      "sha256": "bc398cd3753e2fa3f4d7db5561f023cecc2f030575c8f44c6587ef99e5ff1490",
+      "categories": [
+        "ANIMATION"
+      ],
+      "required_data": [
+        "rootInstance",
+        "uploadEnum"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "ExpectedRootSchema"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "Animation_WeightNotPositive"
+      ]
+    },
+    {
+      "module": "ArchivableRequired",
+      "group": "validationFolders",
+      "path": "validationFolders/ArchivableRequired/ArchivableRequired.lua",
+      "sha256": "29b9861d93b431048d490a5f44ff7413d836da6668ae2a94dafd6ae8dc4468a8",
+      "categories": [],
+      "required_data": [
+        "entrypointInput"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "PropertyValueInvalid"
+      ]
+    },
+    {
+      "module": "AssetBoundsValid",
+      "group": "validationFolders",
+      "path": "validationFolders/AssetBoundsValid/AssetBoundsValid.lua",
+      "sha256": "e55cac71709dfb8aa080d658a6b1e1a5cfde7431b558db9fd393050e2ff94694",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "FULL_BODY",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "rootInstance",
+        "uploadEnum"
+      ],
+      "conditional_data": [
+        "renderMeshesData"
+      ],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AssetBounds_InconsistentScaleType",
+        "AssetBounds_TooLarge",
+        "AssetBounds_TooSmall",
+        "ScaleTypeInvalid"
+      ]
+    },
+    {
+      "module": "AssetOpacityValid",
+      "group": "validationFolders",
+      "path": "validationFolders/AssetOpacityValid/AssetOpacityValid.lua",
+      "sha256": "82189a5f603014f137f78f9f117e5bf4e2148a76376a729bb17afe1607512a6b",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AssetOpacity_BelowThreshold",
+        "AssetOpacity_Invisible",
+        "AssetOpacity_MeshLoadFailed",
+        "AssetOpacity_NoTriangles",
+        "AssetOpacity_NonZeroTransparency",
+        "AssetOpacity_ZeroSize"
+      ]
+    },
+    {
+      "module": "AttachmentBoundsValid",
+      "group": "validationFolders",
+      "path": "validationFolders/AttachmentBoundsValid/AttachmentBoundsValid.lua",
+      "sha256": "dd08483acb4a434d122c215885c25334d6e339dc826dbf4c1d45654a66386a8a",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "consumerConfig",
+        "rootInstance",
+        "uploadEnum"
+      ],
+      "conditional_data": [
+        "renderMeshesData"
+      ],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AccessoryAttachmentOutOfBounds",
+        "AttachmentBoundsAssetCalculationFailed",
+        "AttachmentBoundsCalculationFailed",
+        "RigAttachmentOutOfBounds"
+      ]
+    },
+    {
+      "module": "AttachmentOrientationsValid",
+      "group": "validationFolders",
+      "path": "validationFolders/AttachmentOrientationsValid/AttachmentOrientationsValid.lua",
+      "sha256": "b505d68365283bc4e9fe117c26fd95bdb92a0ae12d82af3ea12c3214ca30a351",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "rootInstance",
+        "uploadEnum"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AttachmentOrientationDeviation",
+        "AttachmentOrientationRigRotated"
+      ]
+    },
+    {
+      "module": "AttributesAllowed",
+      "group": "validationFolders",
+      "path": "validationFolders/AttributesAllowed/AttributesAllowed.lua",
+      "sha256": "87818bfa0b15a5791ee88cd168cd1db916e802cbf463a567bb47499e8f8bfc61",
+      "categories": [],
+      "required_data": [
+        "consumerConfig",
+        "hsrAssets",
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "NoAttributes"
+      ]
+    },
+    {
+      "module": "BodyBlockingTestsPass",
+      "group": "validationFolders",
+      "path": "validationFolders/BodyBlockingTestsPass/BodyBlockingTestsPass.lua",
+      "sha256": "20ddaebf00da0355845b6e5633f9174ce59d8668020d9909b9d5db8312d759b6",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "FULL_BODY",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "renderMeshesData",
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "BodyBlocking_ZeroMeshSize"
+      ]
+    },
+    {
+      "module": "BodyMeshSizesConsistent",
+      "group": "validationFolders",
+      "path": "validationFolders/BodyMeshSizesConsistent/BodyMeshSizesConsistent.lua",
+      "sha256": "ee6eedf12fe97a34c7cdb2850253c352dec21b7eafce6336516177c3b473dfd5",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "consumerConfig",
+        "rootInstance",
+        "uploadEnum"
+      ],
+      "conditional_data": [
+        "outerCagesData",
+        "renderMeshesData"
+      ],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "BodyMesh_LoadFailed",
+        "BodyMesh_SizeMismatch"
+      ]
+    },
+    {
+      "module": "BodyPartCageDistanceValid",
+      "group": "validationFolders",
+      "path": "validationFolders/BodyPartCageDistanceValid/BodyPartCageDistanceValid.lua",
+      "sha256": "d99776dee90affb788d11d299709e1ae9a037cd554013e1aba3d905241842696",
+      "categories": [
+        "FULL_BODY"
+      ],
+      "required_data": [
+        "outerCagesData",
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "CalculateBodyMaxCageDistance"
+      ],
+      "diagnostic_keys": [
+        "BodyPartCageDistanceValid_TooFar"
+      ]
+    },
+    {
+      "module": "BodySkinnedToSchema",
+      "group": "validationFolders",
+      "path": "validationFolders/BodySkinnedToSchema/BodySkinnedToSchema.lua",
+      "sha256": "2e42ca79a771ab82c47a0e138ada5aed0303f4c19767e740fe41c92e5056ff40",
+      "categories": [
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "GetSkinnedJointNamesFromEditableMesh"
+      ],
+      "diagnostic_keys": [
+        "UnallowedJointSkinned"
+      ]
+    },
+    {
+      "module": "BoneCFramesInBounds",
+      "group": "validationFolders",
+      "path": "validationFolders/BoneCFramesInBounds/BoneCFramesInBounds.lua",
+      "sha256": "b3b56e01303bd1a3c45efcd2e0ac6c6e6c5b8625d84fd49925f89afda732683a",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "renderMeshesData",
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "HrdBone_OutOfBounds",
+        "HrdBone_TooCloseToParent",
+        "HrdBone_TransformNotIdentity"
+      ]
+    },
+    {
+      "module": "BoundingBoxAccurate",
+      "group": "validationFolders",
+      "path": "validationFolders/BoundingBoxAccurate/BoundingBoxAccurate.lua",
+      "sha256": "c64bd5c6eb59d8f3462b68220d7bf3279192017df83232d6570b9fe4b3b2b9fa",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "renderMeshesData",
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "BoundingBox_ValidationFailed"
+      ]
+    },
+    {
+      "module": "CageMeshDistanceBounded",
+      "group": "validationFolders",
+      "path": "validationFolders/CageMeshDistanceBounded/CageMeshDistanceBounded.lua",
+      "sha256": "f98c4ab808a899e4a5eeb0f1990416f4e166448aa6a2a4a46cd68c45ce4016dd",
+      "categories": [
+        "LAYERED_CLOTHING"
+      ],
+      "required_data": [
+        "innerCagesData",
+        "outerCagesData",
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "CalculateAverageEditableCageMeshDistance"
+      ],
+      "diagnostic_keys": [
+        "CageMeshDistanceBounded_DistanceTooHigh",
+        "CageMeshDistanceBounded_MeshOutsideCage"
+      ]
+    },
+    {
+      "module": "CageModifiedAreaValid",
+      "group": "validationFolders",
+      "path": "validationFolders/CageModifiedAreaValid/CageModifiedAreaValid.lua",
+      "sha256": "c8a73f2bba92c92508aab815467cd28a5e4e40a4f5e7fb9a0553fbf3f87b63b4",
+      "categories": [
+        "LAYERED_CLOTHING"
+      ],
+      "required_data": [
+        "innerCagesData",
+        "outerCagesData",
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "CalculateEditableMeshModifiedCageBoundingBox",
+        "CalculateEditableMeshNumModifiedCageUVsInSet",
+        "GetEditableMeshVerts"
+      ],
+      "diagnostic_keys": [
+        "CageUV_RenderMeshBoundsCheckFailed",
+        "CageUV_RenderMeshOutsideModifiedArea",
+        "CageUV_TooFewMainModified",
+        "CageUV_TooManyExcludedModified"
+      ]
+    },
+    {
+      "module": "CageUVAreaValid",
+      "group": "validationFolders",
+      "path": "validationFolders/CageUVAreaValid/CageUVAreaValid.lua",
+      "sha256": "fbe4d5b9a1b99b33c77231e838c195a992df15c97a7fef529bb3aa8499abde44",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "outerCagesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "ValidateEditableMeshCageUVTriangleArea"
+      ],
+      "diagnostic_keys": [
+        "CageUV_ZeroAreaTriangle"
+      ]
+    },
+    {
+      "module": "CageUVCountValid",
+      "group": "validationFolders",
+      "path": "validationFolders/CageUVCountValid/CageUVCountValid.lua",
+      "sha256": "cb400c6b711c2d998d7b29b91060e7de5db4f14203bcee635592098b7882a2d4",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "outerCagesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "CalculateEditableMeshUniqueUVCount"
+      ],
+      "diagnostic_keys": [
+        "CageUV_IncorrectUVCount"
+      ]
+    },
+    {
+      "module": "CageUVNoDuplicates",
+      "group": "validationFolders",
+      "path": "validationFolders/CageUVNoDuplicates/CageUVNoDuplicates.lua",
+      "sha256": "b222fee442457af363ac42692f4030f3d5554ddd055577f9b2a400c166f98029",
+      "categories": [
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING"
+      ],
+      "required_data": [
+        "innerCagesData",
+        "outerCagesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "ValidateEditableMeshUVDuplicates"
+      ],
+      "diagnostic_keys": [
+        "CageUV_ExtraDuplicateUVs"
+      ]
+    },
+    {
+      "module": "CageUVValuesCorrect",
+      "group": "validationFolders",
+      "path": "validationFolders/CageUVValuesCorrect/CageUVValuesCorrect.lua",
+      "sha256": "512575e8451914f31ada7751c6994c470a4d5ec07ab756876c557285e8538364",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "outerCagesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "ValidateEditableMeshUVValuesInReference"
+      ],
+      "diagnostic_keys": [
+        "CageUV_InvalidUVValue"
+      ]
+    },
+    {
+      "module": "CollisionFidelityCorrect",
+      "group": "validationFolders",
+      "path": "validationFolders/CollisionFidelityCorrect/CollisionFidelityCorrect.lua",
+      "sha256": "fd0df4caf3b42a9d6748899b1c9528fb5870d769792b4cc916bfe1460fa8c909",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CollisionFidelityWrong"
+      ]
+    },
+    {
+      "module": "ContentNotEditable",
+      "group": "validationFolders",
+      "path": "validationFolders/ContentNotEditable/ContentNotEditable.lua",
+      "sha256": "d927cf65e1fbded3ff6756665e3f51404ae041ab005dba804be0b8a8431b8c3b",
+      "categories": [],
+      "required_data": [
+        "consumerConfig",
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "ContentNotEditable"
+      ]
+    },
+    {
+      "module": "CurveAnimAllowedTypes",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimAllowedTypes/CurveAnimAllowedTypes.lua",
+      "sha256": "a020d2764826a6841bf3b29f68d6484bbe64367f21d44a61159450c768ee19fb",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimations"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_InvalidInstanceTypes"
+      ]
+    },
+    {
+      "module": "CurveAnimBoneHierarchyValid",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimBoneHierarchyValid/CurveAnimBoneHierarchyValid.lua",
+      "sha256": "30ddb4dcac8d753acccce89aed4b427460ce8a136fcb25133ca6a056e18032ce",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimations"
+      ],
+      "conditional_data": [
+        "curveAnimBoneData"
+      ],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_InvalidBodyPartHierarchyDetail"
+      ]
+    },
+    {
+      "module": "CurveAnimBonesAllowed",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimBonesAllowed/CurveAnimBonesAllowed.lua",
+      "sha256": "bc36c5fcd4778ac98dee6c4090e0fa190f02a99e1d6efb73797033c7795256cf",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "consumerConfig"
+      ],
+      "conditional_data": [
+        "curveAnimBoneData"
+      ],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_BonesNotAllowed"
+      ]
+    },
+    {
+      "module": "CurveAnimBonesHaveValidNames",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimBonesHaveValidNames/CurveAnimBonesHaveValidNames.lua",
+      "sha256": "477a4d67f0ce8b50a5786e7fe1f59cad3002cd3afd8f0bbe1233388bc98c1d7a",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimations"
+      ],
+      "conditional_data": [
+        "curveAnimBoneData"
+      ],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_InvalidBoneName"
+      ]
+    },
+    {
+      "module": "CurveAnimBonesHaveValidParents",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimBonesHaveValidParents/CurveAnimBonesHaveValidParents.lua",
+      "sha256": "b8152f051cf469223257e0eac78df55637155e9954079771d029805d7e60f03e",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimations"
+      ],
+      "conditional_data": [
+        "curveAnimBoneData"
+      ],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_BoneRequiresParent"
+      ]
+    },
+    {
+      "module": "CurveAnimBonesRotationOnly",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimBonesRotationOnly/CurveAnimBonesRotationOnly.lua",
+      "sha256": "1fe19f7af93c12aa232817271efcf5d59aa7a47a71fa0e7a3b79f334a297cdfd",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimations"
+      ],
+      "conditional_data": [
+        "curveAnimBoneData"
+      ],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_BoneTranslationExceedsThreshold"
+      ]
+    },
+    {
+      "module": "CurveAnimBoundsValid",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimBoundsValid/CurveAnimBoundsValid.lua",
+      "sha256": "ec7ad9c29abb489593199e05890204e0c4380bbd6315c1b39b76d6fce8ac205e",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimComputedFrames",
+        "curveAnimations"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_PartTooFar",
+        "CurveAnim_PartTooLow"
+      ]
+    },
+    {
+      "module": "CurveAnimDataAvailable",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimDataAvailable/CurveAnimDataAvailable.lua",
+      "sha256": "527cd73545a33558831fb7eb4f78b4aecd1eb84050ee40ba0d60dc1614c859e5",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_FetchFailed",
+        "CurveAnim_NotCurveAnimation"
+      ]
+    },
+    {
+      "module": "CurveAnimFrameDataSensible",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimFrameDataSensible/CurveAnimFrameDataSensible.lua",
+      "sha256": "f6a44b2834d8f67487da5fd7a03f2fe368675a3972ca89731d139d4af56d4055",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimComputedFrames",
+        "curveAnimations"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_InvalidNumericalData"
+      ]
+    },
+    {
+      "module": "CurveAnimHierarchyCorrect",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimHierarchyCorrect/CurveAnimHierarchyCorrect.lua",
+      "sha256": "efcaa42ead8c9fd99cc70a52def363a9e2dd045e3d0bb411f626e483ab2269d2",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimations"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_ChildrenOnMarkerOrRig",
+        "CurveAnim_MultipleBodyRoots",
+        "CurveAnim_NoBodyRoot",
+        "CurveAnim_TooManyDescendants",
+        "CurveAnim_UnexpectedChild"
+      ]
+    },
+    {
+      "module": "CurveAnimJointRotationLimited",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimJointRotationLimited/CurveAnimJointRotationLimited.lua",
+      "sha256": "c976b85460b1c2b07fd4dcda187250d0f62da6cefd704bccfef1ed0cde932833",
+      "categories": [
+        "ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimComputedFrames",
+        "curveAnimations"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_JointRotationExceeded"
+      ]
+    },
+    {
+      "module": "CurveAnimJointsAnimated",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimJointsAnimated/CurveAnimJointsAnimated.lua",
+      "sha256": "cdfd233c381233b04473383d84ceaf5b164d2eed603f12ae6adc6e2272995a16",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimComputedFrames",
+        "curveAnimations"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_NoJointManipulation"
+      ]
+    },
+    {
+      "module": "CurveAnimJointsManipulated",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimJointsManipulated/CurveAnimJointsManipulated.lua",
+      "sha256": "6323e8367872899615f5242d5a0f35f6717de0ebfc53707a5f1972c69b9e7294",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimations"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_NoJointManipulation"
+      ]
+    },
+    {
+      "module": "CurveAnimLengthBounded",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimLengthBounded/CurveAnimLengthBounded.lua",
+      "sha256": "c9e50d012ffe7191041d0da1a1211b384684dc9e182aa2301f62e9eea4f6fd00",
+      "categories": [],
+      "required_data": [
+        "curveAnimComputedFrames",
+        "curveAnimations"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_InvalidLength"
+      ]
+    },
+    {
+      "module": "CurveAnimLoopingRequired",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimLoopingRequired/CurveAnimLoopingRequired.lua",
+      "sha256": "4622994aacf0935f7da809cf8e52052d7e69b837c04cf95352c015afbf5b5acc",
+      "categories": [
+        "ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimations",
+        "uploadEnum"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_LoopingNotEnabled"
+      ]
+    },
+    {
+      "module": "CurveAnimMarkerCurvesLimited",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimMarkerCurvesLimited/CurveAnimMarkerCurvesLimited.lua",
+      "sha256": "b31f7d4484b13685bcfc2d55d3c24225db63ea14ececbf9ccd5c4dbde9d1cca8",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimations"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_TooManyMarkerCurves"
+      ]
+    },
+    {
+      "module": "CurveAnimNoScripts",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimNoScripts/CurveAnimNoScripts.lua",
+      "sha256": "a82df2e7ec3a9c11b04a64ffff29465cf3f76d361d210416b5a4cb0c0a603718",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimations"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_ContainsScripts"
+      ]
+    },
+    {
+      "module": "CurveAnimNumericalDataValid",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimNumericalDataValid/CurveAnimNumericalDataValid.lua",
+      "sha256": "a677bcf448825a5d0ca52a6e7f38f760a43e2cf83665ddfd56a3bbed0e4d4873",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimations"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_InvalidCurveData",
+        "CurveAnim_InvalidMarkerData",
+        "CurveAnim_KeysTooClose",
+        "CurveAnim_NegativeKeyTime",
+        "CurveAnim_TooManyKeys",
+        "CurveAnim_TooManyMarkers"
+      ]
+    },
+    {
+      "module": "CurveAnimPartsRotateOnlyIfBones",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimPartsRotateOnlyIfBones/CurveAnimPartsRotateOnlyIfBones.lua",
+      "sha256": "4ab961636755c1144a8afb36101fff74a578f2720793dc120dcaf8e83a99d59b",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimations"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_BodyPartTranslationExceedsThreshold"
+      ]
+    },
+    {
+      "module": "CurveAnimPositionBounded",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimPositionBounded/CurveAnimPositionBounded.lua",
+      "sha256": "2cba599f4c114c73abebeb8431c5fc62f025a64ce6cd399f49d47ed4b6d54bf3",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimComputedFrames",
+        "curveAnimations"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_PositionSeparation"
+      ]
+    },
+    {
+      "module": "CurveAnimRigDataPresent",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimRigDataPresent/CurveAnimRigDataPresent.lua",
+      "sha256": "5f02bdb988100a7f6e2e4bce60c6a6bae97e50fdf0b546f58bf1c37b29ea21fd",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimations"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_InvalidRigData",
+        "CurveAnim_InvalidRigDataR15Plus",
+        "CurveAnim_MultipleRigData",
+        "CurveAnim_NoRigData"
+      ]
+    },
+    {
+      "module": "CurveAnimRotationBounded",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimRotationBounded/CurveAnimRotationBounded.lua",
+      "sha256": "8c2abccf1d5f17ef7a2d57ec1b582b2bc17db9df1cc38a352dfbcbf13e690362",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimComputedFrames",
+        "curveAnimations"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_RotationTooFast"
+      ]
+    },
+    {
+      "module": "CurveAnimSpeedBounded",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimSpeedBounded/CurveAnimSpeedBounded.lua",
+      "sha256": "3545bedc0cae1a3853cc9d30d22f3f9147a877265fa63dd9dae27e4cca358352",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimComputedFrames",
+        "curveAnimations"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_SpeedTooFast"
+      ]
+    },
+    {
+      "module": "CurveAnimStrictSchema",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimStrictSchema/CurveAnimStrictSchema.lua",
+      "sha256": "d8e09df8abf05ddd3152cb08cca8fbb5c95f24b161b5ed8e7f815801e0d5ba54",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimations"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_DuplicateBodyPartFolder",
+        "CurveAnim_StrictSchemaViolation"
+      ]
+    },
+    {
+      "module": "CurveAnimTagsValid",
+      "group": "validationFolders",
+      "path": "validationFolders/CurveAnimTagsValid/CurveAnimTagsValid.lua",
+      "sha256": "c27cafa12fc6f7fe7a77d97ae4adc4108d0c576072f51dc24e82da9cb92a86ea",
+      "categories": [
+        "ANIMATION",
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [
+        "curveAnimations"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "CurveAnimDataAvailable"
+      ],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "CurveAnim_InvalidTags",
+        "InstanceTagsFound"
+      ]
+    },
+    {
+      "module": "DescendantIdsAllowed",
+      "group": "validationFolders",
+      "path": "validationFolders/DescendantIdsAllowed/DescendantIdsAllowed.lua",
+      "sha256": "0422cffdffb71ddb08e52a08d0cebd2ea2b0f8b20d88bd7fd4d285175659f494",
+      "categories": [],
+      "required_data": [
+        "consumerConfig",
+        "contentIds",
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "DescendantIdFetchFailed",
+        "DescendantIdNotApproved",
+        "DescendantIdNotOwned",
+        "DescendantIdsTooMany",
+        "ExperienceCreatorNotSupported",
+        "UnsupportedCreatorType"
+      ]
+    },
+    {
+      "module": "DescendantIdsNotMissing",
+      "group": "validationFolders",
+      "path": "validationFolders/DescendantIdsNotMissing/DescendantIdsNotMissing.lua",
+      "sha256": "77d76008aa641dc0708f7d5d5657a6369196ed677caec70080c65ad90a957f0d",
+      "categories": [],
+      "required_data": [
+        "consumerConfig",
+        "contentIds",
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "CanLoadAsset"
+      ],
+      "diagnostic_keys": [
+        "AssetDoesNotExist",
+        "DescendantIdAnimationVersionNotSupported",
+        "DescendantIdMalformed",
+        "DescendantIdMissing",
+        "DescendantIdVersionNotLatest"
+      ]
+    },
+    {
+      "module": "DescendantIdsPublished",
+      "group": "validationFolders",
+      "path": "validationFolders/DescendantIdsPublished/DescendantIdsPublished.lua",
+      "sha256": "fdcda60340aff6c1dfc0fc7f8750226d203eee74e2c6ae504616414291722512",
+      "categories": [],
+      "required_data": [
+        "consumerConfig",
+        "contentIds"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "DescendantIdNotApproved",
+        "DescendantIdNotPublished"
+      ]
+    },
+    {
+      "module": "DynamicHeadControlsActive",
+      "group": "validationFolders",
+      "path": "validationFolders/DynamicHeadControlsActive/DynamicHeadControlsActive.lua",
+      "sha256": "6569008152b01fb2a30f141870d3cb047676ca605d98c84f073a895fdfc942d7",
+      "categories": [
+        "DYNAMIC_HEAD"
+      ],
+      "required_data": [
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "DynamicHeadFacsPresent"
+      ],
+      "native_calls": [
+        "GetDynamicHeadEditableMeshInactiveControls"
+      ],
+      "diagnostic_keys": [
+        "DynHead_ControlsInactive",
+        "DynHead_ControlsMissing"
+      ]
+    },
+    {
+      "module": "DynamicHeadFacsPresent",
+      "group": "validationFolders",
+      "path": "validationFolders/DynamicHeadFacsPresent/DynamicHeadFacsPresent.lua",
+      "sha256": "a9dafe99bfef7f05feb441f915ef76da9a13ef5fed103860843bc23abd376668",
+      "categories": [
+        "DYNAMIC_HEAD"
+      ],
+      "required_data": [
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "ValidateDynamicHeadEditableMesh"
+      ],
+      "diagnostic_keys": [
+        "DynHead_FacsMissing"
+      ]
+    },
+    {
+      "module": "EmissiveAreaChecks",
+      "group": "validationFolders",
+      "path": "validationFolders/EmissiveAreaChecks/EmissiveAreaChecks.lua",
+      "sha256": "3c2f6d4c66b2b8d4eb93bceaa38d868a6eb83c62cedeace1ae5dcfe4e57829ad",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING",
+        "RIGID_ACCESSORY",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "innerCagesData",
+        "meshTextures",
+        "renderMeshesData",
+        "rootInstance",
+        "uploadCategory"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "EmissiveArea_AboveThreshold",
+        "EmissiveArea_AboveThresholdNew",
+        "EmissiveArea_SurfaceAreaExceeded",
+        "EmissiveArea_SurfaceAreaExceededNew"
+      ]
+    },
+    {
+      "module": "EmissiveMapAllowed",
+      "group": "validationFolders",
+      "path": "validationFolders/EmissiveMapAllowed/EmissiveMapAllowed.lua",
+      "sha256": "9ed109964bb8aeae3b58c7cc0f11d9eb8a44c03434e17aea81f047574403524b",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING",
+        "MAKEUP",
+        "RIGID_ACCESSORY",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "consumerConfig",
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "EmissiveMap_NotAllowedInExperience",
+        "EmissiveMap_NotAllowedOnDecal"
+      ]
+    },
+    {
+      "module": "EmoteAnimationAttributesAccurate",
+      "group": "validationFolders",
+      "path": "validationFolders/EmoteAnimationAttributesAccurate/EmoteAnimationAttributesAccurate.lua",
+      "sha256": "fc5260fda7f128b821c2f0fd62679835ed0409512e38fc42235313bb432b3ff2",
+      "categories": [
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [],
+      "conditional_data": [
+        "curveAnimations"
+      ],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "EmoteAnimation_InvalidMaxPartTranslationAttribute",
+        "EmoteAnimation_InvalidUGCAttribute",
+        "EmoteAnimation_MaxPartTranslationCalcFailed",
+        "EmoteAnimation_MaxPartTranslationMismatch"
+      ]
+    },
+    {
+      "module": "ExpectedRootSchema",
+      "group": "validationFolders",
+      "path": "validationFolders/ExpectedRootSchema/ExpectedRootSchema.lua",
+      "sha256": "af8d34351c0cec84c4b90abb7be9c5ec467b8ebb48e8a96ca31f3502e609e3bc",
+      "categories": [],
+      "required_data": [
+        "consumerConfig",
+        "entrypointInput",
+        "rootInstance",
+        "uploadCategory",
+        "uploadEnum"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "FolderStructureMismatch",
+        "SelectionCountNotOne"
+      ]
+    },
+    {
+      "module": "ExtentsWithinParent",
+      "group": "validationFolders",
+      "path": "validationFolders/ExtentsWithinParent/ExtentsWithinParent.lua",
+      "sha256": "91165caf00f7b7a16685c7d0be7194c96967afc03e876a3bc83925b22c9e0e6c",
+      "categories": [
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "rootInstance",
+        "uploadEnum"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "Extents_HeadBelowTorso",
+        "Extents_ParentBelowPart",
+        "Extents_PartAboveParent"
+      ]
+    },
+    {
+      "module": "FacsHeadConsistency",
+      "group": "validationFolders",
+      "path": "validationFolders/FacsHeadConsistency/FacsHeadConsistency.lua",
+      "sha256": "05768e76542cc57f8d216d01d1b518e220fd0d3aa68f5277d58ae53c04e65b7b",
+      "categories": [
+        "DYNAMIC_HEAD"
+      ],
+      "required_data": [
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "GetMinAndMaxMeshSizeAcrossAllFacs"
+      ],
+      "diagnostic_keys": [
+        "FacsExpandsHead",
+        "FacsShrinksHead"
+      ]
+    },
+    {
+      "module": "FacsJointBoundsValid",
+      "group": "validationFolders",
+      "path": "validationFolders/FacsJointBoundsValid/FacsJointBoundsValid.lua",
+      "sha256": "073f10cc34526a9a6b8ac20a9f4a73aa70c7c752c488259cb580564677816f16",
+      "categories": [
+        "DYNAMIC_HEAD"
+      ],
+      "required_data": [
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [
+        "DynamicHeadFacsPresent"
+      ],
+      "native_calls": [
+        "GetMaximalJointDistancesWithinFacs"
+      ],
+      "diagnostic_keys": [
+        "DynHead_JointAccumulatedExceeded",
+        "DynHead_JointBoundsCheckFailed",
+        "DynHead_JointDirectExceeded"
+      ]
+    },
+    {
+      "module": "FacsJointCountBounded",
+      "group": "validationFolders",
+      "path": "validationFolders/FacsJointCountBounded/FacsJointCountBounded.lua",
+      "sha256": "84bf612a089fccaba9c0d2a4a644a4bfbe1ab2c9c877b99a28fa938a7dde3854",
+      "categories": [
+        "DYNAMIC_HEAD"
+      ],
+      "required_data": [
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "FacsJointCountBounded"
+      ]
+    },
+    {
+      "module": "FacsNotDrivingSchema",
+      "group": "validationFolders",
+      "path": "validationFolders/FacsNotDrivingSchema/FacsNotDrivingSchema.lua",
+      "sha256": "da26b87dedd70dc2d156fe315c48102e663994b32b77851f5965ab45f5938108",
+      "categories": [
+        "DYNAMIC_HEAD"
+      ],
+      "required_data": [
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "GetFacsDrivenJointNamesFromEditableMesh"
+      ],
+      "diagnostic_keys": [
+        "UnallowedFacsJoints"
+      ]
+    },
+    {
+      "module": "HrdBonesFollowSchema",
+      "group": "validationFolders",
+      "path": "validationFolders/HrdBonesFollowSchema/HrdBonesFollowSchema.lua",
+      "sha256": "2e41edd9f14f2fb90ec0818dba35b2e5594539b9a3dd041db2e832fe9363c80a",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "consumerConfig",
+        "rootInstance",
+        "uploadEnum"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "FolderStructureMismatch",
+        "HrdCheck_BoneNotMappedInHRD",
+        "HrdCheck_BoneWithoutHrd",
+        "HrdCheck_DrdWithoutHrd",
+        "HrdCheck_DuplicateInstance",
+        "HrdCheck_ImproperParent",
+        "HrdCheck_TempR15BonesUploadNotAllowed",
+        "HrdCheck_UndefinedInstanceInBoneTree"
+      ]
+    },
+    {
+      "module": "HrdPropertiesSensible",
+      "group": "validationFolders",
+      "path": "validationFolders/HrdPropertiesSensible/HrdPropertiesSensible.lua",
+      "sha256": "142db8459890f1ca82eb64d7c184e5239a6dae54b3d217649372723c501db8e6",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "HrdCheck_DrdInvalidSide",
+        "HrdImproperJointMapping",
+        "HrdMissingStandardJoint",
+        "HrdProperties_MinAboveMax",
+        "HrdProperties_OriginOutsideBounds",
+        "HrdProperties_PropertyOutOfRange",
+        "HrdProperties_UncontainedJoint"
+      ]
+    },
+    {
+      "module": "HSRAssetStructureValid",
+      "group": "validationFolders",
+      "path": "validationFolders/HSRAssetStructureValid/HSRAssetStructureValid.lua",
+      "sha256": "8a1b774eaeb4c76f15cea92d43ecf759f487a8821701319038caa0ed20ee0325",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "HSRDataNotReady"
+      ]
+    },
+    {
+      "module": "HSRMeshIdsMatch",
+      "group": "validationFolders",
+      "path": "validationFolders/HSRMeshIdsMatch/HSRMeshIdsMatch.lua",
+      "sha256": "e3f545d07a38d108b4fdf625bb00f7c09ed6559ef2502cf314ed7d7afaf8cd38",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "consumerConfig",
+        "hsrAssets",
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "ValidateHSRMeshIds"
+      ],
+      "diagnostic_keys": [
+        "HSRAssetHasChildren",
+        "HSRAssetIdInvalidUrl",
+        "HSRAssetIdRequired",
+        "HSRAssetInvalidRoot",
+        "HSRMeshIdValidationError",
+        "HSRMeshIdsMismatch"
+      ]
+    },
+    {
+      "module": "IndividualMeshPartBoundsValid",
+      "group": "validationFolders",
+      "path": "validationFolders/IndividualMeshPartBoundsValid/IndividualMeshPartBoundsValid.lua",
+      "sha256": "f54a0653f069d2a2a3e4ce05e470cf3c6b96ea53b8706c0554c50e4a20245ff8",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "renderMeshesData",
+        "rootInstance",
+        "uploadEnum"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "MeshPartBounds_TooLarge",
+        "MeshPartBounds_TooSmall"
+      ]
+    },
+    {
+      "module": "InstanceTreeMatchesSchema",
+      "group": "validationFolders",
+      "path": "validationFolders/InstanceTreeMatchesSchema/InstanceTreeMatchesSchema.lua",
+      "sha256": "33eaefe87bab57f220e4b98f3f8dfb44a371f2d2d0172e64c14bdd55ec73fb28",
+      "categories": [
+        "EMOTE_ANIMATION",
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING",
+        "MAKEUP",
+        "RIGID_ACCESSORY"
+      ],
+      "required_data": [
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "InstanceTreeBannedClass",
+        "InstanceTreeBannedName"
+      ]
+    },
+    {
+      "module": "JointRotationAttachmentsLimited",
+      "group": "validationFolders",
+      "path": "validationFolders/JointRotationAttachmentsLimited/JointRotationAttachmentsLimited.lua",
+      "sha256": "7ee02b67e86092076a634b1b66f0d78f34b37dae2281bbd854e1c94c6418b163",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "JointRotAtt_Moved",
+        "JointRotAtt_MultipleAttachments",
+        "JointRotAtt_Rotated",
+        "JointRotAtt_UnrecognizedParent",
+        "JointRotAtt_WrongInstanceClass"
+      ]
+    },
+    {
+      "module": "LCDeformationWithinBounds",
+      "group": "validationFolders",
+      "path": "validationFolders/LCDeformationWithinBounds/LCDeformationWithinBounds.lua",
+      "sha256": "9f027f4d02aeb18cb85422a7e6c53aa6b021ceab00460d6f8025e1b4575bb5a3",
+      "categories": [
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING"
+      ],
+      "required_data": [
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "GetLayeredClothingPostDeformationSize",
+        "GetLayeredClothingPostDeformationSizeAsync"
+      ],
+      "diagnostic_keys": [
+        "LCDeformTooLarge"
+      ]
+    },
+    {
+      "module": "LCSkinnedToSchema",
+      "group": "validationFolders",
+      "path": "validationFolders/LCSkinnedToSchema/LCSkinnedToSchema.lua",
+      "sha256": "b376521398902991c120a16550beee9a6433fb8ee9c6d20aa053f6de68f1c0cc",
+      "categories": [
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING"
+      ],
+      "required_data": [
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "GetEditableMeshSkinningTransferJointsInfo",
+        "GetSkinnedJointNamesFromEditableMesh"
+      ],
+      "diagnostic_keys": [
+        "AccessorySkinning_ExtraJoint",
+        "AccessorySkinning_MissingTransferJoint",
+        "AccessorySkinning_NotLeaderOrFollower",
+        "AccessorySkinning_RequiredSkinningTransfer",
+        "AccessorySkinning_TransferJointWithoutAutoSkin",
+        "AccessorySkinning_WeightNotFull"
+      ]
+    },
+    {
+      "module": "LCWithinRenderBounds",
+      "group": "validationFolders",
+      "path": "validationFolders/LCWithinRenderBounds/LCWithinRenderBounds.lua",
+      "sha256": "2d3d17c5ddc0232297f41f2514e61cad2d1f38e939661b93ea454330f96bfabe",
+      "categories": [
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "IsDeformedLayeredClothingOutOfRenderBounds"
+      ],
+      "diagnostic_keys": [
+        "LCWithinRenderBounds_EngineFeatureDisabled",
+        "LCWithinRenderBounds_NoHandle",
+        "LCWithinRenderBounds_NoWrapLayer",
+        "LCWithinRenderBounds_NonZeroMaxSize",
+        "LCWithinRenderBounds_NonZeroOffset",
+        "LCWithinRenderBounds_OutOfBounds"
+      ]
+    },
+    {
+      "module": "LeaderSkinnedVertsNearCageIslands",
+      "group": "validationFolders",
+      "path": "validationFolders/LeaderSkinnedVertsNearCageIslands/LeaderSkinnedVertsNearCageIslands.lua",
+      "sha256": "990e796cc5d89ebb6e887e8241ded75d9816900bd08fac271886796b2000e86e",
+      "categories": [
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING"
+      ],
+      "required_data": [
+        "innerCagesData",
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "ValidateLeaderSkinnedVertsNearCageIslands"
+      ],
+      "diagnostic_keys": [
+        "LeaderVertsNearCageIslands"
+      ]
+    },
+    {
+      "module": "LegsSeparated",
+      "group": "validationFolders",
+      "path": "validationFolders/LegsSeparated/LegsSeparated.lua",
+      "sha256": "68849b78c9c8c3da07ddfc964e4cc92ef768672a333e1200e84fd940d703527f",
+      "categories": [
+        "FULL_BODY",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "renderMeshesData",
+        "rootInstance"
+      ],
+      "conditional_data": [
+        "fullBodyPartsMetrics"
+      ],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "LegsSeparated_BoundsCalculationFailed",
+        "LegsSeparated_HipAttachmentOutOfRange",
+        "LegsSeparated_LegsOverlap"
+      ]
+    },
+    {
+      "module": "MakeupDecalValid",
+      "group": "validationFolders",
+      "path": "validationFolders/MakeupDecalValid/MakeupDecalValid.lua",
+      "sha256": "c409692b92a752deb8797f6aef1d44eb04bf62f5e1781ab356359eadf1be04b8",
+      "categories": [
+        "MAKEUP"
+      ],
+      "required_data": [
+        "consumerConfig",
+        "rootInstance",
+        "uploadEnum"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "GetEditableImageSize"
+      ],
+      "diagnostic_keys": [
+        "MakeupDecal_FailedToLoadTexture",
+        "MakeupDecal_FailedToLoadTextureData",
+        "MakeupDecal_NoColorMap",
+        "MakeupDecal_TextureTooBig",
+        "MakeupDecal_UVZoneExcludeViolation",
+        "MakeupDecal_UVZoneIncludeViolation"
+      ]
+    },
+    {
+      "module": "MaterialsAllowed",
+      "group": "validationFolders",
+      "path": "validationFolders/MaterialsAllowed/MaterialsAllowed.lua",
+      "sha256": "b2362f7136e96994b4adf5ded78c27b3de8f88af467f3f862b00ee6ab583ff84",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING",
+        "RIGID_ACCESSORY",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "MaterialNotAllowed"
+      ]
+    },
+    {
+      "module": "MeshBoundsValid",
+      "group": "validationFolders",
+      "path": "validationFolders/MeshBoundsValid/MeshBoundsValid.lua",
+      "sha256": "f32ad09d7030cce7ab1fd4c5d186484e3f41756a68e4e046cd3cce130b0adcb1",
+      "categories": [
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING",
+        "RIGID_ACCESSORY"
+      ],
+      "required_data": [
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "GetEditableMeshVerts"
+      ],
+      "diagnostic_keys": [
+        "MeshGeometry_ExceedsBounds",
+        "MeshGeometry_NotCentered",
+        "MeshGeometry_PositionOutOfBounds",
+        "MeshGeometry_ScaleAboveMaximum",
+        "MeshGeometry_ScaleBelowMinimum",
+        "MeshGeometry_ScaleNotPositive",
+        "MeshGeometry_ScaleTooLarge",
+        "MeshGeometry_ScaleTooSmall"
+      ]
+    },
+    {
+      "module": "MeshSizePropertyCorrect",
+      "group": "validationFolders",
+      "path": "validationFolders/MeshSizePropertyCorrect/MeshSizePropertyCorrect.lua",
+      "sha256": "cde12a8acee2dbf79c7f2cba48c7186404c74994e4ed2f2077515a6f245cc08f",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "consumerConfig",
+        "rootInstance",
+        "uploadEnum"
+      ],
+      "conditional_data": [
+        "renderMeshesData"
+      ],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "MeshSize_LoadFailed",
+        "MeshSize_Mismatch"
+      ]
+    },
+    {
+      "module": "MoveableAttachmentsExist",
+      "group": "validationFolders",
+      "path": "validationFolders/MoveableAttachmentsExist/MoveableAttachmentsExist.lua",
+      "sha256": "189c20ba0faf428f68c067e807c2e13434d60d885a556bc5e753a1223721942f",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "MissingRequiredAttachment"
+      ]
+    },
+    {
+      "module": "NoCoplanarTriangles",
+      "group": "validationFolders",
+      "path": "validationFolders/NoCoplanarTriangles/NoCoplanarTriangles.lua",
+      "sha256": "887c26317ee206a2afd091c6cd98fee3771ad2eac94776ba301edfbab9bd24f6",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING",
+        "RIGID_ACCESSORY",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "GetEditableMeshTriCount",
+        "IsEditableMeshNumCoplanarIntersectionsOverLimit"
+      ],
+      "diagnostic_keys": [
+        "CoplanarTri_TooMany"
+      ]
+    },
+    {
+      "module": "NoExtraTags",
+      "group": "validationFolders",
+      "path": "validationFolders/NoExtraTags/NoExtraTags.lua",
+      "sha256": "56fd69bd3aa514d1dad3e304bdef84cc0f0d04f61027af45e80cfb18d3633a3f",
+      "categories": [],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "InstanceTagsFound"
+      ]
+    },
+    {
+      "module": "NoFACSOverrideData",
+      "group": "validationFolders",
+      "path": "validationFolders/NoFACSOverrideData/NoFACSOverrideData.lua",
+      "sha256": "353efbbd3510b5d6549f2159380ed20cf4d244055a27d6d1061752123e15b363",
+      "categories": [
+        "DYNAMIC_HEAD"
+      ],
+      "required_data": [
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "FaceControlsOverrideFACSNotEmpty"
+      ]
+    },
+    {
+      "module": "NoMeshBelowFeet",
+      "group": "validationFolders",
+      "path": "validationFolders/NoMeshBelowFeet/NoMeshBelowFeet.lua",
+      "sha256": "6389657ea52d5a59b0457eab416b97a5f890a152b48b4cfa447198a9c6cc6cca",
+      "categories": [
+        "FULL_BODY"
+      ],
+      "required_data": [
+        "renderMeshesData",
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "NoMeshBelowFeet_PartBelowFeet"
+      ]
+    },
+    {
+      "module": "PoseCorrect",
+      "group": "validationFolders",
+      "path": "validationFolders/PoseCorrect/PoseCorrect.lua",
+      "sha256": "8c90d9da28ec481bfa6cde480975d5fabab4d88367bda96999aaab26b551b81f",
+      "categories": [
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "Pose_AngleFromXYPlane",
+        "Pose_AngleOnXYPlane",
+        "Pose_CFrameCalculationFailed",
+        "Pose_PointingAlongZVector"
+      ]
+    },
+    {
+      "module": "PropertiesSensible",
+      "group": "validationFolders",
+      "path": "validationFolders/PropertiesSensible/PropertiesSensible.lua",
+      "sha256": "9adeb92146b84fe71bc9f488b047d31b0bedcf3c3bcccb03eee502fb4f73422a",
+      "categories": [],
+      "required_data": [
+        "consumerConfig",
+        "hsrAssets",
+        "rootInstance",
+        "uploadCategory"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "ValidatePropertiesSensible"
+      ],
+      "diagnostic_keys": [
+        "PropertiesNotSensible"
+      ]
+    },
+    {
+      "module": "PropertyRequirementsValid",
+      "group": "validationFolders",
+      "path": "validationFolders/PropertyRequirementsValid/PropertyRequirementsValid.lua",
+      "sha256": "d4282e1229b548c6499bb654a1ad08bfac1f6797770b968afbadaa9519705400",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING",
+        "MAKEUP",
+        "RIGID_ACCESSORY",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "rootInstance",
+        "uploadEnum"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "PropertyNotFound",
+        "PropertyValueInvalid"
+      ]
+    },
+    {
+      "module": "RigidSkinnedToSchema",
+      "group": "validationFolders",
+      "path": "validationFolders/RigidSkinnedToSchema/RigidSkinnedToSchema.lua",
+      "sha256": "cfa8636c45ebb3e539f4d71facf89ad097d400f4f079a7c875722ed34a633463",
+      "categories": [
+        "RIGID_ACCESSORY"
+      ],
+      "required_data": [
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AccessorySkinning_RigidIsSkinned"
+      ]
+    },
+    {
+      "module": "ScaleTypeValid",
+      "group": "validationFolders",
+      "path": "validationFolders/ScaleTypeValid/ScaleTypeValid.lua",
+      "sha256": "bab77b811758af1528ff8f0dc21d75f677d1be3bdfe12aca9cd79ebd2904f0a3",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING",
+        "RIGID_ACCESSORY",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "ScaleTypeInvalid"
+      ]
+    },
+    {
+      "module": "SerializedAssetSizeBounded",
+      "group": "validationFolders",
+      "path": "validationFolders/SerializedAssetSizeBounded/SerializedAssetSizeBounded.lua",
+      "sha256": "9e4d5df2495e772a0c91d0e71812a8c6cb5ae4dd22298bbfb3f4703caf7c7b29",
+      "categories": [],
+      "required_data": [
+        "consumerConfig",
+        "entrypointInput",
+        "uploadCategory"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "GetSerializedSizeExcludingCollisionAsync"
+      ],
+      "diagnostic_keys": [
+        "SerializedAssetTooLarge"
+      ]
+    },
+    {
+      "module": "SingleInstanceSelected",
+      "group": "validationFolders",
+      "path": "validationFolders/SingleInstanceSelected/SingleInstanceSelected.lua",
+      "sha256": "e5522b8f18d28a0be35c78ac235764aaa5d0c98ef470e861423bd3d85d89edce",
+      "categories": [],
+      "required_data": [
+        "consumerConfig",
+        "entrypointInput",
+        "uploadEnum"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "AreInstanceTreesEquivalent"
+      ],
+      "diagnostic_keys": [
+        "FolderStructureMismatch",
+        "SelectionCountNotOne"
+      ]
+    },
+    {
+      "module": "SurfaceAppearanceOpacityValid",
+      "group": "validationFolders",
+      "path": "validationFolders/SurfaceAppearanceOpacityValid/SurfaceAppearanceOpacityValid.lua",
+      "sha256": "521f15b1c71a4de98c16a7ced04fab5528a910cb11b8a0a469afe3c9521b7708",
+      "categories": [
+        "RIGID_ACCESSORY"
+      ],
+      "required_data": [],
+      "conditional_data": [
+        "meshTextures"
+      ],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "SAOpacity_FailedToLoadTexture",
+        "SAOpacity_InvalidAlphaMode",
+        "SAOpacity_TextureNotOpaque"
+      ]
+    },
+    {
+      "module": "SurfaceAppearancePresent",
+      "group": "validationFolders",
+      "path": "validationFolders/SurfaceAppearancePresent/SurfaceAppearancePresent.lua",
+      "sha256": "3592cf3cfc4b41735aff46287d34dca201a9caf4262c7d439841cec817896d18",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "RIGID_ACCESSORY",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "SurfaceAppearance_MissingSA",
+        "SurfaceAppearance_TextureAndSABothDefined"
+      ]
+    },
+    {
+      "module": "SurfaceAppearanceTexturesBounded",
+      "group": "validationFolders",
+      "path": "validationFolders/SurfaceAppearanceTexturesBounded/SurfaceAppearanceTexturesBounded.lua",
+      "sha256": "377e181d3479d7870dbd8b904d2de4bf0069f53986f60f01389dc04f4b01c666",
+      "categories": [
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING",
+        "RIGID_ACCESSORY"
+      ],
+      "required_data": [],
+      "conditional_data": [
+        "meshTextures"
+      ],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "GetEditableImageSize"
+      ],
+      "diagnostic_keys": [
+        "TextureSize_FailedToLoad",
+        "TextureSize_TooBig"
+      ]
+    },
+    {
+      "module": "SurfaceAreaBounded",
+      "group": "validationFolders",
+      "path": "validationFolders/SurfaceAreaBounded/SurfaceAreaBounded.lua",
+      "sha256": "415453b17599ef1e6851296d93fb611ef84acc4d850b1058cdf1141b4341a4dc",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING",
+        "RIGID_ACCESSORY",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "CalculateEditableMeshTotalSurfaceArea"
+      ],
+      "diagnostic_keys": [
+        "MeshGeometry_SurfaceAreaExceeded"
+      ]
+    },
+    {
+      "module": "TexturePackConsistent",
+      "group": "validationFolders",
+      "path": "validationFolders/TexturePackConsistent/TexturePackConsistent.lua",
+      "sha256": "c116737a257c76d63633e9274ecbb83bad458bd33c0d420f7098667238fbd358",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING",
+        "RIGID_ACCESSORY",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "DoesSurfaceAppearanceMatchTexturePackAsync"
+      ],
+      "diagnostic_keys": [
+        "TexturePackInvalidURL",
+        "TexturePack_DownloadFailed",
+        "TexturePack_Mismatch"
+      ]
+    },
+    {
+      "module": "TextureSizeBounded",
+      "group": "validationFolders",
+      "path": "validationFolders/TextureSizeBounded/TextureSizeBounded.lua",
+      "sha256": "9c0950e3de6b7eb59d304670d35a32bd5f30a49fc65458e56ba65cfa6044c60c",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING",
+        "RIGID_ACCESSORY",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [],
+      "conditional_data": [
+        "meshTextures"
+      ],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "GetEditableImageSize"
+      ],
+      "diagnostic_keys": [
+        "TextureSize_FailedToLoad",
+        "TextureSize_TooBig"
+      ]
+    },
+    {
+      "module": "ThumbnailConfigValid",
+      "group": "validationFolders",
+      "path": "validationFolders/ThumbnailConfigValid/ThumbnailConfigValid.lua",
+      "sha256": "f7f243e236d73c8145b5337ddb083e891dd0a99a55c7fdf09fb858f5e063f7db",
+      "categories": [
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING",
+        "RIGID_ACCESSORY"
+      ],
+      "required_data": [
+        "renderMeshesData",
+        "rootInstance",
+        "uploadEnum"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "CheckEditableMeshInCameraFrustum"
+      ],
+      "diagnostic_keys": [
+        "ThumbnailInvalidTarget",
+        "ThumbnailOutsideView"
+      ]
+    },
+    {
+      "module": "TposeAdjustmentSensible",
+      "group": "validationFolders",
+      "path": "validationFolders/TposeAdjustmentSensible/TposeAdjustmentSensible.lua",
+      "sha256": "7c62bac358a5542f263a1aaa1e184feaf6f8691ba0445e505c20d8ba2dbb6f67",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "renderMeshesData",
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "GetExpectedTposeRotation"
+      ],
+      "diagnostic_keys": [
+        "HrdTposePosition",
+        "HrdTposeRotation"
+      ]
+    },
+    {
+      "module": "TriangleAreaValid",
+      "group": "validationFolders",
+      "path": "validationFolders/TriangleAreaValid/TriangleAreaValid.lua",
+      "sha256": "df89befdae58ba789731e50815bc6d3b8060528c5320402b7fe623ee2a3ccd1c",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "renderMeshesData"
+      ],
+      "conditional_data": [
+        "outerCagesData"
+      ],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "ValidateEditableMeshTriangleArea"
+      ],
+      "diagnostic_keys": [
+        "MeshGeometry_ZeroAreaTriangle"
+      ]
+    },
+    {
+      "module": "TriangleCountBounded",
+      "group": "validationFolders",
+      "path": "validationFolders/TriangleCountBounded/TriangleCountBounded.lua",
+      "sha256": "f4da56386a70ac962229faa8a56f2f82c2a275f1e54f574fee21bd9c1bd012c2",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING",
+        "RIGID_ACCESSORY",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "GetEditableMeshTriCount"
+      ],
+      "diagnostic_keys": [
+        "MeshGeometry_TotalTriangleCountExceeded",
+        "MeshGeometry_TriangleCountExceeded"
+      ]
+    },
+    {
+      "module": "VertexColorsOpaque",
+      "group": "validationFolders",
+      "path": "validationFolders/VertexColorsOpaque/VertexColorsOpaque.lua",
+      "sha256": "3b8cb9f821be0e0805605f10b4687e37ae90e5b563a20d0e4d658ef6b0aa830f",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING",
+        "RIGID_ACCESSORY",
+        "TORSO_AND_LIMBS"
+      ],
+      "required_data": [
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "ValidateEditableMeshVertColors"
+      ],
+      "diagnostic_keys": [
+        "VertexColors_NotOpaque"
+      ]
+    },
+    {
+      "module": "VertexDensityBounded",
+      "group": "validationFolders",
+      "path": "validationFolders/VertexDensityBounded/VertexDensityBounded.lua",
+      "sha256": "76f08093962214441392dd59697912077a735c1f618093bed6e33b104d794b26",
+      "categories": [
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING"
+      ],
+      "required_data": [
+        "renderMeshesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "GetEditableMeshMaxNearbyVerticesCollisions"
+      ],
+      "diagnostic_keys": [
+        "MeshGeometry_VertexDensityExceeded"
+      ]
+    },
+    {
+      "module": "VerticesNotCoincident",
+      "group": "validationFolders",
+      "path": "validationFolders/VerticesNotCoincident/VerticesNotCoincident.lua",
+      "sha256": "d4c83e673f9d0d6e51ef42b2fb0cb88f1f7ac5b989e43f4214788a216373c36b",
+      "categories": [
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING"
+      ],
+      "required_data": [
+        "innerCagesData",
+        "outerCagesData"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "GetEditableMeshVerticesSimilarityRate"
+      ],
+      "diagnostic_keys": [
+        "VerticesNotCoincident_TooManySimilar"
+      ]
+    },
+    {
+      "module": "WrapTextureValid",
+      "group": "validationFolders",
+      "path": "validationFolders/WrapTextureValid/WrapTextureValid.lua",
+      "sha256": "e0a51b966121e5ae4042775c84470c81ac4b7d52acd291ba279429e261477805",
+      "categories": [
+        "MAKEUP"
+      ],
+      "required_data": [
+        "consumerConfig",
+        "rootInstance"
+      ],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [
+        "ValidateEditableMeshUVValuesInReference"
+      ],
+      "diagnostic_keys": [
+        "WrapTexture_FailedToLoadCage",
+        "WrapTexture_FailedToLoadUV",
+        "WrapTexture_InvalidMaxBound",
+        "WrapTexture_InvalidMinBound",
+        "WrapTexture_InvalidUV",
+        "WrapTexture_NoCage"
+      ]
+    },
+    {
+      "module": "Measure_Animation_Duration",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Animation_Duration/Measure_Animation_Duration.lua",
+      "sha256": "6c41727b9c2e39b48b9d291108ce1076c5bf206e0314315a721793bf6bcf466e",
+      "categories": [
+        "EMOTE_ANIMATION"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSFail_AnimationTooLong",
+        "AQSFail_AnimationTooShort"
+      ]
+    },
+    {
+      "module": "Measure_Cage_Distance_Head",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Cage_Distance_Head/Measure_Cage_Distance_Head.lua",
+      "sha256": "20db732e50c75dcb6563fccda77791f5d9e20f4285ddda120e4feff3cd997a11",
+      "categories": [
+        "DYNAMIC_HEAD"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSWarn_CageMeshDistanceHead",
+        "MeasureCageMeshDistanceHead_CageInsideMesh",
+        "MeasureCageMeshDistanceHead_CageTooFar"
+      ]
+    },
+    {
+      "module": "Measure_Cage_Mesh_Distance",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Cage_Mesh_Distance/Measure_Cage_Mesh_Distance.lua",
+      "sha256": "4718d796ee65e5ee4cad4ca30051c93670c992b953c58cda6031f2aebc0e7ea7",
+      "categories": [
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSWarn_CageMeshDistance",
+        "MeasureCageMeshDistance_CageInsideMesh",
+        "MeasureCageMeshDistance_CageTooFar"
+      ]
+    },
+    {
+      "module": "Measure_Cage_Mesh_Distance_Avatar",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Cage_Mesh_Distance_Avatar/Measure_Cage_Mesh_Distance_Avatar.lua",
+      "sha256": "b7c4d0d3db8bafef014adeaee4ba4b5234ad8eea418a081067dba2175553b8cd",
+      "categories": [
+        "FULL_BODY"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSWarn_CageMeshDistanceAvatar",
+        "MeasureCageMeshDistanceAvatar_CageInsideMesh",
+        "MeasureCageMeshDistanceAvatar_CageTooFar"
+      ]
+    },
+    {
+      "module": "Measure_Cage_Part_Placement",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Cage_Part_Placement/Measure_Cage_Part_Placement.lua",
+      "sha256": "8f1f2ce7081e521228027c3e08d458f40112f211ce307aee401989e8233d32f3",
+      "categories": [
+        "LAYERED_CLOTHING"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSFail_CagePartPlacement",
+        "AQSFail_CagePartVertexCount",
+        "AQSWarn_MissingData"
+      ]
+    },
+    {
+      "module": "Measure_Cage_Relevancy",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Cage_Relevancy/Measure_Cage_Relevancy.lua",
+      "sha256": "0a4fcb407caebb1536644e5a65412df091cbf85a255c2b34fc1a9dbae66965af",
+      "categories": [
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSWarn_CageRelevancy",
+        "MeasureCageRelevancy"
+      ]
+    },
+    {
+      "module": "Measure_Cage_UV",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Cage_UV/Measure_Cage_UV.lua",
+      "sha256": "e41c972adda37a29b2ee3b9ed443f3392ffea7f0cf53b77d9b2070dd08329698",
+      "categories": [
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSFail_CageUV",
+        "AQSWarn_CageUV",
+        "MeasureCageUV"
+      ]
+    },
+    {
+      "module": "Measure_Cage_UV_Avatar",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Cage_UV_Avatar/Measure_Cage_UV_Avatar.lua",
+      "sha256": "ee498daba0e39d1e33302b362f9363ffdb18363e49a5d4a4fbb05560e2e55755",
+      "categories": [
+        "FULL_BODY"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSFail_CageUV",
+        "AQSWarn_CageUV",
+        "MeasureCageUV"
+      ]
+    },
+    {
+      "module": "Measure_Degen_Triangles",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Degen_Triangles/Measure_Degen_Triangles.lua",
+      "sha256": "a8327715cec8c7314e7c1b33667806f5a5a853e87c37f6463725311eeccf86dd",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "FULL_BODY",
+        "LAYERED_CLOTHING",
+        "RIGID_ACCESSORY"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSWarn_DegenTriangles",
+        "AQSWarn_MissingData"
+      ]
+    },
+    {
+      "module": "Measure_Dynamic_Head",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Dynamic_Head/Measure_Dynamic_Head.lua",
+      "sha256": "9a1f23d66aea6968568bcd417afaf011a66cc48f821bb89d5c9eed38b7c81faf",
+      "categories": [
+        "DYNAMIC_HEAD"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSWarn_DynamicHead",
+        "DynamicHeadCageMisaligned",
+        "DynamicHeadHappyNotShown",
+        "DynamicHeadLeftEyeNotClose",
+        "DynamicHeadMISSINGCAGE",
+        "DynamicHeadMouthNotOpen",
+        "DynamicHeadNOFACS",
+        "DynamicHeadRightEyeNotClose",
+        "DynamicHeadSadNotShown"
+      ]
+    },
+    {
+      "module": "Measure_Dynamic_Head_ML_Hybrid",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Dynamic_Head_ML_Hybrid/Measure_Dynamic_Head_ML_Hybrid.lua",
+      "sha256": "52564d16503616f9de836168fba4fade466825de9a2f7d7cf9ea9da13182b439",
+      "categories": [
+        "DYNAMIC_HEAD"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSWarn_DynamicHead",
+        "DynamicHeadCageMisalignedLeftEye",
+        "DynamicHeadCageMisalignedMouth",
+        "DynamicHeadCageMisalignedRightEye",
+        "DynamicHeadHappyNotShown",
+        "DynamicHeadLeftEyeNotClose",
+        "DynamicHeadMISSINGCAGE",
+        "DynamicHeadMouthNotOpen",
+        "DynamicHeadNOFACS",
+        "DynamicHeadRightEyeNotClose",
+        "DynamicHeadSadNotShown",
+        "FacialFeaturePresence_EyesMissing",
+        "FacialFeaturePresence_MouthMissing",
+        "FacsDeformation_HappyNotShown",
+        "FacsDeformation_LeftEyeNotClose",
+        "FacsDeformation_MouthNotOpen",
+        "FacsDeformation_RightEyeNotClose",
+        "FacsDeformation_SadNotShown",
+        "RenderedAnimation_RequiredExpressionsMissing"
+      ]
+    },
+    {
+      "module": "Measure_Joint_Number",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Joint_Number/Measure_Joint_Number.lua",
+      "sha256": "156ac99523699f9622c43af9e8daa659805f9b5fd5a0b9d4bb80070f1f125fb0",
+      "categories": [
+        "FULL_BODY"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSWarn_JointNumber",
+        "AQSWarn_MissingData"
+      ]
+    },
+    {
+      "module": "Measure_Mesh_Island_ML",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Mesh_Island_ML/Measure_Mesh_Island_ML.lua",
+      "sha256": "73fa0ec5024d9fe10b7a7438a08de44ffd5e087df7627ff0b6f47f1d2a2223fe",
+      "categories": [
+        "FULL_BODY"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSFail_MeshIslandML"
+      ]
+    },
+    {
+      "module": "Measure_Mesh_Island_Volume",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Mesh_Island_Volume/Measure_Mesh_Island_Volume.lua",
+      "sha256": "e5d95efb20918895b66019ac01e857d2be1353c2832e8de2ce0d1caf9a65b35e",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "FULL_BODY"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSFail_TooManyDisconnectedComponents",
+        "AQSWarn_MeshIslandVolume",
+        "AQSWarn_MissingData"
+      ]
+    },
+    {
+      "module": "Measure_Mesh_Manifold",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Mesh_Manifold/Measure_Mesh_Manifold.lua",
+      "sha256": "f9294665b99f0ec7bb69b512a297a9dacd5e3dd005824c7030b17e5b244b50a3",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "FULL_BODY",
+        "LAYERED_CLOTHING",
+        "RIGID_ACCESSORY"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSWarn_MeshManifold",
+        "AQSWarn_MissingData"
+      ]
+    },
+    {
+      "module": "Measure_Mesh_Outside_OuterCage",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Mesh_Outside_OuterCage/Measure_Mesh_Outside_OuterCage.lua",
+      "sha256": "80489e377288872a251aafbac56f3e2149f22839b6e4de29d8289e5785bbc794",
+      "categories": [
+        "EYEBROW_EYELASH",
+        "LAYERED_CLOTHING"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSWarn_MeshOutsideOuterCage",
+        "MeasureMeshOutsideOuterCage"
+      ]
+    },
+    {
+      "module": "Measure_Mesh_Watertight",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Mesh_Watertight/Measure_Mesh_Watertight.lua",
+      "sha256": "519dbf5e46371683d9c339ea93b5309777d990d7da3af2310b40f71e782060e4",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "FULL_BODY",
+        "LAYERED_CLOTHING",
+        "RIGID_ACCESSORY"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSWarn_MeshNotWatertight",
+        "AQSWarn_MissingData"
+      ]
+    },
+    {
+      "module": "Measure_Texture_Complexity",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Texture_Complexity/Measure_Texture_Complexity.lua",
+      "sha256": "25a1239a27be8a21072f17d6df226d9bfbf3ae1d0854c3d0916cef2956b05a45",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "FULL_BODY",
+        "LAYERED_CLOTHING",
+        "RIGID_ACCESSORY"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSWarn_MissingData",
+        "AQSWarn_TextureComplexity"
+      ]
+    },
+    {
+      "module": "Measure_Texture_Resolution",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Texture_Resolution/Measure_Texture_Resolution.lua",
+      "sha256": "77f8553ba7ad3514c6baadae4bb569ecf5ad66f29fc1ce809feeaffcc39090e4",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "FULL_BODY",
+        "LAYERED_CLOTHING",
+        "RIGID_ACCESSORY"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSWarn_MissingData",
+        "AQSWarn_TextureResolution"
+      ]
+    },
+    {
+      "module": "Measure_Triangle_Intersection",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Triangle_Intersection/Measure_Triangle_Intersection.lua",
+      "sha256": "3b5c222559d8ba1643bb021dc91f742223d2c60c83a6c5ce70c6d01eea8eaf62",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "FULL_BODY",
+        "LAYERED_CLOTHING",
+        "RIGID_ACCESSORY"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSWarn_MissingData",
+        "AQSWarn_TriangleIntersection"
+      ]
+    },
+    {
+      "module": "Measure_UV_Bound",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_UV_Bound/Measure_UV_Bound.lua",
+      "sha256": "e4632bba1d0cb1199dc81d8bfaef13a9707935c3d3f24a39841a01eb03bccae2",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "FULL_BODY",
+        "LAYERED_CLOTHING",
+        "RIGID_ACCESSORY"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSWarn_MissingData",
+        "AQSWarn_UVBound"
+      ]
+    },
+    {
+      "module": "Measure_Vertex_Similarity",
+      "group": "assetQualityFolders",
+      "path": "assetQualityFolders/Measure_Vertex_Similarity/Measure_Vertex_Similarity.lua",
+      "sha256": "7a6f0b1fcb498780c5a212d8f53961bdf376bfeb7d3ed740c5d5512dcd02f57c",
+      "categories": [
+        "DYNAMIC_HEAD",
+        "EYEBROW_EYELASH",
+        "FULL_BODY",
+        "LAYERED_CLOTHING",
+        "RIGID_ACCESSORY"
+      ],
+      "required_data": [],
+      "conditional_data": [],
+      "prerequisite_tests": [],
+      "native_calls": [],
+      "diagnostic_keys": [
+        "AQSWarn_MissingData",
+        "AQSWarn_VertexSimilarity"
+      ]
+    }
+  ],
+  "native_service_references": {
+    "ReportUGCValidationCounter": [
+      {
+        "path": "Analytics.lua",
+        "line": 180
+      }
+    ],
+    "ReportUGCValidationFailureTelemetry": [
+      {
+        "path": "Analytics.lua",
+        "line": 200
+      }
+    ],
+    "ReportUGCValidationTelemetry": [
+      {
+        "path": "Analytics.lua",
+        "line": 250
+      }
+    ],
+    "CreateEditableImageOriginalSizeAsync": [
+      {
+        "path": "util/createEditableInstancesForContext.lua",
+        "line": 31
+      }
+    ],
+    "CreateEditableMeshFromBinaryStringRobloxOnly": [
+      {
+        "path": "util/createTestValidationContext.lua",
+        "line": 25
+      },
+      {
+        "path": "util/preloadEditablesFromRootInstance.lua",
+        "line": 26
+      }
+    ],
+    "CreateEditableImageFromBinaryStringRobloxOnly": [
+      {
+        "path": "util/createTestValidationContext.lua",
+        "line": 33
+      },
+      {
+        "path": "util/preloadEditablesFromRootInstance.lua",
+        "line": 29
+      }
+    ],
+    "GetEditableMeshVerts": [
+      {
+        "path": "util/getMeshMinMax.lua",
+        "line": 20
+      },
+      {
+        "path": "util/getMeshSize.lua",
+        "line": 8
+      },
+      {
+        "path": "util/getMeshVerts.lua",
+        "line": 19
+      },
+      {
+        "path": "validationFolders/CageModifiedAreaValid/CageModifiedAreaValid.lua",
+        "line": 217
+      },
+      {
+        "path": "validationFolders/MeshBoundsValid/MeshBoundsValid.lua",
+        "line": 186
+      }
+    ],
+    "ResetCollisionFidelity": [
+      {
+        "path": "util/resetPhysicsData.lua",
+        "line": 32
+      }
+    ],
+    "GetPropertyValue": [
+      {
+        "path": "util/TexturePackUtils.lua",
+        "line": 32
+      }
+    ],
+    "CanLoadAsset": [
+      {
+        "path": "validation/validateCanLoad.lua",
+        "line": 11
+      },
+      {
+        "path": "validationFolders/DescendantIdsNotMissing/DescendantIdsNotMissing.lua",
+        "line": 27
+      }
+    ],
+    "ValidateSkinnedEditableMesh": [
+      {
+        "path": "validation/validateDescendantMeshMetrics.lua",
+        "line": 45
+      }
+    ],
+    "ValidateSkinnedMesh": [
+      {
+        "path": "validation/validateDescendantMeshMetrics.lua",
+        "line": 65
+      }
+    ],
+    "GetDynamicHeadMeshInactiveControls": [
+      {
+        "path": "validation/validateDynamicHeadData.lua",
+        "line": 3
+      }
+    ],
+    "ValidateEditableMeshFacialBounds": [
+      {
+        "path": "validation/validateDynamicHeadData.lua",
+        "line": 41
+      }
+    ],
+    "GetEditableCagingRelevancyMetrics": [
+      {
+        "path": "validation/validateLCCagingRelevancy.lua",
+        "line": 20
+      }
+    ],
+    "GetSkinnedJointNamesFromEditableMesh": [
+      {
+        "path": "validation/ValidateMeshPartOnlySkinnedToR15.lua",
+        "line": 47
+      },
+      {
+        "path": "validationFolders/BodySkinnedToSchema/BodySkinnedToSchema.lua",
+        "line": 16
+      },
+      {
+        "path": "validationFolders/LCSkinnedToSchema/LCSkinnedToSchema.lua",
+        "line": 29
+      }
+    ],
+    "ValidatePropertiesSensible": [
+      {
+        "path": "validation/ValidatePropertiesSensible.lua",
+        "line": 38
+      },
+      {
+        "path": "validationFolders/PropertiesSensible/PropertiesSensible.lua",
+        "line": 51
+      }
+    ],
+    "CalculateEditableMeshInsideMeshPercentage": [
+      {
+        "path": "validation/validateRenderMeshInsideOuterCageMesh.lua",
+        "line": 29
+      }
+    ],
+    "GetEditableMeshSkinningTransferJointsInfo": [
+      {
+        "path": "validation/validateSkinningTransfer.lua",
+        "line": 28
+      },
+      {
+        "path": "validationFolders/LCSkinnedToSchema/LCSkinnedToSchema.lua",
+        "line": 31
+      }
+    ],
+    "CheckEditableMeshInCameraFrustum": [
+      {
+        "path": "validation/validateThumbnailConfiguration.lua",
+        "line": 50
+      },
+      {
+        "path": "validationFolders/ThumbnailConfigValid/ThumbnailConfigValid.lua",
+        "line": 84
+      }
+    ],
+    "CalculateBodyMaxCageDistance": [
+      {
+        "path": "validationFolders/BodyPartCageDistanceValid/BodyPartCageDistanceValid.lua",
+        "line": 61
+      }
+    ],
+    "CalculateAverageEditableCageMeshDistance": [
+      {
+        "path": "validationFolders/CageMeshDistanceBounded/CageMeshDistanceBounded.lua",
+        "line": 44
+      }
+    ],
+    "CalculateEditableMeshNumModifiedCageUVsInSet": [
+      {
+        "path": "validationFolders/CageModifiedAreaValid/CageModifiedAreaValid.lua",
+        "line": 144
+      },
+      {
+        "path": "validationFolders/CageModifiedAreaValid/CageModifiedAreaValid.lua",
+        "line": 175
+      }
+    ],
+    "CalculateEditableMeshModifiedCageBoundingBox": [
+      {
+        "path": "validationFolders/CageModifiedAreaValid/CageModifiedAreaValid.lua",
+        "line": 209
+      }
+    ],
+    "ValidateEditableMeshCageUVTriangleArea": [
+      {
+        "path": "validationFolders/CageUVAreaValid/CageUVAreaValid.lua",
+        "line": 34
+      }
+    ],
+    "CalculateEditableMeshUniqueUVCount": [
+      {
+        "path": "validationFolders/CageUVCountValid/CageUVCountValid.lua",
+        "line": 42
+      }
+    ],
+    "ValidateEditableMeshUVDuplicates": [
+      {
+        "path": "validationFolders/CageUVNoDuplicates/CageUVNoDuplicates.lua",
+        "line": 49
+      }
+    ],
+    "ValidateEditableMeshUVValuesInReference": [
+      {
+        "path": "validationFolders/CageUVValuesCorrect/CageUVValuesCorrect.lua",
+        "line": 42
+      },
+      {
+        "path": "validationFolders/WrapTextureValid/WrapTextureValid.lua",
+        "line": 99
+      }
+    ],
+    "GetDynamicHeadEditableMeshInactiveControls": [
+      {
+        "path": "validationFolders/DynamicHeadControlsActive/DynamicHeadControlsActive.lua",
+        "line": 46
+      }
+    ],
+    "ValidateDynamicHeadEditableMesh": [
+      {
+        "path": "validationFolders/DynamicHeadFacsPresent/DynamicHeadFacsPresent.lua",
+        "line": 24
+      }
+    ],
+    "GetMinAndMaxMeshSizeAcrossAllFacs": [
+      {
+        "path": "validationFolders/FacsHeadConsistency/FacsHeadConsistency.lua",
+        "line": 19
+      }
+    ],
+    "GetMaximalJointDistancesWithinFacs": [
+      {
+        "path": "validationFolders/FacsJointBoundsValid/FacsJointBoundsValid.lua",
+        "line": 37
+      }
+    ],
+    "GetFacsDrivenJointNamesFromEditableMesh": [
+      {
+        "path": "validationFolders/FacsNotDrivingSchema/FacsNotDrivingSchema.lua",
+        "line": 17
+      }
+    ],
+    "ValidateHSRMeshIds": [
+      {
+        "path": "validationFolders/HSRMeshIdsMatch/HSRMeshIdsMatch.lua",
+        "line": 111
+      }
+    ],
+    "GetLayeredClothingPostDeformationSizeAsync": [
+      {
+        "path": "validationFolders/LCDeformationWithinBounds/LCDeformationWithinBounds.lua",
+        "line": 52
+      }
+    ],
+    "GetLayeredClothingPostDeformationSize": [
+      {
+        "path": "validationFolders/LCDeformationWithinBounds/LCDeformationWithinBounds.lua",
+        "line": 58
+      }
+    ],
+    "IsDeformedLayeredClothingOutOfRenderBounds": [
+      {
+        "path": "validationFolders/LCWithinRenderBounds/LCWithinRenderBounds.lua",
+        "line": 64
+      }
+    ],
+    "ValidateLeaderSkinnedVertsNearCageIslands": [
+      {
+        "path": "validationFolders/LeaderSkinnedVertsNearCageIslands/LeaderSkinnedVertsNearCageIslands.lua",
+        "line": 36
+      }
+    ],
+    "GetEditableImageSize": [
+      {
+        "path": "validationFolders/MakeupDecalValid/MakeupDecalValid.lua",
+        "line": 58
+      },
+      {
+        "path": "validationFolders/SurfaceAppearanceTexturesBounded/SurfaceAppearanceTexturesBounded.lua",
+        "line": 92
+      },
+      {
+        "path": "validationFolders/TextureSizeBounded/TextureSizeBounded.lua",
+        "line": 38
+      }
+    ],
+    "GetEditableMeshTriCount": [
+      {
+        "path": "validationFolders/NoCoplanarTriangles/NoCoplanarTriangles.lua",
+        "line": 62
+      },
+      {
+        "path": "validationFolders/TriangleCountBounded/TriangleCountBounded.lua",
+        "line": 26
+      },
+      {
+        "path": "validationFolders/TriangleCountBounded/TriangleCountBounded.lua",
+        "line": 48
+      }
+    ],
+    "IsEditableMeshNumCoplanarIntersectionsOverLimit": [
+      {
+        "path": "validationFolders/NoCoplanarTriangles/NoCoplanarTriangles.lua",
+        "line": 65
+      }
+    ],
+    "GetSerializedSizeExcludingCollisionAsync": [
+      {
+        "path": "validationFolders/SerializedAssetSizeBounded/SerializedAssetSizeBounded.lua",
+        "line": 56
+      }
+    ],
+    "AreInstanceTreesEquivalent": [
+      {
+        "path": "validationFolders/SingleInstanceSelected/SingleInstanceSelected.lua",
+        "line": 28
+      }
+    ],
+    "CalculateEditableMeshTotalSurfaceArea": [
+      {
+        "path": "validationFolders/SurfaceAreaBounded/SurfaceAreaBounded.lua",
+        "line": 24
+      }
+    ],
+    "DoesSurfaceAppearanceMatchTexturePackAsync": [
+      {
+        "path": "validationFolders/TexturePackConsistent/TexturePackConsistent.lua",
+        "line": 95
+      }
+    ],
+    "GetExpectedTposeRotation": [
+      {
+        "path": "validationFolders/TposeAdjustmentSensible/TposeAdjustmentSensible.lua",
+        "line": 50
+      }
+    ],
+    "ValidateEditableMeshTriangleArea": [
+      {
+        "path": "validationFolders/TriangleAreaValid/TriangleAreaValid.lua",
+        "line": 19
+      }
+    ],
+    "ValidateEditableMeshVertColors": [
+      {
+        "path": "validationFolders/VertexColorsOpaque/VertexColorsOpaque.lua",
+        "line": 4
+      },
+      {
+        "path": "validationFolders/VertexColorsOpaque/VertexColorsOpaque.lua",
+        "line": 41
+      }
+    ],
+    "GetEditableMeshMaxNearbyVerticesCollisions": [
+      {
+        "path": "validationFolders/VertexDensityBounded/VertexDensityBounded.lua",
+        "line": 21
+      }
+    ],
+    "GetEditableMeshVerticesSimilarityRate": [
+      {
+        "path": "validationFolders/VerticesNotCoincident/VerticesNotCoincident.lua",
+        "line": 38
+      }
+    ]
+  }
+}

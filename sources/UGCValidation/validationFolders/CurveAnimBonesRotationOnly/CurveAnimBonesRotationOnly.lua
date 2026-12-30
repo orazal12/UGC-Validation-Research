@@ -1,0 +1,43 @@
+local root = script.Parent.Parent.Parent
+
+local Types = require(root.util.Types)
+local ValidationEnums = require(root.validationSystem.ValidationEnums)
+local ErrorSourceStrings = require(root.validationSystem.ErrorSourceStrings)
+local CurveAnimBoneHierarchyUtils = require(root.util.CurveAnimBoneHierarchyUtils)
+local CurveAnimTranslationUtils = require(root.util.CurveAnimTranslationUtils)
+
+local FIntUGCValidateBoneTranslationMaxDistanceHundredths =
+	game:DefineFastInt("UGCValidateBoneTranslationMaxDistanceHundredths", 100)
+
+local CurveAnimBonesRotationOnly = {}
+
+CurveAnimBonesRotationOnly.categories =
+	{ ValidationEnums.UploadCategory.EMOTE_ANIMATION, ValidationEnums.UploadCategory.ANIMATION }
+CurveAnimBonesRotationOnly.requiredData = {
+	ValidationEnums.SharedDataMember.curveAnimations,
+}
+CurveAnimBonesRotationOnly.conditionalData = { ValidationEnums.SharedDataMember.curveAnimBoneData }
+CurveAnimBonesRotationOnly.expectedFailures = {}
+CurveAnimBonesRotationOnly.prereqTests = { ValidationEnums.ValidationModule.CurveAnimDataAvailable }
+
+CurveAnimBonesRotationOnly.run = function(reporter: Types.ValidationReporter, data: Types.SharedData)
+	local maxDistance = FIntUGCValidateBoneTranslationMaxDistanceHundredths / 100
+
+	for _, inst in data.curveAnimations do
+		local curveAnim = inst :: CurveAnimation
+		for _, desc in curveAnim:GetDescendants() do
+			if desc:IsA("Folder") and CurveAnimBoneHierarchyUtils.isBoneFolderName(desc.Name) then
+				local exceeds, distance = CurveAnimTranslationUtils.translationExceedsThreshold(desc, maxDistance)
+				if exceeds then
+					reporter:fail(ErrorSourceStrings.Keys.CurveAnim_BoneTranslationExceedsThreshold, {
+						boneName = desc.Name,
+						distance = string.format("%.3f", distance),
+						maxDistance = string.format("%.3f", maxDistance),
+					})
+				end
+			end
+		end
+	end
+end
+
+return CurveAnimBonesRotationOnly :: Types.ValidationModule

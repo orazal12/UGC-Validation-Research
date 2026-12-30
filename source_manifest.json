@@ -1,0 +1,2457 @@
+[
+  {
+    "path": "sources/UGCValidation/Analytics.lua",
+    "bytes": 13574,
+    "sha256": "c5c2c2203ce17ac5cb325b6223d0065a613a4482ca2fcd79ede62139e9a18c06"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Animation_Duration/Measure_Animation_Duration.lua",
+    "bytes": 2365,
+    "sha256": "6c41727b9c2e39b48b9d291108ce1076c5bf206e0314315a721793bf6bcf466e"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Cage_Distance_Head/Measure_Cage_Distance_Head.lua",
+    "bytes": 2130,
+    "sha256": "20db732e50c75dcb6563fccda77791f5d9e20f4285ddda120e4feff3cd997a11"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Cage_Mesh_Distance/Measure_Cage_Mesh_Distance.lua",
+    "bytes": 2076,
+    "sha256": "4718d796ee65e5ee4cad4ca30051c93670c992b953c58cda6031f2aebc0e7ea7"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Cage_Mesh_Distance_Avatar/Measure_Cage_Mesh_Distance_Avatar.lua",
+    "bytes": 2084,
+    "sha256": "b7c4d0d3db8bafef014adeaee4ba4b5234ad8eea418a081067dba2175553b8cd"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Cage_Part_Placement/Measure_Cage_Part_Placement.lua",
+    "bytes": 2704,
+    "sha256": "8f1f2ce7081e521228027c3e08d458f40112f211ce307aee401989e8233d32f3"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Cage_Relevancy/Measure_Cage_Relevancy.lua",
+    "bytes": 1581,
+    "sha256": "0a4fcb407caebb1536644e5a65412df091cbf85a255c2b34fc1a9dbae66965af"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Cage_UV/Measure_Cage_UV.lua",
+    "bytes": 4495,
+    "sha256": "e41c972adda37a29b2ee3b9ed443f3392ffea7f0cf53b77d9b2070dd08329698"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Cage_UV_Avatar/Measure_Cage_UV_Avatar.lua",
+    "bytes": 4206,
+    "sha256": "ee498daba0e39d1e33302b362f9363ffdb18363e49a5d4a4fbb05560e2e55755"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Degen_Triangles/Measure_Degen_Triangles.lua",
+    "bytes": 2207,
+    "sha256": "a8327715cec8c7314e7c1b33667806f5a5a853e87c37f6463725311eeccf86dd"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Dynamic_Head/Measure_Dynamic_Head.lua",
+    "bytes": 3156,
+    "sha256": "9a1f23d66aea6968568bcd417afaf011a66cc48f821bb89d5c9eed38b7c81faf"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Dynamic_Head_ML_Hybrid/Measure_Dynamic_Head_ML_Hybrid.lua",
+    "bytes": 9454,
+    "sha256": "52564d16503616f9de836168fba4fade466825de9a2f7d7cf9ea9da13182b439"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Joint_Number/Measure_Joint_Number.lua",
+    "bytes": 1319,
+    "sha256": "156ac99523699f9622c43af9e8daa659805f9b5fd5a0b9d4bb80070f1f125fb0"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Mesh_Island_ML/Measure_Mesh_Island_ML.lua",
+    "bytes": 1640,
+    "sha256": "73fa0ec5024d9fe10b7a7438a08de44ffd5e087df7627ff0b6f47f1d2a2223fe"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Mesh_Island_Volume/Measure_Mesh_Island_Volume.lua",
+    "bytes": 2594,
+    "sha256": "e5d95efb20918895b66019ac01e857d2be1353c2832e8de2ce0d1caf9a65b35e"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Mesh_Manifold/Measure_Mesh_Manifold.lua",
+    "bytes": 1413,
+    "sha256": "f9294665b99f0ec7bb69b512a297a9dacd5e3dd005824c7030b17e5b244b50a3"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Mesh_Outside_OuterCage/Measure_Mesh_Outside_OuterCage.lua",
+    "bytes": 1696,
+    "sha256": "80489e377288872a251aafbac56f3e2149f22839b6e4de29d8289e5785bbc794"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Mesh_Watertight/Measure_Mesh_Watertight.lua",
+    "bytes": 1703,
+    "sha256": "519dbf5e46371683d9c339ea93b5309777d990d7da3af2310b40f71e782060e4"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Texture_Complexity/Measure_Texture_Complexity.lua",
+    "bytes": 1485,
+    "sha256": "25a1239a27be8a21072f17d6df226d9bfbf3ae1d0854c3d0916cef2956b05a45"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Texture_Resolution/Measure_Texture_Resolution.lua",
+    "bytes": 1609,
+    "sha256": "77f8553ba7ad3514c6baadae4bb569ecf5ad66f29fc1ce809feeaffcc39090e4"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Triangle_Intersection/Measure_Triangle_Intersection.lua",
+    "bytes": 2520,
+    "sha256": "3b5c222559d8ba1643bb021dc91f742223d2c60c83a6c5ce70c6d01eea8eaf62"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_UV_Bound/Measure_UV_Bound.lua",
+    "bytes": 1922,
+    "sha256": "e4632bba1d0cb1199dc81d8bfaef13a9707935c3d3f24a39841a01eb03bccae2"
+  },
+  {
+    "path": "sources/UGCValidation/assetQualityFolders/Measure_Vertex_Similarity/Measure_Vertex_Similarity.lua",
+    "bytes": 2433,
+    "sha256": "7a6f0b1fcb498780c5a212d8f53961bdf376bfeb7d3ed740c5d5512dcd02f57c"
+  },
+  {
+    "path": "sources/UGCValidation/Constants.lua",
+    "bytes": 21460,
+    "sha256": "c0f3ce8cdc786cfa856f1c9435d8a67f2e333aaa666951d0be8cab328e5e4c98"
+  },
+  {
+    "path": "sources/UGCValidation/ConstantsInterface.lua",
+    "bytes": 3380,
+    "sha256": "0fdfe91c4fcc617ccc646afc06a5f0fc4b7e98a4bd1fd97e30ef4b560e97d975"
+  },
+  {
+    "path": "sources/UGCValidation/ConstantsTransparencyValidation.lua",
+    "bytes": 4805,
+    "sha256": "db0a9170391dd376068ba021e22eac3981b68c90b37f127f69dc6cc94d23a14e"
+  },
+  {
+    "path": "sources/UGCValidation/EyelashCageUVReferenceValues.lua",
+    "bytes": 1010,
+    "sha256": "a85d673c51f12f82b8dd8d18ea4b5e904f8f413ede050225a296c9fe670d475e"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureEngineAssetQualityV2SummaryFromUrl.lua",
+    "bytes": 90,
+    "sha256": "df4ec14c7ce614b2615d899975d9bcf4ba88df6a9ef45e93a8308a1edbae68dd"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureEngineDebugUGCValidationViaLocalRCC.lua",
+    "bytes": 91,
+    "sha256": "ad2f3255c428fe459217109d6e7341259912eb070a11e29b62c64796e74e9712"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureEngineSplitHumanoidRigDescriptionInUpload.lua",
+    "bytes": 97,
+    "sha256": "080e7768bb3585b2e204f5060d7aa56c7cfffd4f7a059087c7ea058b65073e41"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureEngineUGCValidateEmoteAnimationExport.lua",
+    "bytes": 93,
+    "sha256": "b70177183731dae9b737ed1229c4113ffa27395527fe239f7269425239374946"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureEngineUGCValidateFACSJointTransformsWithinBounds.lua",
+    "bytes": 115,
+    "sha256": "d77c0ee04fb34d6b9242aaa7399983357d970cdd0795653512b92557c415c9ca"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureEngineUGCValidateInstanceTreesEquivalent.lua",
+    "bytes": 96,
+    "sha256": "07086b6171c61c6a368bfbe2d78bb5dca61cf3fcd919519ec935b230d831bda3"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureEngineUGCValidateLeaderVertsNearCageIslands.lua",
+    "bytes": 99,
+    "sha256": "c807408971748045a93e1998854bdcd6491e564e50353e96febfeb1619cad0d1"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureEngineUGCValidateMeshPartBoundsFromRules.lua",
+    "bytes": 96,
+    "sha256": "364b78164b3f9d2f76b9b775a8e9b15031f688de6566caed964d2ceaf18eeb84"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureEngineUGCValidateMinMaxMeshSizeAcrossAllFacs.lua",
+    "bytes": 100,
+    "sha256": "3a51ef136b971682800ba3c421c4fba6ff2d6096c814d8957a673683897567c8"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureEngineUGCValidatePropertiesSensible.lua",
+    "bytes": 92,
+    "sha256": "e8edd924f4e465bf72eb5333ae2e3d5d537f5de7300bee1d6348825dc2251cd8"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureEngineUGCValidateSerializeExcludeCollisionPhysics.lua",
+    "bytes": 105,
+    "sha256": "349f2d3c800eb60304fa04d197fa08b797d2bd4a7b9ebf8cd1320d105bb8e30a"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureEngineUGCValidateTPoseAdjustment.lua",
+    "bytes": 88,
+    "sha256": "ea724bd13f858dd72e16e7e9f7ef6be3414d9b49c942805389bcc231b3aa3f69"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureEngineUGCValidationConsolidateAccessorySkinning.lua",
+    "bytes": 103,
+    "sha256": "9dffc9a3f258863f74d233f33bd403a8f1c86b5cec2b09a91632fa035bddca48"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureEngineUGCValidationExactLCDeformationSize.lua",
+    "bytes": 97,
+    "sha256": "7d5626d57b031cbfd063e8d4a0402a3a50160d95db5b24bec440ccab7b86838f"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureEngineUGCValidationGetImageTransparency.lua",
+    "bytes": 95,
+    "sha256": "80b397a69f5c6a93744de307866c57d70d6cdc9efd2f9c2d24e1d1bfe75ae877"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureEngineUGCValidationIECTelemetry.lua",
+    "bytes": 87,
+    "sha256": "b63761de43c67ebea9f49aa845b6610186fb3d4fbbf46aba90bbc441cbb9354c"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureEngineUGCValidationLCOOB.lua",
+    "bytes": 80,
+    "sha256": "269a819850616937d406a76f28da31de789117fcb99cfaa477ca7677d3c84b96"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureEngineUGCValidationReportScriptTime.lua",
+    "bytes": 91,
+    "sha256": "1e79ca751d4932b2bf6d81e59cf9dc08df174445acaaabf5214cc466b4d2869d"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureIsValidR15Plus.lua",
+    "bytes": 93,
+    "sha256": "33674ecb6d985408dcb9f1c9a92712a0c82d88c1a817de9621374309895a7ce3"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureLayeredClothingDecomposition.lua",
+    "bytes": 84,
+    "sha256": "067e2a54cd6c4028a0394af2af34df56e9801bc68deed263a29081566ced997f"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureUGCValidateCheckFacsDisableOverride.lua",
+    "bytes": 91,
+    "sha256": "62c4c6e2e6b9426102da121de9c87300490a930b2ade8da443d65101ea498a13"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureUGCValidateGetInactiveControls.lua",
+    "bytes": 87,
+    "sha256": "93f957a76bdec9a83d6fa5e68b7731ee80f1af4d0b160c51de8b19159c6f2087"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineFeatureUGCValidationWithContextEntrypoint.lua",
+    "bytes": 97,
+    "sha256": "5926e702b2bf7c8ba7aa2c586366f553224533edfbaa8845f91d2eb784bb5a0f"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineUGCValidateAssetTextureLimits.lua",
+    "bytes": 91,
+    "sha256": "06ffd437828eaf353b9102f6f7320cc5932a972df0316bc887c789f59eca25b1"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getEngineUGCValidateTexturePackCPlusPlus.lua",
+    "bytes": 93,
+    "sha256": "ff6b808b3b903999677e9daeb6c336441e126623060007d3f079feb8e385c343"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagDebugAllowHRDUploadOnBundleBackend.lua",
+    "bytes": 151,
+    "sha256": "04b904c1db2ddb39ff498d97c96256a2302c2bb351d948015eeafce9d5349294"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagDebugUGCDisableAssetQualityChecks.lua",
+    "bytes": 149,
+    "sha256": "e414975bc61e8348909f1a2307182a39ab24a9be677ee5ae09195e814ad52408"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagDebugUGCDisableSurfaceAppearanceTests.lua",
+    "bytes": 157,
+    "sha256": "ddff5812a37be5429312b4a982e3fdc6fc3dd35daf38ebef0a2b85504d04d15f"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagDebugUGCValidationPrintNewStructureResults.lua",
+    "bytes": 169,
+    "sha256": "e2dc0e47f511101b592875d287f8ea5214abcb0eb611a27ef01aa723cb521bee"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateAddObjectValueToAcceptableTypes.lua",
+    "bytes": 167,
+    "sha256": "a33cb51b2d2b47d8339d31af060cd7ac3b6b2fd29a10eeef5f9dcedb00c8a2d0"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateAllowAnimationVersionPins.lua",
+    "bytes": 155,
+    "sha256": "7d21dc923ad00969fc1f6a8bc47bb030b758f73f70b3e659f2080a50232e4f49"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateAQCagePartPlacement.lua",
+    "bytes": 143,
+    "sha256": "8342027fd9ebe83050b792e5d9358b1e563f56d0db28ae104018b4a605c195f2"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateAQDisableLegacyDynamicHead.lua",
+    "bytes": 157,
+    "sha256": "669b6e8ee7689da3e820593b61e51d4c37e5774410741856c67688d0cc632e23"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateAQDynamicHeadMLHybrid.lua",
+    "bytes": 147,
+    "sha256": "99480edc558fd7ac3b98ddf6722095904b33c67b5294eeb38276bf261601c639"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateAQDynamicHeadMLHybridNewFacsMessages.lua",
+    "bytes": 177,
+    "sha256": "ea4658cf2252c156011330e2cf2e9d88028817772caf64b90f0275a8096472db"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateAQDynamicHeadMLHybridShadow.lua",
+    "bytes": 159,
+    "sha256": "58a00f2a11a52412a69b359268a0bf0a36b11f62339b54c8493dc679f3ee3edd"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateAQDynamicHeadMLHybridWarnings.lua",
+    "bytes": 163,
+    "sha256": "c044cf332c32d6f6e70b13e7ab9cc5060a7de2d3c0674cf234b19fd946a8feb3"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateAQEmoteDuration.lua",
+    "bytes": 135,
+    "sha256": "480020515e8f2621d250946df8327504fbe914a5ecac08dd0e600635a9b9adcc"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateAQMeshIslandVolume.lua",
+    "bytes": 141,
+    "sha256": "29a2cc2789d02af6a3a87045fa7e89c18e74c0c01d7546002a518336ec98cbbc"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateAQMeshQuality.lua",
+    "bytes": 133,
+    "sha256": "4c44b564fb8dbfa787d38338c263c52464dd32f0301a0a09a9df4635c3f2e901"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateAQMeshQualityBlockUpload.lua",
+    "bytes": 153,
+    "sha256": "3447eff3093cf2f56ef1baec5184d5bcafd333994d530aea890af1631578ed2f"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateAQRiggingQuality.lua",
+    "bytes": 137,
+    "sha256": "10541db32b52401820c281702dfadd54784717da8635eb40113672645c20186f"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateAQScoreWarnings.lua",
+    "bytes": 135,
+    "sha256": "173b34922031e0928ca85eda52eeb5ef9eafd2addb40945834f611d6d64f7b8e"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateAQSRequiresOnlySummary.lua",
+    "bytes": 149,
+    "sha256": "a33502bee2e6a3f4b3076b93968ace1e7920e6197ab962132dd7b72be74b052f"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateAQTextureQuality.lua",
+    "bytes": 137,
+    "sha256": "b6ff60a94b12b86efe46d5e30aaa4b1509d14b69c3b1fcabd5bcbefba27a3bdf"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateBackendContentNotEditable.lua",
+    "bytes": 155,
+    "sha256": "f9ecfdf0f41937d47d7a10df528d7c754dc14c1b5b639894ed124df3fc7b5314"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateBackendInExperienceViaCanPublish.lua",
+    "bytes": 169,
+    "sha256": "61beb163cf2570468744f7c8a91282e3d0ecf5e05d71ab121b62fe4e3ddf4f6c"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateCageMeshDistanceHead.lua",
+    "bytes": 145,
+    "sha256": "25f81818069d8940bfe43f8804a85bdacf0c5f09f981f112a6507f1e038560e7"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateCheckDescendantIdsLoadable.lua",
+    "bytes": 157,
+    "sha256": "8b7da74eaaba728dd58091fe39c5048260dabef6e70496caeb71163e93123e08"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateCheckHSROwner.lua",
+    "bytes": 133,
+    "sha256": "ebbf4f9092da2e1435cc556770a7ead11b130e13ccef4d3824166838ef02ab5d"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateCheckTexturePackOwner.lua",
+    "bytes": 340,
+    "sha256": "851ae9d1aad777780a75e6302d998f67dd410f987c1085559966b63b837c3dc3"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateCoplanarTriTestBody.lua",
+    "bytes": 143,
+    "sha256": "47f25e0c5c8c4beebefb3769fb7f45b0afaff0bbf15e4f617e7da18484a3d0d2"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateCurveAnimAttributes.lua",
+    "bytes": 143,
+    "sha256": "70b3801265e49c3177ac2f836487ec4c0e7f14b362d143cc4ea2401430777a0d"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateCurveAnimRotationSpeed.lua",
+    "bytes": 149,
+    "sha256": "e302980d6b8516ebad5071d739332142d62741dcae8d91a12fe639f35f150c2f"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateCurveAnimSingleRoot.lua",
+    "bytes": 143,
+    "sha256": "76f1f7ebcdf1143448bea63a6e6344e3d4983e87a6daae8082268d0a7664d138"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateCurveAnimStrictSchema.lua",
+    "bytes": 147,
+    "sha256": "e8f643188f600190e27ccb876bfb522e09448b706273159365343fca4af94258"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateDecalBlockEmissives.lua",
+    "bytes": 143,
+    "sha256": "c5a6aa024f4871027b9e0af8656abb72677b5751c2a4531b44870176dae08d72"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateDecalTextureLimits.lua",
+    "bytes": 328,
+    "sha256": "4603e1a31f9d7949d75f1b410ce9307d5881a488a874e48803e5e155dbc37da6"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateDescendantIdsPublished.lua",
+    "bytes": 149,
+    "sha256": "58f561a33330bd225c983232d64328975d7d97fab81fbc3a8e5e8e1b327294e8"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateDescendantIdsPublishedShadow.lua",
+    "bytes": 161,
+    "sha256": "4ea29cbcbdeb9e88c47aaf413a9117aa63d2438c2655be86ca45b903f79cc582"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateDisallowAeroMeshData.lua",
+    "bytes": 145,
+    "sha256": "533cbc7b981a1e42cc4ef72cab35ed07175708c213787e4bf28f0ec1eed4e846"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateEmissiveAreaChecks.lua",
+    "bytes": 141,
+    "sha256": "e37a715b183a6a41cea2468ab811606fe9c26add0b5c36209375620ce096fe5e"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateEmissiveAreaChecksFixedAlgo.lua",
+    "bytes": 159,
+    "sha256": "d5766c3dbdb266c1bf37ae09ef15db6128bfc509b2e87c877f0341caf93f22ea"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateEmissiveFixAreaChecks.lua",
+    "bytes": 147,
+    "sha256": "a011e1aa4de1a312d75d651931cb6983af735fad58342eabc97f265920ee6159"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateEmissiveMapAllowed.lua",
+    "bytes": 143,
+    "sha256": "54dbcd47679b66bb8535314108f1d1c9ddea038c9fb1bf3f3fa126b1f5a8253b"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateEmptySurfaceAppearance.lua",
+    "bytes": 149,
+    "sha256": "20d949dcd956289c268ee15890338b1db00135d0f8b5afcdd7a9073dcc668095"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateEyebrowEyelashThumbnailSchema.lua",
+    "bytes": 163,
+    "sha256": "d19fe3165b71559da11e6751070f8b6eb5a45061333080397743329c23803050"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateFacsJointCountBounded.lua",
+    "bytes": 147,
+    "sha256": "07ca5779d254b1c63a6bcca84fbb3bc5dff292f4a4a620080befa38e55fa68fb"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateForwardIECRestrictedUserIds.lua",
+    "bytes": 159,
+    "sha256": "761c3adbfa627e562398ef09f27a9ec90fe04edc3b6087e5aaefeaf9086d8cef"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateHeadAboveTorso.lua",
+    "bytes": 133,
+    "sha256": "948e3c54b2f078fe72cb4b8921eae69e42d4a1343984a8f155ddb748dde99d54"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateIndividualMeshPartBounds.lua",
+    "bytes": 153,
+    "sha256": "cc9759b76b203735a062c050b8e732ad234119460ffaed908008cc6d9d345523"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateLCCageUVScoreCheck.lua",
+    "bytes": 141,
+    "sha256": "8ee3a4980865b519db50bd451fd0d35d1e3ded17c99582a128fc5e01b3cffff5"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateMakeupCategoryParity.lua",
+    "bytes": 145,
+    "sha256": "698c11f7c629a17cfa7f517c6d2b169611ffa490e4ec1b660169539e9f10fe64"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateMaxTotalInstances.lua",
+    "bytes": 135,
+    "sha256": "588b1caad9ef9c1808d115e88b7fcc167f5fc32593c9a5100f82d46529e94869"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateMeshMaxScale.lua",
+    "bytes": 129,
+    "sha256": "6cf64e53cf85d64c88d33b0ff451ff8052ac917f3d08351941e3bd0dc5e8d909"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateMeshScaleErrorMessage.lua",
+    "bytes": 147,
+    "sha256": "bcdf2bd81057ed4102aef8b633751731ba032416a35eb1a827b8e71cbb0503f7"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateNoExtraTagsRequireHsrAssets.lua",
+    "bytes": 159,
+    "sha256": "e14fe8bcf0e3cb9ed26c46075725254789527f7e9019b51b7e015313ac362c05"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateNoMeshBelowFeet.lua",
+    "bytes": 135,
+    "sha256": "e683b24cd8ce3a6eda33feeb910547487b43f7aace6c7c880d32f55b5ec60b4f"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateR15FixedAttributes.lua",
+    "bytes": 141,
+    "sha256": "3ce63bb4eb195c08dc4b35db30eb03e71f9529b47463992a665cb510e9832e26"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateRejectUnsupportedCreatorTypes.lua",
+    "bytes": 163,
+    "sha256": "85e08315169f6a5290f73c4a5ff62ce7171d776d4c826963767ec241eff92277"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateRestrictNumFaceControls.lua",
+    "bytes": 151,
+    "sha256": "9d5598e2582ee04884ea684c648493d06f4dafabe65f68909208292786a3229a"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateRunValidationsOnSecondaryCurveAnimations.lua",
+    "bytes": 185,
+    "sha256": "5ebea3ab0d662c7ba06c950d3e921a36232736d50f7d5ce8fb1e4d03e8705e83"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateSerializedAssetSizeBounded.lua",
+    "bytes": 159,
+    "sha256": "a4c36b3f5202570c3ce166b200867ad461e981d19b3f9abce5159f56b65b1d95"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateTemporaryIdsBackendOnly.lua",
+    "bytes": 151,
+    "sha256": "443558cba980b99fd7798122ec785cfd8b311a16f534b8cd7478869538f517a1"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateTexturePack.lua",
+    "bytes": 320,
+    "sha256": "5b71c8f47837807167ce0539283128793c5173affb992dd976c4c78d04bf402a"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateTexturePackOnRCCOnly.lua",
+    "bytes": 145,
+    "sha256": "fce8f61c8e00a4c14eae10ca7dce10ea024db1820bc8692b9ebb4ba78f84ab8c"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateTinyTrianglesIntersectFix.lua",
+    "bytes": 155,
+    "sha256": "0d39dac5612e0c436400af5f9f4a3597902f44287b9707aae3cf11cf811535ce"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateTransitionMakeupBounds.lua",
+    "bytes": 224,
+    "sha256": "7ec1d409868adb230ee853454bf77a636ae4c9953b493e87006c107ac9e1a045"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateVersionedContentIds.lua",
+    "bytes": 145,
+    "sha256": "10ddab736fa3c0fb21a72b15b33d1d4743a32961ef1ae54146d65674a61a56f2"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateWrapDataCaps.lua",
+    "bytes": 129,
+    "sha256": "60dd5cf32a672fab888f03d9ae5b2f87281515e94d1e7007c60a4fecfe063eed"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidateWrapLayerDeformationMapsEmpty.lua",
+    "bytes": 163,
+    "sha256": "a7140b7b0f10a4620cbd8e58859a0065008f29e63eb1eb1729a66e94a3afe0d2"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidationAllowFullVaas.lua",
+    "bytes": 135,
+    "sha256": "887ae696b1f63e5d3f2ab950a84b9558760ab1e267f0a6b1c1eefc8120cc3f8e"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidationAllowHRDUpload.lua",
+    "bytes": 139,
+    "sha256": "da46bf82fc6edb980dd48ed2f0e9a376805a0f2f0a5965a6582b7f034ca2cd05"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidationEnableR15plusSkinning.lua",
+    "bytes": 153,
+    "sha256": "75b3b5e5f30f60061936bd89d10c6872b7690ea68d4881adc6bdbd7ab1885700"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidationEnforceHRDUpload.lua",
+    "bytes": 141,
+    "sha256": "21cb677fbc370e5ec3f457fb5358503c10f6e95c7faabf7414b115e942a4ec91"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidationEyebrowEyelashCategory.lua",
+    "bytes": 153,
+    "sha256": "234a608d8c5acfc86956e76f1b2959a1cc24d7d4eb698ddcde75497895dc112e"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidationEyebrowEyelashSupport.lua",
+    "bytes": 153,
+    "sha256": "0910ecf605e52c46a6bc8453f61f4a83684865d009bb763cf80b1931767c352e"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidationFetchErrorMethod.lua",
+    "bytes": 141,
+    "sha256": "5a0455e9a9c2071a5e1b3b0b12a0241dde1a21bfe462cc9d8b218ba1af6f3818"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidationLogFailureInfo.lua",
+    "bytes": 137,
+    "sha256": "56b08402a4c346cc88898a3771a753202ea3a5308ff7c9ca4cdfe12ae5d44fcc"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidationShadowIsDynamicHead.lua",
+    "bytes": 147,
+    "sha256": "cd07c38a68744f266a901e2a7a4cae8f66075fc463b53441a84df26b909b5150"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFFlagUGCValidationStripAccessoryHandleAttributes.lua",
+    "bytes": 169,
+    "sha256": "1a983bfeb6b1c49580866c1c082015a086f85645009b23698b44e4c63c9fa75f"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntDynamicHeadBorderSize.lua",
+    "bytes": 120,
+    "sha256": "037f40e46990c8c7eb50e0f305d0de3fc9186b9959ef3a92526da93a3e720345"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntFacsJointMaximumDistRatioAccumulated.lua",
+    "bytes": 151,
+    "sha256": "65d4b176eabc227684026bf0f7eb20e60fa8a585938b6434dc721b55e8f03c3b"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntFacsJointMaximumDistRatioDirect.lua",
+    "bytes": 141,
+    "sha256": "00621d2c776a1f2b9067e93f4d9ddee21836b62423a2ed45c8005b652feecf2a"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntMaxCoplanarIntersectionsPercentage.lua",
+    "bytes": 168,
+    "sha256": "c1b26a27726f653f1b2d2088c47c2213cdcceab4d5160a3fbfcf5f2728ac9ac9"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntMaxTotalSurfaceArea.lua",
+    "bytes": 138,
+    "sha256": "4307671e497b17a503a3a64c683d606adafb48fce5c527c6783be36d1273b589"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntMeshDivision.lua",
+    "bytes": 123,
+    "sha256": "771bb600dac60714c4fc3e1162671f6b26e89230821bedd0cea846a666d5bae4"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntMeshDivisionFull.lua",
+    "bytes": 133,
+    "sha256": "22b61cdcf5b16112e13067a90c2ac3fde1f2afacfe42e67f77f9fc50a81828d2"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntMeshDivisionFullExtended.lua",
+    "bytes": 149,
+    "sha256": "f1c3eab5a012e9359f0ca4139afe859eac55ad04b507fdccd7c60b385c953950"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntMeshDivisionMedium.lua",
+    "bytes": 135,
+    "sha256": "76901af80ddc84f3a94911e2576bb9c9b68fb1d3a98628a1793fc7fe50cea830"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntMeshDivisionNarrow.lua",
+    "bytes": 136,
+    "sha256": "42ba536b9e0b71a60ee37dd9dd62d8de79d1ad5c789e2e2f5a9a52ca2c982ade"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCLCCageVerticesSimilarityMaximum.lua",
+    "bytes": 146,
+    "sha256": "e3468f82f00024c8ea6679c199f559f4d9cf70bd084297e6d200cf982e98efa7"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCLCCagingRelevancyMinimum.lua",
+    "bytes": 132,
+    "sha256": "7635a3389f1d71f5bb7293a62c54834818e105c5054c6b38264fcc029bf51dd9"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateCageDuplicateUVThreshold.lua",
+    "bytes": 149,
+    "sha256": "c42d3babf13b49a242192cb89118593eeb6d89590469f7fae3e48b204feb8787"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateCageMeshDistanceThreshold.lua",
+    "bytes": 150,
+    "sha256": "d517f77eb19ffa50674c98e6454664994beae5bc3c24e3591bb4ec429e63b896"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateEmissiveR15BlockyBoundingBoxVolume.lua",
+    "bytes": 168,
+    "sha256": "71c97cc58d9f71f3fbebcc3776f59b3c8b33ccab59229a543045c734f730570e"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateFacsJointCountMaximum.lua",
+    "bytes": 143,
+    "sha256": "bfaa281578d4cdcba2b8cb8dc19523e201a8c8baa82ede30cadb4199acd286bf"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateMaxAnimationFPS.lua",
+    "bytes": 130,
+    "sha256": "9753109eba9fd77e56e7aaf37261a604f0c8a4b2f00b7103ace3c6574a5ba2e8"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateMaxEmissiveAreaLayeredClothing.lua",
+    "bytes": 162,
+    "sha256": "20b2fa77fd0d2d6a135b303d8f457b671a7d89622c8bd1d5c6d7f920f6258a29"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateMaxEmissiveAreaRigidAccessory.lua",
+    "bytes": 160,
+    "sha256": "f53bfb6c24337a5347d8cb45162acafbe05d852cc00fdf07deb0b23902a614ce"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateMaxEmissivePercentageBody.lua",
+    "bytes": 151,
+    "sha256": "a9444dc9968e0d868f84a516a48be33f871769b77d43f5702795cae62d3f4d8b"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateMaxEmissivePercentageDynamicHead.lua",
+    "bytes": 165,
+    "sha256": "e78e311168b9dcc1e4eea660b76350dfa50a1c19edda9c6110d58bffe0f92eef"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateMaxHSRDataLen.lua",
+    "bytes": 130,
+    "sha256": "2f874d3253288c9d153189c45c90bdc9021020919abae5b0615db3017c22876c"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateMaxHSRMeshIdDataLen.lua",
+    "bytes": 139,
+    "sha256": "484b39be85e825ff901c5776fa71ad471ddc013a5a75f9c03fb33367b0c177a0"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateMaxMarkerCurveValueLength.lua",
+    "bytes": 150,
+    "sha256": "88b3b04ed85099613708c24559dcf9aa9ff79996e3d0e6de6705931362506e32"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateMaxSerializedAssetSizeBytesDefault.lua",
+    "bytes": 171,
+    "sha256": "dbf192e0896645c4923f6ac238e071902b9e5586f81f1c1647136014da9f155b"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateMaxSerializedAssetSizeBytesDynamicHead.lua",
+    "bytes": 179,
+    "sha256": "fbfdb560ea4e4f6b5d0ec94b7cbbb51a2e295572166faa4f9eb323b59d19504c"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateMaxSerializedAssetSizeBytesLayeredClothing.lua",
+    "bytes": 187,
+    "sha256": "511a87f181ef0b52005c7560cf602b36cd71a3a85a1d04af4051148598b78689"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateMaxSerializedAssetSizeBytesRigidAccessory.lua",
+    "bytes": 185,
+    "sha256": "d917694e4f0a698c477396d4ff94dd9aa2f537ccbefc769112eb75fbb2e79154"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateMaxSerializedAssetSizeBytesTorsoAndLimbs.lua",
+    "bytes": 183,
+    "sha256": "227a9ef5d5268b2ba50be0c990b9d3ff2569f3cb17f63fe74defdaa832b78c34"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateMaxTotalFaceControls.lua",
+    "bytes": 140,
+    "sha256": "182737ee23ac4aa9b5f796a192e07478d304ed5a3315f970dde38e4804f000d8"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateMaxTotalInternalMarkers.lua",
+    "bytes": 145,
+    "sha256": "9dd70b9c6f80b759faae02c997f362f2ab4a6e32524bf1239a6c0e3434d99590"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateMaxTotalMarkerCurves.lua",
+    "bytes": 139,
+    "sha256": "baaac5a8ac2e4a44f588df47f88587cff46bbc64ef4971eb6691313127ac74d1"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateMeshCenteringHundredsThreshold.lua",
+    "bytes": 161,
+    "sha256": "c1d7b0d01e798a15f7d432f5932ff0e9525bfbf6b5be720be01308e19b84863e"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateRenderMeshInsideOuterCageMeshThreshold.lua",
+    "bytes": 176,
+    "sha256": "8351607d478ec806025bd407a4045185fc6a43b098a2f88735566f74ec3c6f6e"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidateTriangleLimitTolerance.lua",
+    "bytes": 144,
+    "sha256": "bdb4b84108385dda1ec46d577bf126c6be0dddeba2f2787d689cc302caa0fe84"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationAcceptableBodyFacsExpansion.lua",
+    "bytes": 183,
+    "sha256": "3ca275d19365520453e9e8a5fefce519a239a9d0ddf28d538a322b565582cb5f"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationArmThresholdBack.lua",
+    "bytes": 254,
+    "sha256": "9a2b1962a17064ee6fa2eaf38fcfe6ee53cc88b993bb727bdadfca61569e57d2"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationArmThresholdFront.lua",
+    "bytes": 256,
+    "sha256": "4bf519b0779a89d0c0ce6524234c9eaec576279ec658b9dd6a69b140dd8a2479"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationArmThresholdSide.lua",
+    "bytes": 253,
+    "sha256": "ad8acf49610746591686cfa6417d9da5b2a3182d5bac42f9ffd10adb6e698447"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationArmThresholdTopBottom.lua",
+    "bytes": 146,
+    "sha256": "00cb33d8f6a05a303e5acec4dad3edc9c066a669cd64b66391c9dfb4e2137a79"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationBodyAssetMaskHeightPixels.lua",
+    "bytes": 262,
+    "sha256": "35076da5d7c1f4b2d4c7ac9e66904563a28b4b7fefd260119f22f8dfb9ba684c"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationDynamicHeadMinimumQualityPercent.lua",
+    "bytes": 168,
+    "sha256": "3b7095f494224648e79ec44aa1be8318d62db8a0f107097c3ba240fa9bae196d"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationDynamicHeadMLAnimationMinScorePerMillion.lua",
+    "bytes": 188,
+    "sha256": "8efd931356cd7acb6d5aa96e8974ec711ea5765942d5626a94216933dd2dddce"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationDynamicHeadMLEyesMinScorePerMillion.lua",
+    "bytes": 178,
+    "sha256": "4dab81174630dba0dabf0a6e5dc8ce856d6dde75d25401c30b1ee01a85d2659c"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationDynamicHeadMLMouthMinScorePerMillion.lua",
+    "bytes": 180,
+    "sha256": "34628727a70a11ce75660321ca8298bf2ca5aadec1171b3b0eac016d5a0128b2"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationFetchQualityMaxRetry.lua",
+    "bytes": 143,
+    "sha256": "c0420779c37c72154716daef04a0e36a934df516c8b9c738ea281ba600b94fef"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationFetchQualityRetryDelayMs.lua",
+    "bytes": 153,
+    "sha256": "de56b7ddf3473ce835ceb0e48619d3c7fa0c162451abd3b4d2df2bc576328eb1"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationHeadThreshold.lua",
+    "bytes": 130,
+    "sha256": "c7e9a45a7cfd47fefc22456fdef142feb32d71e2d0a9fcf4528f4e2c5a10eba9"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationLCHandleScaleOffsetMaximum.lua",
+    "bytes": 156,
+    "sha256": "19c020fbd4b28cd983157fe5fdeafc3d1fc0f91fd350d5044472b5166487e4c8"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationLeaderVertsNearCageIslandsDistance.lua",
+    "bytes": 173,
+    "sha256": "41d9a7938d6a28414e90a5380ffa3466adb126826a51d6a0e4b37f89466657b4"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationLegThresholdBack.lua",
+    "bytes": 254,
+    "sha256": "ee9b04b7dab2941afe4212d7c72d445651b4e97e7c63f7776479538c0ce17d8c"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationLegThresholdFront.lua",
+    "bytes": 256,
+    "sha256": "2760f468f3b88dfa467fb0f79a8dc1954c9e19a5005b8952bf99189d77058e77"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationLegThresholdSide.lua",
+    "bytes": 254,
+    "sha256": "eb7f5c41d58566c6d93d12d2603bcfa298e5ded79247d25c71d20465095d0bad"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationLegThresholdTopBottom.lua",
+    "bytes": 134,
+    "sha256": "a36ae0ea692645626afdf012322c306a9accba0d215c052df8651cdcfec3a899"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationMaxAnimationRotationSpeedPerSecond.lua",
+    "bytes": 291,
+    "sha256": "7624a0675d8d4b42896dc5eacc845a439f100650be720fbac4fc4d84f65558ae"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationMaxEmissiveStrengthForAreaChecks.lua",
+    "bytes": 168,
+    "sha256": "fce6d49678a62c190b14559f0699b4e21c65ae344a09d7e68461fe9b9f3b74bf"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationMaxMsPerFrame.lua",
+    "bytes": 129,
+    "sha256": "126ff94dca7e1857eddadb385162e031659887f420bb575f127d3ad927f5b4f6"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationPartMaxMass.lua",
+    "bytes": 126,
+    "sha256": "02de2df89a66fdbad25bc44cf51596f358abc0fc58854bba2f66fc6855e1fcd7"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationTorsoThresholdBack.lua",
+    "bytes": 140,
+    "sha256": "f19f2491a5e15c70e59d8a8722b292202b6c5c134e5fdb5f1d18b4a461f9f8cf"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationTorsoThresholdFront.lua",
+    "bytes": 142,
+    "sha256": "c16d739f320bb7a4944a91aa20ac4fe264718f28c470553ec83bf78c82d86d7f"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationTorsoThresholdSide.lua",
+    "bytes": 140,
+    "sha256": "f0661f244d5e5d1352a700e5858c55aacbf69bac9e312045f0e5b8d2f0d78c8f"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationTorsoThresholdTopBottom.lua",
+    "bytes": 150,
+    "sha256": "e9a2fa35345f99b2ac794b2ccf244d3ad4989f0918d12fe9a0b0a45a2c807ded"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUGCValidationVertexDensityThreshold.lua",
+    "bytes": 150,
+    "sha256": "a7318922c169ee1c209efb5cc72dba249368849eee28945fe5cba74a5446bc1c"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFIntUniqueUVTolerance.lua",
+    "bytes": 133,
+    "sha256": "c095eeb43bb2e11552b71e1b6c34b00f1d3d178006dad05b5c42fef6d6a7e775"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFStringLCCageQualityDocumentationLink.lua",
+    "bytes": 144,
+    "sha256": "ace16dceadb1b0a295b9b787864dfc00ee9ff30960c49eaad49de7637e4aa6d0"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFStringUGCLCAllowedAssetTypeIds.lua",
+    "bytes": 132,
+    "sha256": "0494bf2f64627539fb84cfda2ff6841cab5d9ffbb3c9cbcdc1d0717f87eea291"
+  },
+  {
+    "path": "sources/UGCValidation/flags/GetFStringUGCValidateAllowedLegOverlapMultiplier.lua",
+    "bytes": 604,
+    "sha256": "bf6993a8d79188f852e0c6d3c547fb721021d19d2018ac0a51f44a529b5e076d"
+  },
+  {
+    "path": "sources/UGCValidation/flags/GetFStringUGCValidateAnimationHeightTol.lua",
+    "bytes": 530,
+    "sha256": "6f5e5557af84be05d997688d58385149a919514c8f889f9a17bbd70d406fbf5d"
+  },
+  {
+    "path": "sources/UGCValidation/flags/GetFStringUGCValidateCurveAnimationMinLength.lua",
+    "bytes": 567,
+    "sha256": "4e2f9e0b5542585d29c003bf6ea31c59379d113ba683287fa12df367dc2f222c"
+  },
+  {
+    "path": "sources/UGCValidation/flags/GetFStringUGCValidateFrameDeltaKeyTimeTol.lua",
+    "bytes": 546,
+    "sha256": "6cf9a2cf4ae6bc96f7079a37dce227ffc78e0831efd8d94d5fdf6dee749f45b7"
+  },
+  {
+    "path": "sources/UGCValidation/flags/GetFStringUGCValidateLegHipAttachmentRange.lua",
+    "bytes": 556,
+    "sha256": "286c8e3c2c41d974d07665bf5335e00ed8691108a0c8bc4f1ad631886d19206d"
+  },
+  {
+    "path": "sources/UGCValidation/flags/GetFStringUGCValidateMaxAnimationMovement.lua",
+    "bytes": 545,
+    "sha256": "3720c83a65e90dff67f6652e3ab4e8af42b153679dce3fd5ae50f62a88513915"
+  },
+  {
+    "path": "sources/UGCValidation/flags/GetFStringUGCValidateMaxAnimationMovementPerPart.lua",
+    "bytes": 4136,
+    "sha256": "6a8ae64f6562c985bfe94928a5f12463128bcaf35eb35c5ea11783c7d3d6d52b"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFStringUGCValidationAttachmentErrorLink.lua",
+    "bytes": 148,
+    "sha256": "010de245d4276947abf6d843d289efff54b2661c9483bfcf43fcd6a54fab3d06"
+  },
+  {
+    "path": "sources/UGCValidation/flags/GetFStringUGCValidationMaxAnimationBounds.lua",
+    "bytes": 544,
+    "sha256": "fd1aa4a11a45c29e3f8d49960148425b03e111c342d054827afaeb0d1aea321d"
+  },
+  {
+    "path": "sources/UGCValidation/flags/GetFStringUGCValidationMaxAnimationDeltas.lua",
+    "bytes": 545,
+    "sha256": "3650207f179713b9245d0526f785f679af998ad14587385647758d571e4c6464"
+  },
+  {
+    "path": "sources/UGCValidation/flags/GetFStringUGCValidationMaxAnimationLength.lua",
+    "bytes": 544,
+    "sha256": "20410445557c51582336bf42a1702ca532313c960fc8b31b2205acf35685cfa7"
+  },
+  {
+    "path": "sources/UGCValidation/flags/GetFStringUGCValidationMaxCageDistance.lua",
+    "bytes": 521,
+    "sha256": "2a5bc2b212878f5842bca1e92bd23629563101067e16417b643c7fc9b7b3a121"
+  },
+  {
+    "path": "sources/UGCValidation/flags/getFStringUGCValidationReferenceMeshIdWhitelistForIEC.lua",
+    "bytes": 170,
+    "sha256": "6d6ed3049672bf2eb5c836dd550a233bef2c0fef221d5a700f31f4a329ab1270"
+  },
+  {
+    "path": "sources/UGCValidation/flags/validateAccurateBoundingBoxFlags.lua",
+    "bytes": 6842,
+    "sha256": "3ae7417edd43ef220b7afa8b4701f1c76859ad68ad1f4a4f59ba1e4799bbdf33"
+  },
+  {
+    "path": "sources/UGCValidation/init.lua",
+    "bytes": 28979,
+    "sha256": "3315efffcd8b1a4c87ea917b8e26f8e21bd45213bf80e04de9cb15d0c47545c3"
+  },
+  {
+    "path": "sources/UGCValidation/README.md",
+    "bytes": 12596,
+    "sha256": "5fe2689e2ce6cb6818e2cc87a0d28983903757da787d57039c6055c1779e35a1"
+  },
+  {
+    "path": "sources/UGCValidation/rotriever.toml",
+    "bytes": 633,
+    "sha256": "e55f904ec9bbbb73ef863419c58ae091cea1020e8267b49c1d9e2438991ae7bd"
+  },
+  {
+    "path": "sources/UGCValidation/util/AccurateBoundingBoxRasterUtil.lua",
+    "bytes": 1011,
+    "sha256": "849b33b73b8c5233d4a0afe5662cdce70957f7be17151c1fa482e8063d4e65ab"
+  },
+  {
+    "path": "sources/UGCValidation/util/APIUtil.lua",
+    "bytes": 1285,
+    "sha256": "afdf5e106170e901fde06c2f1c197b160355a6fe4cdd697dcd586f6967ae5b03"
+  },
+  {
+    "path": "sources/UGCValidation/util/AssetCalculator.lua",
+    "bytes": 14004,
+    "sha256": "084c46b7279f10bcd677f0e4a053f7ac7107e9cd09284db9874f73e1c60d6ac9"
+  },
+  {
+    "path": "sources/UGCValidation/util/AssetQualityValidationClient.lua",
+    "bytes": 4727,
+    "sha256": "9f41d1a84426031df0a567908dc09095f74a6e82236b125410c83ccf57282721"
+  },
+  {
+    "path": "sources/UGCValidation/util/AssetTraversalUtils.lua",
+    "bytes": 7368,
+    "sha256": "2cd87e3336093a7e7497f4507e803f2d7a84e2515016b7880a05eb694b838e02"
+  },
+  {
+    "path": "sources/UGCValidation/util/AttachmentRotationFInts.lua",
+    "bytes": 3834,
+    "sha256": "d19506d35d6245c25d086d3b8dfba9b2b0c923e639202abe6aec330a8eff49b4"
+  },
+  {
+    "path": "sources/UGCValidation/util/bodyAssetMasksRenderer.lua",
+    "bytes": 11981,
+    "sha256": "96a49e80331a24c81556e49e6fc181279e5e77702f48cac08ff8f749277fc20d"
+  },
+  {
+    "path": "sources/UGCValidation/util/BoundsCalculator.lua",
+    "bytes": 14849,
+    "sha256": "6d051f11f368558fcc14ba950a91c39e1be97c7ed976a73b740207797dcebb16"
+  },
+  {
+    "path": "sources/UGCValidation/util/BoundsDataUtils.lua",
+    "bytes": 3545,
+    "sha256": "f8ebc51c1c272f4fcfb5372a3bb3ce32c8dea9e18483966253572256a9a63bee"
+  },
+  {
+    "path": "sources/UGCValidation/util/buildEmoteKeyframeSequenceFromCurveAnim.lua",
+    "bytes": 7729,
+    "sha256": "1b46124308687bb937cda1cc3928245cb81071d523eec223fe55dda8b266b47f"
+  },
+  {
+    "path": "sources/UGCValidation/util/buildStaticCurveAnimationSchema.lua",
+    "bytes": 8401,
+    "sha256": "6139fbcbe949a47e119775840ef29080d1a0955b8fa088bff27153c9565267ea"
+  },
+  {
+    "path": "sources/UGCValidation/util/BundlesMetadata.lua",
+    "bytes": 3820,
+    "sha256": "c35b7f87ec54758dd2efe5b27916dd62c05f601818a9f65286f87df0ccd3186f"
+  },
+  {
+    "path": "sources/UGCValidation/util/calculateMinMax.lua",
+    "bytes": 699,
+    "sha256": "20a6755706b301ca650dec67fdb347d1f773642574b79fdd6391ea0b9edeeb50"
+  },
+  {
+    "path": "sources/UGCValidation/util/canBeNormalized.lua",
+    "bytes": 311,
+    "sha256": "c5ddab1d53f46e44830b88c4b8dcba7037b18c55bf2dff9bc149d35e30114227"
+  },
+  {
+    "path": "sources/UGCValidation/util/canPublishAssets.lua",
+    "bytes": 4098,
+    "sha256": "7003c49da8f6d5db52749ae8aff5baa26cf677d81ef11722127338cc0dacea3d"
+  },
+  {
+    "path": "sources/UGCValidation/util/canUploadBundlesAsync.lua",
+    "bytes": 6651,
+    "sha256": "6995147b563b1bf7d2a82543bb672b3352710724e0f194f2f1b68b12ce7eeba9"
+  },
+  {
+    "path": "sources/UGCValidation/util/CFrameUtils.lua",
+    "bytes": 1123,
+    "sha256": "c154e9374063d5480e45fbcd8b38bc7e5966be0bace6920b1c6643051e2354ba"
+  },
+  {
+    "path": "sources/UGCValidation/util/CollisionTestUtil.lua",
+    "bytes": 619,
+    "sha256": "7ddbaa25c2e767018163d0e017ed15180013770afaf92e599f92338c200f7062"
+  },
+  {
+    "path": "sources/UGCValidation/util/createAccessorySchema.lua",
+    "bytes": 906,
+    "sha256": "2ca281c076bbfd61cf58756c7e044bafd2c23350f5ddc2e917245f490e205b1e"
+  },
+  {
+    "path": "sources/UGCValidation/util/createAnimationSchema.lua",
+    "bytes": 1550,
+    "sha256": "46a64107448f823c9549caba6bd9d8b0c25580b7cedad0dea38ca18ddfda0510"
+  },
+  {
+    "path": "sources/UGCValidation/util/createDynamicHeadMeshPartSchema.lua",
+    "bytes": 561,
+    "sha256": "9d4742ff1128d7e97f20b64e2e861fffa8c73015d3632aec5766be81ea05e9d2"
+  },
+  {
+    "path": "sources/UGCValidation/util/createEditableInstancesForContext.lua",
+    "bytes": 5841,
+    "sha256": "9099dee74fdf5051ad49cd2cfc89756faeba7a751c205221e31083c782e1a67f"
+  },
+  {
+    "path": "sources/UGCValidation/util/createEmoteSchema.lua",
+    "bytes": 553,
+    "sha256": "6140734bcbc588b4fae7876f24aa6c63bcd04c40f1c9b8912cef5be0dd7a65ad"
+  },
+  {
+    "path": "sources/UGCValidation/util/CreateExpectedSchema.lua",
+    "bytes": 5081,
+    "sha256": "6d5eb14dfb20dbbbb6521184460443b73d119e00fd3cc0bc20b1e5d40a061c25"
+  },
+  {
+    "path": "sources/UGCValidation/util/createEyebrowEyelashSchema.lua",
+    "bytes": 904,
+    "sha256": "3dff1925517d078a70edd01c2f493ec1564d06cc89e309b54b52ed97a401f9d7"
+  },
+  {
+    "path": "sources/UGCValidation/util/createIndividualBodyPartSchema.lua",
+    "bytes": 3080,
+    "sha256": "1106c2be92698b85331b389e1b0e49224c946a2725c5f3d4d21b5dd0dc379178"
+  },
+  {
+    "path": "sources/UGCValidation/util/createLayeredClothingSchema.lua",
+    "bytes": 998,
+    "sha256": "0ecb6535b4892463ba66d7467b79b33fd1086ef418c64f8f3f6a25074ca6487e"
+  },
+  {
+    "path": "sources/UGCValidation/util/createLegacyAccessoryMeshPartAssetFormatSchema.lua",
+    "bytes": 1024,
+    "sha256": "759f06cf67ffb1b566b4b58504f8b48d92753c2f579d05ec7a28e8e6e1610c7f"
+  },
+  {
+    "path": "sources/UGCValidation/util/createLimbsAndTorsoSchema.lua",
+    "bytes": 808,
+    "sha256": "348970dbbb76f52482ec97fcc6687c889a7bf6a6eb4fd56a328895750bbb5955"
+  },
+  {
+    "path": "sources/UGCValidation/util/createMakeupSchema.lua",
+    "bytes": 428,
+    "sha256": "a8d60d1aada39ebf7c606c2c43419878f21e8e2ebf4860c5eac28b3d84a740a0"
+  },
+  {
+    "path": "sources/UGCValidation/util/createMeshPartAccessorySchema.lua",
+    "bytes": 1020,
+    "sha256": "ab60793965dde18cba6717c37046d25af40fe89ae10b401be3821d69f70ee24b"
+  },
+  {
+    "path": "sources/UGCValidation/util/createTestValidationContext.lua",
+    "bytes": 1358,
+    "sha256": "7e00f99eafb58842f91352e70e7a13ef30f3edd8d12b49ed3ecc0c857e78066f"
+  },
+  {
+    "path": "sources/UGCValidation/util/createUGCBodyPartFolders.lua",
+    "bytes": 3979,
+    "sha256": "a6d30dbd024a27eebd42325bf1e805ace8995e7b6295c239fea7c44372a67317"
+  },
+  {
+    "path": "sources/UGCValidation/util/CurveAnimationFrameCalculator.lua",
+    "bytes": 5499,
+    "sha256": "7ff9c396a2707b214b164427afd1029424559a63660354d4815cc9d0f9a8ce85"
+  },
+  {
+    "path": "sources/UGCValidation/util/CurveAnimationHierarchyUtils.lua",
+    "bytes": 2922,
+    "sha256": "2e9bca1647cd398a563443fc8b8717b0aea483ab9d288fc55e5b939665b65e33"
+  },
+  {
+    "path": "sources/UGCValidation/util/CurveAnimBoneHierarchyUtils.lua",
+    "bytes": 2439,
+    "sha256": "85a1e7f0d4df5c1a57ad4eca509404392deaa1053185e415b561ed942f89b93a"
+  },
+  {
+    "path": "sources/UGCValidation/util/CurveAnimTranslationUtils.lua",
+    "bytes": 989,
+    "sha256": "c3a9d8686be5f60da2a2260078606f335189c199c53863e92efaf2d8ccc0738e"
+  },
+  {
+    "path": "sources/UGCValidation/util/destroyEditableInstances.lua",
+    "bytes": 569,
+    "sha256": "9dbc227441a09ede73fdafcb5ffae1cf0872808cd6c339767748a990dcb8db66"
+  },
+  {
+    "path": "sources/UGCValidation/util/engineHasWrapLayerDeformationMaps.lua",
+    "bytes": 491,
+    "sha256": "3ce1a374e0502ff0c97f6fcc3d7fdabfc530009269af07cec5cb1731ddb07671"
+  },
+  {
+    "path": "sources/UGCValidation/util/Extents.lua",
+    "bytes": 2964,
+    "sha256": "ec52e6157cdaea32bb162107bbb0832472c0762626e60be4f972f38e25079803"
+  },
+  {
+    "path": "sources/UGCValidation/util/FailureReasonsAccumulator.lua",
+    "bytes": 685,
+    "sha256": "91f183530faf18bb2e2cfb4692ae61d29fa76f753c360370cb97c5cc245417e5"
+  },
+  {
+    "path": "sources/UGCValidation/util/fixUpPreValidation.lua",
+    "bytes": 2559,
+    "sha256": "9f323d7742c7d0967c2115130c1367ca33cec898e36bf6af0458667743f6e93f"
+  },
+  {
+    "path": "sources/UGCValidation/util/floatEquals.lua",
+    "bytes": 213,
+    "sha256": "bcbd3e6f313cd2f379e1392936c844eb39070225eedf0b5f5b835b08230bb49d"
+  },
+  {
+    "path": "sources/UGCValidation/util/FloatVector.lua",
+    "bytes": 4355,
+    "sha256": "adcabf1c90b6122c6c2a5fe301ba28c52544bd7bb84a2698121a426d9c8c0880"
+  },
+  {
+    "path": "sources/UGCValidation/util/getAccessoryScale.lua",
+    "bytes": 2733,
+    "sha256": "7441363952e1813f317e69b0f02cbf0285853da68c50df9b598698e1a860ea75"
+  },
+  {
+    "path": "sources/UGCValidation/util/getAllInstancesIsA.lua",
+    "bytes": 398,
+    "sha256": "c62173ef4f6fcdedcdfd7d73667306007d54dfcea1c7c92948580e898f4439c8"
+  },
+  {
+    "path": "sources/UGCValidation/util/getAllInstancesWithName.lua",
+    "bytes": 270,
+    "sha256": "5d57a5f729e64fbcfa1f887df78cd210e3af52a6cc75a1db85fc045367fa327c"
+  },
+  {
+    "path": "sources/UGCValidation/util/getAQEmotePartData.lua",
+    "bytes": 534,
+    "sha256": "9cd0699d68486dbc590b1d9cc482cdaa471e3fbd527ea2a0a6d8447a30001784"
+  },
+  {
+    "path": "sources/UGCValidation/util/getAssetCreationDetails.lua",
+    "bytes": 703,
+    "sha256": "84141874939adb40d9ebce4cd53bf7e880b0d74a8d9a50ad435a5e38dbfea45a"
+  },
+  {
+    "path": "sources/UGCValidation/util/getAssetCreationDetailsRCC.lua",
+    "bytes": 736,
+    "sha256": "44db97852cebe339b9e7e438a698eb8dd62cce4077b8b7e3ae1550b73b2a14f1"
+  },
+  {
+    "path": "sources/UGCValidation/util/getAttachment.lua",
+    "bytes": 323,
+    "sha256": "df6618845c01274c911b57a45700435d9bafb8aae219b9ce3d175cd5d60f2486"
+  },
+  {
+    "path": "sources/UGCValidation/util/getAttachmentCFrameInPartSpace.lua",
+    "bytes": 827,
+    "sha256": "85bcea73a72f9fcd52b5c9bb9fc0dcf160cf3e9bf1cdd55da2eb16fd85d65c2f"
+  },
+  {
+    "path": "sources/UGCValidation/util/getDiffBetweenOrientations.lua",
+    "bytes": 215,
+    "sha256": "f61c526d6d756279bdfda10fa7f11d27d50f7fbfb7eaa854df8bf8fa37dafd2d"
+  },
+  {
+    "path": "sources/UGCValidation/util/getEditableImageFromContext.lua",
+    "bytes": 496,
+    "sha256": "6ed4e00936d457e03d6a2a96d550b97abd42245787c858277e1d0edab0878463"
+  },
+  {
+    "path": "sources/UGCValidation/util/getEditableInstanceFromContext.lua",
+    "bytes": 1086,
+    "sha256": "a503a03280936964c1e992ea334f87e1efbb92b777eeec8d5cd7441d964ce65d"
+  },
+  {
+    "path": "sources/UGCValidation/util/getEditableMeshFromContext.lua",
+    "bytes": 509,
+    "sha256": "68584c061371ff9a183ad3fc00a1e8f8f2d289771224de89beeb36717c68e4eb"
+  },
+  {
+    "path": "sources/UGCValidation/util/getExpectedPartSize.lua",
+    "bytes": 1728,
+    "sha256": "a5bc0c257203cffb7ea9fb4e4661bfa3c14b106d25385a37ebc4268b0b353ef6"
+  },
+  {
+    "path": "sources/UGCValidation/util/getMeshInfo.lua",
+    "bytes": 1859,
+    "sha256": "717fa41f8288f26dcb3ab7a7b6e834a303816f2d76bcce201f842b8ba3126745"
+  },
+  {
+    "path": "sources/UGCValidation/util/getMeshMinMax.lua",
+    "bytes": 2021,
+    "sha256": "ed8f0228fad26e87b1b757eb4573605bc5d195ef38e32dbcf7dda9ad9afbd3bd"
+  },
+  {
+    "path": "sources/UGCValidation/util/getMeshScales.lua",
+    "bytes": 888,
+    "sha256": "d089e7f09795a0b0e4fb0bf1a896540d964bc5db8e7f3c286b5f073afaf3b790"
+  },
+  {
+    "path": "sources/UGCValidation/util/getMeshSize.lua",
+    "bytes": 733,
+    "sha256": "3bf6f6df811451897f28fdf797a6742d021bfbb3ffc8578dabd73f15de6659e3"
+  },
+  {
+    "path": "sources/UGCValidation/util/getMeshVerts.lua",
+    "bytes": 1090,
+    "sha256": "eb467f1e1362732cd6d6ec75b4d8264760a83dc824a5fe7f3a3a5b1a899d96e2"
+  },
+  {
+    "path": "sources/UGCValidation/util/getPartNamesInHierarchyOrder.lua",
+    "bytes": 889,
+    "sha256": "ff7eed72b51643c205120c885959176fd2b736f0c9a201738f38a30c79462a66"
+  },
+  {
+    "path": "sources/UGCValidation/util/getRenderMeshScale.lua",
+    "bytes": 1228,
+    "sha256": "3b0d760e00220fd7b2ab8ab9f2c1632261656b96b22bb52812dc545f6164be53"
+  },
+  {
+    "path": "sources/UGCValidation/util/getRestrictedUserTable.lua",
+    "bytes": 432,
+    "sha256": "3fbfccbf4831a52c3139b9511f687ce15c73ba729c2ef1b598dec801d389af2c"
+  },
+  {
+    "path": "sources/UGCValidation/util/getUploadCategory.lua",
+    "bytes": 2668,
+    "sha256": "497e003ff536b57b909bb2b25e32116ba8dda25fab4f5a87d3f30e144423c2b9"
+  },
+  {
+    "path": "sources/UGCValidation/util/isLayeredClothing.lua",
+    "bytes": 146,
+    "sha256": "87e5f945ef951d6f38d270fe15d26ad04c1f5fd781125bf149e1fa2a5fee5b0d"
+  },
+  {
+    "path": "sources/UGCValidation/util/isMeshPartAccessory.lua",
+    "bytes": 266,
+    "sha256": "b2775bef2b5b24882a21385de3f1e6012737602f4c17ab728e3a795d2818399a"
+  },
+  {
+    "path": "sources/UGCValidation/util/LegacyValidationAdapter.lua",
+    "bytes": 9554,
+    "sha256": "91cfea94094656d1528907c36b93c8270590c1ed9c01303891e480fa446a18eb"
+  },
+  {
+    "path": "sources/UGCValidation/util/MeshSpaceUtils.lua",
+    "bytes": 3320,
+    "sha256": "06922c15d0395185faab51c05b9612f5788a1761125c5c3058fd48db961c7ec2"
+  },
+  {
+    "path": "sources/UGCValidation/util/nelderMead.lua",
+    "bytes": 4267,
+    "sha256": "7d0f89e90c05c3bdf8bdf2f4e8117497eed7e9b0e815b4a5adc3694e49f32f9a"
+  },
+  {
+    "path": "sources/UGCValidation/util/ParseContentIds.lua",
+    "bytes": 8984,
+    "sha256": "dcaf5cf6a22054a90393ee2027472450910bcffdd7286c592a89f1d3eda0b7f0"
+  },
+  {
+    "path": "sources/UGCValidation/util/pcallDeferred.lua",
+    "bytes": 667,
+    "sha256": "5f36fe1a2c774c13f217b308769aeae888613f1eb02f5f4187c392b2b7499763"
+  },
+  {
+    "path": "sources/UGCValidation/util/preloadEditablesFromRootInstance.lua",
+    "bytes": 1076,
+    "sha256": "99104b605bc554b9ee2d8dcf172959bf94addc8d25a087fa23d8fe5ad0503232"
+  },
+  {
+    "path": "sources/UGCValidation/util/prettyPrintVector3.lua",
+    "bytes": 549,
+    "sha256": "3e63719bba7b4bd821095e319719282fefe1d3f18a1b27bc8a7c842471edfc37"
+  },
+  {
+    "path": "sources/UGCValidation/util/R15plusUtils.lua",
+    "bytes": 6545,
+    "sha256": "b33083d28c65183c0eaaabb46ad7edc45d38884bae54a3e01314a105da95e523"
+  },
+  {
+    "path": "sources/UGCValidation/util/RasterUtil.lua",
+    "bytes": 2676,
+    "sha256": "7a252ee807fccdae3bb8c17e2889037d9721021569f9235a2a6d896b35b4b226"
+  },
+  {
+    "path": "sources/UGCValidation/util/readAQSummaryNumber.lua",
+    "bytes": 801,
+    "sha256": "d58a267f62b9a42c08c23c0ae8d96a51487c68d224b6f89003dc65c481a8f3ed"
+  },
+  {
+    "path": "sources/UGCValidation/util/RecreateSceneFromEditables.lua",
+    "bytes": 8461,
+    "sha256": "5fb87266206fba8b58400b8897cc60d74f9b417ce70fee1157a297e07db02437"
+  },
+  {
+    "path": "sources/UGCValidation/util/resetPhysicsData.lua",
+    "bytes": 2094,
+    "sha256": "fec8304b8b355283e15c4c1cf042b191b000541c27a8ed89788d5005fd64e8f5"
+  },
+  {
+    "path": "sources/UGCValidation/util/RigBuilder.lua",
+    "bytes": 875,
+    "sha256": "fa9b0ddcf64807451400605fad97b6af4b7f8c30ff25a69c92058da95217f7e2"
+  },
+  {
+    "path": "sources/UGCValidation/util/RigidOrLayeredAllowed.lua",
+    "bytes": 697,
+    "sha256": "a31cdff801bd4a84bc40b9b10c1e397c3682d20ef6ea5b32c7b8e51f36064349"
+  },
+  {
+    "path": "sources/UGCValidation/util/setupTransparentPartSize.lua",
+    "bytes": 3324,
+    "sha256": "ffb8b0e3c541f2d6d655660322c305f6594388a6ce64724049f8509b8ccef6c0"
+  },
+  {
+    "path": "sources/UGCValidation/util/shouldValidateR15LegacyDuplicate.lua",
+    "bytes": 1145,
+    "sha256": "99cc54fdd2d49f91e8dbbff8b7924c79f64a93316b6fc9980ea531a94dc9bac7"
+  },
+  {
+    "path": "sources/UGCValidation/util/SplitHumanoidRigDescriptionForUpload.lua",
+    "bytes": 2992,
+    "sha256": "1a131e75f7a5ae09c41d3828f5446081b5d8f5fcf6f8bc2b469c525567e8e890"
+  },
+  {
+    "path": "sources/UGCValidation/util/StringUtil.lua",
+    "bytes": 390,
+    "sha256": "288d77c6a24ff0cfed0eb8288c5cb3a3a8352d0e8ccf92bb071e767d2c22570e"
+  },
+  {
+    "path": "sources/UGCValidation/util/stripMeshFromGltf.lua",
+    "bytes": 2603,
+    "sha256": "8d06ee9768cc44c2b422b7aa06075dfbe78c0db7a925df5406a38231c1f1d63a"
+  },
+  {
+    "path": "sources/UGCValidation/util/SummedAreaTable.lua",
+    "bytes": 8510,
+    "sha256": "ed31f21e0164347a2ef4266fe8f9c0a5286c9eb78a75c8835dd075688a60d594"
+  },
+  {
+    "path": "sources/UGCValidation/util/TexturePackUtils.lua",
+    "bytes": 2311,
+    "sha256": "347e603c19fce45e606f8165b05a616500e1c24861b47238268f3670c2c06998"
+  },
+  {
+    "path": "sources/UGCValidation/util/TransparencyUtil.lua",
+    "bytes": 633,
+    "sha256": "68d997ca70288ab96d3b5507fe2d4494f7726152e472897ea54ffa45a188e888"
+  },
+  {
+    "path": "sources/UGCValidation/util/tryYield.lua",
+    "bytes": 548,
+    "sha256": "f1eb17637cd1a76427bdd4f948da0606616f0b54eb1a63ae925b3a07babfe8b7"
+  },
+  {
+    "path": "sources/UGCValidation/util/Types.lua",
+    "bytes": 13677,
+    "sha256": "8b68572af1fdc8c24bba007251b89b84d8838ca2dfba1993330542a4f84c27ed"
+  },
+  {
+    "path": "sources/UGCValidation/util/UnpublishedDependencies.lua",
+    "bytes": 2230,
+    "sha256": "234bbb01b5cc9dd36775f1645b28b1b82b25d0d00787900366468fe0801a01d9"
+  },
+  {
+    "path": "sources/UGCValidation/util/validateInstanceTreeAgainstSchema.lua",
+    "bytes": 4440,
+    "sha256": "e1a8539e6b1ebd62acda11709664d52c3fccb415361b91cba1396e53b4fa8ff3"
+  },
+  {
+    "path": "sources/UGCValidation/util/validateWithSchema.lua",
+    "bytes": 3006,
+    "sha256": "650cdc2deb2c43567e9cf577d2488cdd8632536d81914da9614b1c5916771d80"
+  },
+  {
+    "path": "sources/UGCValidation/util/ValidationHints.lua",
+    "bytes": 11140,
+    "sha256": "30cd650615dcb915f7967e68a710ccc913176a474799de5e53134c465c74aa20"
+  },
+  {
+    "path": "sources/UGCValidation/util/ValidationRulesUtil.lua",
+    "bytes": 5237,
+    "sha256": "d7801c548a116950cfc553601f6a12a315a847341a88d5d7b08812d29184b27a"
+  },
+  {
+    "path": "sources/UGCValidation/util/valueToString.lua",
+    "bytes": 1335,
+    "sha256": "008f5f718cdea0086088a3bef661006982738af89265600d96dd366ed32b047d"
+  },
+  {
+    "path": "sources/UGCValidation/util/Vector3Utils.lua",
+    "bytes": 581,
+    "sha256": "61c145fd54e1bbe00b614ed6752c6b8f290ad67bd8a430abd8ca654838ce7131"
+  },
+  {
+    "path": "sources/UGCValidation/util/verifySummaryFormat.lua",
+    "bytes": 571,
+    "sha256": "9ba8150b1e8f55242c2068f651fa1ca1bfc7c384a2a6a77c4fd057cbeb8d26c3"
+  },
+  {
+    "path": "sources/UGCValidation/validation/getCageMeshInfos.lua",
+    "bytes": 2527,
+    "sha256": "8a8c6af3a43ee52f6daa1310f6e6d96766fe5f434a0d5823a7af03bfd3419b1d"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateAccurateBoundingBoxRasterMethod.lua",
+    "bytes": 25862,
+    "sha256": "077d9ed1367c842f44da4a5a0f789e94325e9af5982b711ea28f09a5123d914b"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateAnimationBundleReadyForUpload.lua",
+    "bytes": 9983,
+    "sha256": "c657fe5eabe71a9b593c20e6e9745bcab16dc6d4c8f96cbccd4b6067938963a9"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateAssetCreator.lua",
+    "bytes": 6179,
+    "sha256": "68340a1200f06995894c0fa4b74670aa1b282600b05f1c0f06fcf17c398ffa84"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateBundleReadyForUpload.lua",
+    "bytes": 8967,
+    "sha256": "3ae465d3c35e8fb2fd2d28a068ba2612871b2bd0dbabb766c0fb922130a3127a"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateCanLoad.lua",
+    "bytes": 622,
+    "sha256": "93b9de9b4a796a74ad182f04287647908379ef069c697ec90858433aa4c45ab7"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateDependencies.lua",
+    "bytes": 7911,
+    "sha256": "4b40fbf8d605ea3ffc85c28d2ea330d9ab96f795ceca9ec729c99b7b0855f9d1"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateDescendantMeshMetrics.lua",
+    "bytes": 6633,
+    "sha256": "4dcb16027447fa02bdf8725ba7f79796aa36889958a502b5e0bcdf3a3b3f773f"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateDynamicHeadData.lua",
+    "bytes": 2704,
+    "sha256": "7cc561b03dff08dd65cdc2f15a939067e600d667a7aee06cd0e5ca1de720afcc"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateDynamicHeadMeshPartFormat.lua",
+    "bytes": 1455,
+    "sha256": "bcd49c0d2f400fb01ef3b8b3773a90639e7a2e4114f2d3338de507fff32185f1"
+  },
+  {
+    "path": "sources/UGCValidation/validation/ValidateEmoteAnimation.lua",
+    "bytes": 2466,
+    "sha256": "04f887db6ae6fd2bd623f2be79b892d1c3e39f3750c3768602a994faf2760beb"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateFullBody.lua",
+    "bytes": 8224,
+    "sha256": "1ce720dd31f3cfdadbd585a4e655cc83f8c1043e66110ee389584f87790c6790"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateInstanceTree.lua",
+    "bytes": 1745,
+    "sha256": "b7d6460504844cbd65af1881cd55a014b9f3b2a520d500f32db5bfdb9398e12c"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateInternal.lua",
+    "bytes": 3100,
+    "sha256": "bb75cfacf813aaed0caffc5d82561afcc63ceb993bf5073ec039cd70a4559b08"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateLayeredClothingAccessory.lua",
+    "bytes": 8582,
+    "sha256": "886ecb4fa6a5b802cd4221f511ba75cc58713529cfc0639b41f3fdc1b4e4b426"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateLayeredClothingAccessoryMeshPartAssetFormat.lua",
+    "bytes": 1221,
+    "sha256": "447b91e83f08971dd9bd951c75680d0839d0655d8009b69b8bd124d37caa2d71"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateLayeredClothingAccessoryMeshPartAssetFormatMatch.lua",
+    "bytes": 1764,
+    "sha256": "c18d6e592097d2d700d4255bd0be8add1cef4b16f519ba92e17f2d69228ff61f"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateLCCageQuality.lua",
+    "bytes": 2310,
+    "sha256": "e7a87b43823fa2e3dc9e6e093730fe15ab4db64b4850059084b4bb9f14f3c627"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateLCCagingRelevancy.lua",
+    "bytes": 1920,
+    "sha256": "da471f7e65cb89b190f948a7a5eff9b8362f1ff079a0c4538b2b680c02e25d7b"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateLegacyAccessory.lua",
+    "bytes": 5187,
+    "sha256": "b18f38dffd111cba11763c933b77ed639796b94a47386e9e01b972262c6a8f4a"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateLegacyAccessoryMeshPartAssetFormat.lua",
+    "bytes": 2348,
+    "sha256": "df8e797ade3785162d56b0f4347d277d1f38018dd6702c44bde841661f577e21"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateLegacyAccessoryMeshPartAssetFormatMatch.lua",
+    "bytes": 1861,
+    "sha256": "35e82b7d4d16b37fdf18e0dfdda060df003e9328b1b0bcfac70750b69b11537e"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateLimbsAndTorso.lua",
+    "bytes": 5865,
+    "sha256": "a7f224f14c708cf7db6d87e32171be07f041d7c6d9e873ed804f52c8f5562735"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateMakeupAsset.lua",
+    "bytes": 1489,
+    "sha256": "b8bbb3bf043f4500123377a0fbe7b5b5cf92505bc6bb03159207fce107d1d94c"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateMeshPartAccessory.lua",
+    "bytes": 5790,
+    "sha256": "a9e6702479ed1e45afda076150c2c3f85a17611a5a8823f8484c6c4fb87562ab"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateMeshPartBodyPart.lua",
+    "bytes": 3155,
+    "sha256": "b1ab431df56594d9b31d4d22a0acbe78357a987f9bf0cb5f5873a15d212de6f0"
+  },
+  {
+    "path": "sources/UGCValidation/validation/ValidateMeshPartOnlySkinnedToR15.lua",
+    "bytes": 3452,
+    "sha256": "25451a357984f48205ff930c32a63a1f7ac1b2549019cfec19b189660a2fd49f"
+  },
+  {
+    "path": "sources/UGCValidation/validation/ValidateMeshSizeProperty.lua",
+    "bytes": 4858,
+    "sha256": "538a73ac571d9cca5b20f0bcb34662daaceff708ca19ae03abca4c42d62327ca"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validatePackage.lua",
+    "bytes": 1643,
+    "sha256": "00a7b14001d59e88b801ef5070970561b20be25a342d0782535df195b55d8f64"
+  },
+  {
+    "path": "sources/UGCValidation/validation/ValidatePropertiesSensible.lua",
+    "bytes": 2514,
+    "sha256": "95940f140da063ca7021c804f56d5affd51a0823c79a99b49ecdc8c5bba7fec2"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateRenderMeshInsideOuterCageMesh.lua",
+    "bytes": 2905,
+    "sha256": "f5559855581aba2679229479ab2c8d7ac0991272afee579bfb8bed1de7494e21"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateScaleType.lua",
+    "bytes": 1182,
+    "sha256": "f80ed78d90279e2abf9140272023c01c38fb154a7db9535bd428248dfada1c34"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateShoes.lua",
+    "bytes": 383,
+    "sha256": "b0779e79c66117cb438b2e747ef1ebdbb7a4f76c167361b43d50a3446e5932ba"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateShoesBundleReadyForUpload.lua",
+    "bytes": 8100,
+    "sha256": "509a37239cc4d10cda230ecf25a9baf7fede2b63278e8a0bfae434be62819302"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateSingleInstance.lua",
+    "bytes": 1065,
+    "sha256": "2c166bb12126a0b541d7ebb4b66a12e738c491e7baaf46aa18e051c80e737e67"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateSkinningTransfer.lua",
+    "bytes": 3710,
+    "sha256": "0fdd5abd32cc4a95dd99c55a73364802c2205c5098551fd35a202176a3aca15f"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateTags.lua",
+    "bytes": 700,
+    "sha256": "6a577a9486df3dcc72c6f39ed2e6e0b6d4deba547e1f0b44518bb39d2e280a55"
+  },
+  {
+    "path": "sources/UGCValidation/validation/validateThumbnailConfiguration.lua",
+    "bytes": 2417,
+    "sha256": "b59991609cff45cc438b5a11cbf94ae4fa14d719774e57c8cdb0564b337df9e6"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/AnimationPackNoDuplicateIds/AnimationPackNoDuplicateIds.lua",
+    "bytes": 1157,
+    "sha256": "828ef034105aedf20eec2814e5767945bfdbc609158b82c2fc3022f842c99940"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/AnimationWeightPositive/AnimationWeightPositive.lua",
+    "bytes": 1341,
+    "sha256": "bc398cd3753e2fa3f4d7db5561f023cecc2f030575c8f44c6587ef99e5ff1490"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/ArchivableRequired/ArchivableRequired.lua",
+    "bytes": 2609,
+    "sha256": "29b9861d93b431048d490a5f44ff7413d836da6668ae2a94dafd6ae8dc4468a8"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/AssetBoundsValid/AssetBoundsValid.lua",
+    "bytes": 6650,
+    "sha256": "e55cac71709dfb8aa080d658a6b1e1a5cfde7431b558db9fd393050e2ff94694"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/AssetOpacityValid/AssetOpacityValid.lua",
+    "bytes": 10177,
+    "sha256": "82189a5f603014f137f78f9f117e5bf4e2148a76376a729bb17afe1607512a6b"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/AttachmentBoundsValid/AttachmentBoundsValid.lua",
+    "bytes": 6042,
+    "sha256": "dd08483acb4a434d122c215885c25334d6e339dc826dbf4c1d45654a66386a8a"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/AttachmentOrientationsValid/AttachmentOrientationsValid.lua",
+    "bytes": 5279,
+    "sha256": "b505d68365283bc4e9fe117c26fd95bdb92a0ae12d82af3ea12c3214ca30a351"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/AttributesAllowed/AttributesAllowed.lua",
+    "bytes": 4945,
+    "sha256": "87818bfa0b15a5791ee88cd168cd1db916e802cbf463a567bb47499e8f8bfc61"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/BodyBlockingTestsPass/BodyBlockingTestsPass.lua",
+    "bytes": 1797,
+    "sha256": "20ddaebf00da0355845b6e5633f9174ce59d8668020d9909b9d5db8312d759b6"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/BodyMeshSizesConsistent/BodyMeshSizesConsistent.lua",
+    "bytes": 6554,
+    "sha256": "ee6eedf12fe97a34c7cdb2850253c352dec21b7eafce6336516177c3b473dfd5"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/BodyPartCageDistanceValid/BodyPartCageDistanceValid.lua",
+    "bytes": 2523,
+    "sha256": "d99776dee90affb788d11d299709e1ae9a037cd554013e1aba3d905241842696"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/BodySkinnedToSchema/BodySkinnedToSchema.lua",
+    "bytes": 1248,
+    "sha256": "2e42ca79a771ab82c47a0e138ada5aed0303f4c19767e740fe41c92e5056ff40"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/BoneCFramesInBounds/BoneCFramesInBounds.lua",
+    "bytes": 2592,
+    "sha256": "b3b56e01303bd1a3c45efcd2e0ac6c6e6c5b8625d84fd49925f89afda732683a"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/BoneCFramesInBounds/README.md",
+    "bytes": 237,
+    "sha256": "4da9617f56d3a10f6695441eec3e12a1bca3919232746eea6929a22ad651a23e"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/BoundingBoxAccurate/BoundingBoxAccurate.lua",
+    "bytes": 3288,
+    "sha256": "c64bd5c6eb59d8f3462b68220d7bf3279192017df83232d6570b9fe4b3b2b9fa"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CageMeshDistanceBounded/CageMeshDistanceBounded.lua",
+    "bytes": 2465,
+    "sha256": "f98c4ab808a899e4a5eeb0f1990416f4e166448aa6a2a4a46cd68c45ce4016dd"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CageModifiedAreaValid/CageModifiedAreaValid.lua",
+    "bytes": 8350,
+    "sha256": "c8a73f2bba92c92508aab815467cd28a5e4e40a4f5e7fb9a0553fbf3f87b63b4"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CageUVAreaValid/CageUVAreaValid.lua",
+    "bytes": 1325,
+    "sha256": "fbe4d5b9a1b99b33c77231e838c195a992df15c97a7fef529bb3aa8499abde44"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CageUVCountValid/CageUVCountValid.lua",
+    "bytes": 1736,
+    "sha256": "cb400c6b711c2d998d7b29b91060e7de5db4f14203bcee635592098b7882a2d4"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CageUVNoDuplicates/CageUVNoDuplicates.lua",
+    "bytes": 2204,
+    "sha256": "b222fee442457af363ac42692f4030f3d5554ddd055577f9b2a400c166f98029"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CageUVValuesCorrect/CageUVValuesCorrect.lua",
+    "bytes": 1577,
+    "sha256": "512575e8451914f31ada7751c6994c470a4d5ec07ab756876c557285e8538364"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CollisionFidelityCorrect/CollisionFidelityCorrect.lua",
+    "bytes": 1739,
+    "sha256": "fd0df4caf3b42a9d6748899b1c9528fb5870d769792b4cc916bfe1460fa8c909"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/ContentNotEditable/ContentNotEditable.lua",
+    "bytes": 1789,
+    "sha256": "d927cf65e1fbded3ff6756665e3f51404ae041ab005dba804be0b8a8431b8c3b"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimAllowedTypes/CurveAnimAllowedTypes.lua",
+    "bytes": 1734,
+    "sha256": "a020d2764826a6841bf3b29f68d6484bbe64367f21d44a61159450c768ee19fb"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimBoneHierarchyValid/CurveAnimBoneHierarchyValid.lua",
+    "bytes": 8134,
+    "sha256": "30ddb4dcac8d753acccce89aed4b427460ce8a136fcb25133ca6a056e18032ce"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimBoneHierarchyValid/README.md",
+    "bytes": 572,
+    "sha256": "c3bca8175eeea02e6941a370faf8bc3683f390335f1c4b48a4eb427636b69d0f"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimBonesAllowed/CurveAnimBonesAllowed.lua",
+    "bytes": 2367,
+    "sha256": "bc36c5fcd4778ac98dee6c4090e0fa190f02a99e1d6efb73797033c7795256cf"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimBonesAllowed/README.md",
+    "bytes": 2003,
+    "sha256": "39f3c634bb8fc203d696393b574946dfa7c6c9a89964f5a8d1b810b0ce105730"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimBonesHaveValidNames/CurveAnimBonesHaveValidNames.lua",
+    "bytes": 1767,
+    "sha256": "477a4d67f0ce8b50a5786e7fe1f59cad3002cd3afd8f0bbe1233388bc98c1d7a"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimBonesHaveValidNames/README.md",
+    "bytes": 1804,
+    "sha256": "02e1cbbae935bb8e8f6f53425df2a0274b4fb85718a9c4855f054adce80d50b0"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimBonesHaveValidParents/CurveAnimBonesHaveValidParents.lua",
+    "bytes": 2648,
+    "sha256": "b8152f051cf469223257e0eac78df55637155e9954079771d029805d7e60f03e"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimBonesHaveValidParents/README.md",
+    "bytes": 1405,
+    "sha256": "7f52fe87c08e427ba57cef1b416432d9f6157e98d3c58dbc174c48cc1612ecfe"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimBonesRotationOnly/CurveAnimBonesRotationOnly.lua",
+    "bytes": 1896,
+    "sha256": "1fe19f7af93c12aa232817271efcf5d59aa7a47a71fa0e7a3b79f334a297cdfd"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimBonesRotationOnly/README.md",
+    "bytes": 1186,
+    "sha256": "0ab83e5549156f9c4c33dbca91a0d567adb32df0db43aa9d6658f2093762c052"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimBoundsValid/CurveAnimBoundsValid.lua",
+    "bytes": 3006,
+    "sha256": "ec7ad9c29abb489593199e05890204e0c4380bbd6315c1b39b76d6fce8ac205e"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimDataAvailable/CurveAnimDataAvailable.lua",
+    "bytes": 1284,
+    "sha256": "527cd73545a33558831fb7eb4f78b4aecd1eb84050ee40ba0d60dc1614c859e5"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimFrameDataSensible/CurveAnimFrameDataSensible.lua",
+    "bytes": 2172,
+    "sha256": "f6a44b2834d8f67487da5fd7a03f2fe368675a3972ca89731d139d4af56d4055"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimHierarchyCorrect/CurveAnimHierarchyCorrect.lua",
+    "bytes": 2264,
+    "sha256": "efcaa42ead8c9fd99cc70a52def363a9e2dd045e3d0bb411f626e483ab2269d2"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimJointRotationLimited/CurveAnimJointRotationLimited.lua",
+    "bytes": 3289,
+    "sha256": "c976b85460b1c2b07fd4dcda187250d0f62da6cefd704bccfef1ed0cde932833"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimJointRotationLimited/GetFStringUGCValidateMaxJointRotation.lua",
+    "bytes": 523,
+    "sha256": "1dea7b103131608f512285c37c3dad7e3b4faabf003c1c6d4c40b715aaf22e9e"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimJointRotationLimited/GetFStringUGCValidateMaxJointRotationPerPart.lua",
+    "bytes": 3904,
+    "sha256": "2ec06a586c9e928ce92f2dc373232a6f34b77ad9e5ba8e484131e520e15995ec"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimJointsAnimated/CurveAnimJointsAnimated.lua",
+    "bytes": 1383,
+    "sha256": "cdfd233c381233b04473383d84ceaf5b164d2eed603f12ae6adc6e2272995a16"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimJointsManipulated/CurveAnimJointsManipulated.lua",
+    "bytes": 1907,
+    "sha256": "6323e8367872899615f5242d5a0f35f6717de0ebfc53707a5f1972c69b9e7294"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimLengthBounded/CurveAnimLengthBounded.lua",
+    "bytes": 2626,
+    "sha256": "c9e50d012ffe7191041d0da1a1211b384684dc9e182aa2301f62e9eea4f6fd00"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimLoopingRequired/CurveAnimLoopingRequired.lua",
+    "bytes": 1091,
+    "sha256": "4622994aacf0935f7da809cf8e52052d7e69b837c04cf95352c015afbf5b5acc"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimMarkerCurvesLimited/CurveAnimMarkerCurvesLimited.lua",
+    "bytes": 1452,
+    "sha256": "b31f7d4484b13685bcfc2d55d3c24225db63ea14ececbf9ccd5c4dbde9d1cca8"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimNoScripts/CurveAnimNoScripts.lua",
+    "bytes": 1051,
+    "sha256": "a82df2e7ec3a9c11b04a64ffff29465cf3f76d361d210416b5a4cb0c0a603718"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimNumericalDataValid/CurveAnimNumericalDataValid.lua",
+    "bytes": 4192,
+    "sha256": "a677bcf448825a5d0ca52a6e7f38f760a43e2cf83665ddfd56a3bbed0e4d4873"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimPartsRotateOnlyIfBones/CurveAnimPartsRotateOnlyIfBones.lua",
+    "bytes": 2745,
+    "sha256": "4ab961636755c1144a8afb36101fff74a578f2720793dc120dcaf8e83a99d59b"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimPartsRotateOnlyIfBones/README.md",
+    "bytes": 1713,
+    "sha256": "477387e4658f5b6e5c4c5d25c49137bdb52ed84e1f7dd238ee6ad91394e8589b"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimPositionBounded/CurveAnimPositionBounded.lua",
+    "bytes": 2175,
+    "sha256": "2cba599f4c114c73abebeb8431c5fc62f025a64ce6cd399f49d47ed4b6d54bf3"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimRigDataPresent/CurveAnimRigDataPresent.lua",
+    "bytes": 2082,
+    "sha256": "5f02bdb988100a7f6e2e4bce60c6a6bae97e50fdf0b546f58bf1c37b29ea21fd"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimRotationBounded/CurveAnimRotationBounded.lua",
+    "bytes": 2891,
+    "sha256": "8c2abccf1d5f17ef7a2d57ec1b582b2bc17db9df1cc38a352dfbcbf13e690362"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimSpeedBounded/CurveAnimSpeedBounded.lua",
+    "bytes": 2729,
+    "sha256": "3545bedc0cae1a3853cc9d30d22f3f9147a877265fa63dd9dae27e4cca358352"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimStrictSchema/CurveAnimStrictSchema.lua",
+    "bytes": 2635,
+    "sha256": "d8e09df8abf05ddd3152cb08cca8fbb5c95f24b161b5ed8e7f815801e0d5ba54"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/CurveAnimTagsValid/CurveAnimTagsValid.lua",
+    "bytes": 1821,
+    "sha256": "c27cafa12fc6f7fe7a77d97ae4adc4108d0c576072f51dc24e82da9cb92a86ea"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/DescendantIdsAllowed/DescendantIdsAllowed.lua",
+    "bytes": 10854,
+    "sha256": "0422cffdffb71ddb08e52a08d0cebd2ea2b0f8b20d88bd7fd4d285175659f494"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/DescendantIdsNotMissing/DescendantIdsNotMissing.lua",
+    "bytes": 8284,
+    "sha256": "77d76008aa641dc0708f7d5d5657a6369196ed677caec70080c65ad90a957f0d"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/DescendantIdsPublished/DescendantIdsPublished.lua",
+    "bytes": 3307,
+    "sha256": "fdcda60340aff6c1dfc0fc7f8750226d203eee74e2c6ae504616414291722512"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/DynamicHeadControlsActive/DynamicHeadControlsActive.lua",
+    "bytes": 2644,
+    "sha256": "6569008152b01fb2a30f141870d3cb047676ca605d98c84f073a895fdfc942d7"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/DynamicHeadFacsPresent/DynamicHeadFacsPresent.lua",
+    "bytes": 1487,
+    "sha256": "a9dafe99bfef7f05feb441f915ef76da9a13ef5fed103860843bc23abd376668"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/EmissiveAreaChecks/EmissiveAreaChecks.lua",
+    "bytes": 13196,
+    "sha256": "3c2f6d4c66b2b8d4eb93bceaa38d868a6eb83c62cedeace1ae5dcfe4e57829ad"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/EmissiveAreaChecks/README.md",
+    "bytes": 2002,
+    "sha256": "0046512c1fcce871d98dc062989ae7386587f32fb8f61e85da8e3ae539b21101"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/EmissiveMapAllowed/EmissiveMapAllowed.lua",
+    "bytes": 3635,
+    "sha256": "9ed109964bb8aeae3b58c7cc0f11d9eb8a44c03434e17aea81f047574403524b"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/EmoteAnimationAttributesAccurate/EmoteAnimationAttributesAccurate.lua",
+    "bytes": 2688,
+    "sha256": "fc5260fda7f128b821c2f0fd62679835ed0409512e38fc42235313bb432b3ff2"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/ExpectedRootSchema/ExpectedRootSchema.lua",
+    "bytes": 3025,
+    "sha256": "af8d34351c0cec84c4b90abb7be9c5ec467b8ebb48e8a96ca31f3502e609e3bc"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/ExpectedRootSchema/README.md",
+    "bytes": 115,
+    "sha256": "3dc89683f5c649ba75bf878c0c7d0706de7383fd557ceef0f562a8087eb2e79e"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/ExtentsWithinParent/ExtentsWithinParent.lua",
+    "bytes": 7979,
+    "sha256": "91165caf00f7b7a16685c7d0be7194c96967afc03e876a3bc83925b22c9e0e6c"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/FacsHeadConsistency/FacsHeadConsistency.lua",
+    "bytes": 1878,
+    "sha256": "05768e76542cc57f8d216d01d1b518e220fd0d3aa68f5277d58ae53c04e65b7b"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/FacsHeadConsistency/README.md",
+    "bytes": 116,
+    "sha256": "b37165f702d4b72731d4941e53a1451ddfc6509828801f93f7c3e80520bf1a46"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/FacsJointBoundsValid/FacsJointBoundsValid.lua",
+    "bytes": 2393,
+    "sha256": "073f10cc34526a9a6b8ac20a9f4a73aa70c7c752c488259cb580564677816f16"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/FacsJointCountBounded/FacsJointCountBounded.lua",
+    "bytes": 1509,
+    "sha256": "84bf612a089fccaba9c0d2a4a644a4bfbe1ab2c9c877b99a28fa938a7dde3854"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/FacsJointCountBounded/README.md",
+    "bytes": 151,
+    "sha256": "4c5aa88b8b551260c01fbd7393951df2f906ba43c8fbcdc7b7e7e2322443f6e2"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/FacsNotDrivingSchema/FacsNotDrivingSchema.lua",
+    "bytes": 1301,
+    "sha256": "da26b87dedd70dc2d156fe315c48102e663994b32b77851f5965ab45f5938108"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/HrdBonesFollowSchema/HrdBonesFollowSchema.lua",
+    "bytes": 6806,
+    "sha256": "2e41edd9f14f2fb90ec0818dba35b2e5594539b9a3dd041db2e832fe9363c80a"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/HrdBonesFollowSchema/README.md",
+    "bytes": 579,
+    "sha256": "7a2b06c01cb744340fdfb037fd524e4ef1a1f555b58d408f8f92a366340d2392"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/HrdPropertiesSensible/HrdPropertiesSensible.lua",
+    "bytes": 9256,
+    "sha256": "142db8459890f1ca82eb64d7c184e5239a6dae54b3d217649372723c501db8e6"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/HrdPropertiesSensible/README.md",
+    "bytes": 721,
+    "sha256": "dd8f85992c13a6478f5ca57af8481755dc1fa120f54cfd937c60c71efdcab2f8"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/HSRAssetStructureValid/HSRAssetStructureValid.lua",
+    "bytes": 1413,
+    "sha256": "8a1b774eaeb4c76f15cea92d43ecf759f487a8821701319038caa0ed20ee0325"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/HSRMeshIdsMatch/HSRMeshIdsMatch.lua",
+    "bytes": 3863,
+    "sha256": "e3f545d07a38d108b4fdf625bb00f7c09ed6559ef2502cf314ed7d7afaf8cd38"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/IndividualMeshPartBoundsValid/IndividualMeshPartBoundsValid.lua",
+    "bytes": 2558,
+    "sha256": "f54a0653f069d2a2a3e4ce05e470cf3c6b96ea53b8706c0554c50e4a20245ff8"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/InstanceTreeMatchesSchema/InstanceTreeMatchesSchema.lua",
+    "bytes": 1596,
+    "sha256": "33eaefe87bab57f220e4b98f3f8dfb44a371f2d2d0172e64c14bdd55ec73fb28"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/JointRotationAttachmentsLimited/JointRotationAttachmentsLimited.lua",
+    "bytes": 3963,
+    "sha256": "7ee02b67e86092076a634b1b66f0d78f34b37dae2281bbd854e1c94c6418b163"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/JointRotationAttachmentsLimited/README.md",
+    "bytes": 395,
+    "sha256": "5ca92ebe534fd6e4d830f649a90dc5de1f6c16e225f393338965a67646b54938"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/LCDeformationWithinBounds/LCDeformationWithinBounds.lua",
+    "bytes": 3003,
+    "sha256": "9f027f4d02aeb18cb85422a7e6c53aa6b021ceab00460d6f8025e1b4575bb5a3"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/LCSkinnedToSchema/LCSkinnedToSchema.lua",
+    "bytes": 3811,
+    "sha256": "b376521398902991c120a16550beee9a6433fb8ee9c6d20aa053f6de68f1c0cc"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/LCSkinnedToSchema/README.md",
+    "bytes": 308,
+    "sha256": "9f013ab7e69a0adebffe12ae3b6e9e18a329e5b4398b8a66215df3620c71d86a"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/LCWithinRenderBounds/LCWithinRenderBounds.lua",
+    "bytes": 2492,
+    "sha256": "2d3d17c5ddc0232297f41f2514e61cad2d1f38e939661b93ea454330f96bfabe"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/LeaderSkinnedVertsNearCageIslands/LeaderSkinnedVertsNearCageIslands.lua",
+    "bytes": 1901,
+    "sha256": "990e796cc5d89ebb6e887e8241ded75d9816900bd08fac271886796b2000e86e"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/LegsSeparated/LegsSeparated.lua",
+    "bytes": 7444,
+    "sha256": "68849b78c9c8c3da07ddfc964e4cc92ef768672a333e1200e84fd940d703527f"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/MakeupDecalValid/MakeupDecalValid.lua",
+    "bytes": 9919,
+    "sha256": "c409692b92a752deb8797f6aef1d44eb04bf62f5e1781ab356359eadf1be04b8"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/MaterialsAllowed/MaterialsAllowed.lua",
+    "bytes": 1791,
+    "sha256": "b2362f7136e96994b4adf5ded78c27b3de8f88af467f3f862b00ee6ab583ff84"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/MeshBoundsValid/MeshBoundsValid.lua",
+    "bytes": 9964,
+    "sha256": "f32ad09d7030cce7ab1fd4c5d186484e3f41756a68e4e046cd3cce130b0adcb1"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/MeshSizePropertyCorrect/MeshSizePropertyCorrect.lua",
+    "bytes": 3824,
+    "sha256": "cde12a8acee2dbf79c7f2cba48c7186404c74994e4ed2f2077515a6f245cc08f"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/MoveableAttachmentsExist/MoveableAttachmentsExist.lua",
+    "bytes": 1576,
+    "sha256": "189c20ba0faf428f68c067e807c2e13434d60d885a556bc5e753a1223721942f"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/MoveableAttachmentsExist/README.md",
+    "bytes": 171,
+    "sha256": "0c0672b0a9f9a2268960609b410d780b80f531f46fbde965e138a566361d6aa2"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/NoCoplanarTriangles/NoCoplanarTriangles.lua",
+    "bytes": 3132,
+    "sha256": "887c26317ee206a2afd091c6cd98fee3771ad2eac94776ba301edfbab9bd24f6"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/NoExtraTags/NoExtraTags.lua",
+    "bytes": 2059,
+    "sha256": "56fd69bd3aa514d1dad3e304bdef84cc0f0d04f61027af45e80cfb18d3633a3f"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/NoFACSOverrideData/NoFACSOverrideData.lua",
+    "bytes": 948,
+    "sha256": "353efbbd3510b5d6549f2159380ed20cf4d244055a27d6d1061752123e15b363"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/NoFACSOverrideData/README.md",
+    "bytes": 75,
+    "sha256": "0460c7e0ce7aa7f5924ea87b77e6a62f5e1821eaa0ed0205380fcb760f0f5d0e"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/NoMeshBelowFeet/NoMeshBelowFeet.lua",
+    "bytes": 3803,
+    "sha256": "6389657ea52d5a59b0457eab416b97a5f890a152b48b4cfa447198a9c6cc6cca"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/PoseCorrect/PoseCorrect.lua",
+    "bytes": 4613,
+    "sha256": "8c90d9da28ec481bfa6cde480975d5fabab4d88367bda96999aaab26b551b81f"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/PropertiesSensible/describeProblematicProperties.lua",
+    "bytes": 886,
+    "sha256": "25324db0443ce9b6c3363ffdc879448b0d27bef60e2c59ecb8bd824f1117eb8b"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/PropertiesSensible/PropertiesSensible.lua",
+    "bytes": 4630,
+    "sha256": "9adeb92146b84fe71bc9f488b047d31b0bedcf3c3bcccb03eee502fb4f73422a"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/PropertyRequirementsValid/PropertyRequirementsValid.lua",
+    "bytes": 6444,
+    "sha256": "d4282e1229b548c6499bb654a1ad08bfac1f6797770b968afbadaa9519705400"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/RigidSkinnedToSchema/README.md",
+    "bytes": 123,
+    "sha256": "077abeb07b70ebad3e9c37adc3086e03cdbe3172ad48dfd7913c531d3eb86e4c"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/RigidSkinnedToSchema/RigidSkinnedToSchema.lua",
+    "bytes": 1061,
+    "sha256": "cfa8636c45ebb3e539f4d71facf89ad097d400f4f079a7c875722ed34a633463"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/ScaleTypeValid/ScaleTypeValid.lua",
+    "bytes": 1286,
+    "sha256": "bab77b811758af1528ff8f0dc21d75f677d1be3bdfe12aca9cd79ebd2904f0a3"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/SerializedAssetSizeBounded/SerializedAssetSizeBounded.lua",
+    "bytes": 3769,
+    "sha256": "9e4d5df2495e772a0c91d0e71812a8c6cb5ae4dd22298bbfb3f4703caf7c7b29"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/SingleInstanceSelected/README.md",
+    "bytes": 390,
+    "sha256": "8ef0aa1926f45a4e9c55381062216a6ca975d53204842cd4758dcebb14021756"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/SingleInstanceSelected/SingleInstanceSelected.lua",
+    "bytes": 2799,
+    "sha256": "e5522b8f18d28a0be35c78ac235764aaa5d0c98ef470e861423bd3d85d89edce"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/SurfaceAppearanceOpacityValid/SurfaceAppearanceOpacityValid.lua",
+    "bytes": 2891,
+    "sha256": "521f15b1c71a4de98c16a7ced04fab5528a910cb11b8a0a469afe3c9521b7708"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/SurfaceAppearancePresent/SurfaceAppearancePresent.lua",
+    "bytes": 2410,
+    "sha256": "3592cf3cfc4b41735aff46287d34dca201a9caf4262c7d439841cec817896d18"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/SurfaceAppearanceTexturesBounded/SurfaceAppearanceTexturesBounded.lua",
+    "bytes": 4649,
+    "sha256": "377e181d3479d7870dbd8b904d2de4bf0069f53986f60f01389dc04f4b01c666"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/SurfaceAreaBounded/SurfaceAreaBounded.lua",
+    "bytes": 1436,
+    "sha256": "415453b17599ef1e6851296d93fb611ef84acc4d850b1058cdf1141b4341a4dc"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/TexturePackConsistent/TexturePackConsistent.lua",
+    "bytes": 4547,
+    "sha256": "c116737a257c76d63633e9274ecbb83bad458bd33c0d420f7098667238fbd358"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/TextureSizeBounded/TextureSizeBounded.lua",
+    "bytes": 5062,
+    "sha256": "9c0950e3de6b7eb59d304670d35a32bd5f30a49fc65458e56ba65cfa6044c60c"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/ThumbnailConfigValid/ThumbnailConfigValid.lua",
+    "bytes": 3078,
+    "sha256": "f7f243e236d73c8145b5337ddb083e891dd0a99a55c7fdf09fb858f5e063f7db"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/TposeAdjustmentSensible/README.md",
+    "bytes": 112,
+    "sha256": "fb0926cf346d89b00f67c053bb9f8a572d37d97822543e6f0de868a89f11ded8"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/TposeAdjustmentSensible/TposeAdjustmentSensible.lua",
+    "bytes": 4796,
+    "sha256": "7c62bac358a5542f263a1aaa1e184feaf6f8691ba0445e505c20d8ba2dbb6f67"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/TriangleAreaValid/TriangleAreaValid.lua",
+    "bytes": 1541,
+    "sha256": "df89befdae58ba789731e50815bc6d3b8060528c5320402b7fe623ee2a3ccd1c"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/TriangleCountBounded/TriangleCountBounded.lua",
+    "bytes": 2759,
+    "sha256": "f4da56386a70ac962229faa8a56f2f82c2a275f1e54f574fee21bd9c1bd012c2"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/VertexColorsOpaque/VertexColorsOpaque.lua",
+    "bytes": 1830,
+    "sha256": "3b8cb9f821be0e0805605f10b4687e37ae90e5b563a20d0e4d658ef6b0aa830f"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/VertexDensityBounded/VertexDensityBounded.lua",
+    "bytes": 1217,
+    "sha256": "76f08093962214441392dd59697912077a735c1f618093bed6e33b104d794b26"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/VerticesNotCoincident/VerticesNotCoincident.lua",
+    "bytes": 1901,
+    "sha256": "d4c83e673f9d0d6e51ef42b2fb0cb88f1f7ac5b989e43f4214788a216373c36b"
+  },
+  {
+    "path": "sources/UGCValidation/validationFolders/WrapTextureValid/WrapTextureValid.lua",
+    "bytes": 6510,
+    "sha256": "e0a51b966121e5ae4042775c84470c81ac4b7d52acd291ba279429e261477805"
+  },
+  {
+    "path": "sources/UGCValidation/validationSystem/dataFetchModules/FetchAllDesiredData.lua",
+    "bytes": 4914,
+    "sha256": "c9cf28ae69bd3fba17eac592621b74a643d6698ae968036e9bb6e5dd95f9733b"
+  },
+  {
+    "path": "sources/UGCValidation/validationSystem/dataFetchModules/FetchContentIds.lua",
+    "bytes": 2136,
+    "sha256": "e4fd17e2326d3b402d5a000da6f08827d05cee6d76ca0a156059a2eb2de1e295"
+  },
+  {
+    "path": "sources/UGCValidation/validationSystem/dataFetchModules/FetchCurveAnimations.lua",
+    "bytes": 2833,
+    "sha256": "5114d4050f31ce887fa927c7fe849212411801219bc1d9d4b79789cf25fe9a73"
+  },
+  {
+    "path": "sources/UGCValidation/validationSystem/dataFetchModules/FetchCurveAnimBoneData.lua",
+    "bytes": 759,
+    "sha256": "db117fb15dfeeab32d76ce25be4cd2f3aa30571919d0ded0cdd70a0ed77ccc7e"
+  },
+  {
+    "path": "sources/UGCValidation/validationSystem/dataFetchModules/FetchCurveAnimComputedFrames.lua",
+    "bytes": 1668,
+    "sha256": "1b0659f0b3dcafa46f492a618c4a25d7cbff53d6d034cc60b87f5dac157680d3"
+  },
+  {
+    "path": "sources/UGCValidation/validationSystem/dataFetchModules/FetchEditables.lua",
+    "bytes": 8791,
+    "sha256": "4e8fe2c28bd0b3b6c225f56b17db080ba0ac58aee7a8f0b7730610bd130b7eb3"
+  },
+  {
+    "path": "sources/UGCValidation/validationSystem/dataFetchModules/FetchFullBodyPartsMetrics.lua",
+    "bytes": 1358,
+    "sha256": "6e1b7f3de136d5712b16d3997335acbff37060a445db6cc872357caad9dcf065"
+  },
+  {
+    "path": "sources/UGCValidation/validationSystem/dataFetchModules/FetchHSRAssets.lua",
+    "bytes": 1941,
+    "sha256": "bc0c705863ad22ce4f317e7545230691ffdb789be05581832f597ce012f79ff4"
+  },
+  {
+    "path": "sources/UGCValidation/validationSystem/ErrorSourceStrings.lua",
+    "bytes": 75967,
+    "sha256": "99be656edb218416fdd36aa16f7aaecd8aebd7ebba0abb80d821557c9082f522"
+  },
+  {
+    "path": "sources/UGCValidation/validationSystem/ValidationConstants.lua",
+    "bytes": 188,
+    "sha256": "7fd1f45add5f5f81010c590e4d9dc0d7c474ea01d20d753ea324745e75f995ab"
+  },
+  {
+    "path": "sources/UGCValidation/validationSystem/ValidationEnums.lua",
+    "bytes": 13987,
+    "sha256": "5463181dc19f2590a30d746f159e73aec4c8e0f24acbdce359e34b9be8074e13"
+  },
+  {
+    "path": "sources/UGCValidation/validationSystem/ValidationManager.lua",
+    "bytes": 30357,
+    "sha256": "eeb680f1cf85ffbf649e2b28c45e9984d093787af47036873c8b07b81c238dad"
+  },
+  {
+    "path": "sources/UGCValidation/validationSystem/ValidationModuleLoader.lua",
+    "bytes": 6351,
+    "sha256": "ea7e19bced8b68df9eb588861f6edbcbe692d7c6ccd43683ae72e40cf4c1049e"
+  },
+  {
+    "path": "sources/UGCValidation/validationSystem/ValidationReporter.lua",
+    "bytes": 5167,
+    "sha256": "4d7dfc3d88245eae6f872f5587f64a44394e38f9dbb2b19bc50e4b19c8d7bada"
+  },
+  {
+    "path": "sources/UGCValidation/validationSystem/ValidationTestWrapper.lua",
+    "bytes": 6093,
+    "sha256": "09ef832f7b00518178653204405db3db0bb96bc164e5942cb02f7811636ed8c2"
+  },
+  {
+    "path": "sources/UGCValidation/WrapTargetCageUVReferenceValues.lua",
+    "bytes": 57025,
+    "sha256": "f7901e80dcd22180ff57a6095d48b71925f40d92be639e21fdbd15bc6a46b92d"
+  }
+]

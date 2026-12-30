@@ -1,0 +1,73 @@
+local UGCValidationService = game:GetService("UGCValidationService")
+
+local root = script.Parent.Parent.Parent
+
+local Types = require(root.util.Types)
+local ValidationEnums = require(root.validationSystem.ValidationEnums)
+local ErrorSourceStrings = require(root.validationSystem.ErrorSourceStrings)
+
+local getEngineFeatureEngineUGCValidationLCOOB = require(root.flags.getEngineFeatureEngineUGCValidationLCOOB)
+
+local LCWithinRenderBounds = {}
+
+LCWithinRenderBounds.categories = {
+	ValidationEnums.UploadCategory.LAYERED_CLOTHING,
+	ValidationEnums.UploadCategory.EYEBROW_EYELASH,
+}
+LCWithinRenderBounds.requiredData = {}
+LCWithinRenderBounds.expectedFailures = {}
+
+LCWithinRenderBounds.run = function(reporter: Types.ValidationReporter, data: Types.SharedData)
+	-- Lifecycle-gated on consumerEnv: IEC-origin skips today and keeps skipping under VaaS (enabling it there is a follow-up).
+	if data.consumerConfig.consumerEnv == "IEC" then
+		return
+	end
+
+	local accessory = data.rootInstance
+
+	-- Engine-feature gate. Legacy returned FAIL when the engine feature was
+	-- disabled, so keep that verdict rather than silently passing. The driver
+	-- flag is versioned: look up FFlagUGCValidationLCOOB3 in Portal, not
+	-- FFlagUGCValidationLCOOB.
+	if not getEngineFeatureEngineUGCValidationLCOOB() then
+		reporter:fail(ErrorSourceStrings.Keys.LCWithinRenderBounds_EngineFeatureDisabled, {
+			accessoryName = accessory.Name,
+		})
+		return
+	end
+	local handle = accessory:FindFirstChild("Handle")
+	if not handle then
+		reporter:fail(ErrorSourceStrings.Keys.LCWithinRenderBounds_NoHandle, {
+			accessoryName = accessory.Name,
+		})
+		return
+	end
+
+	local wrapLayer = handle:FindFirstChildWhichIsA("WrapLayer")
+	if not wrapLayer then
+		reporter:fail(ErrorSourceStrings.Keys.LCWithinRenderBounds_NoWrapLayer, {
+			accessoryName = accessory.Name,
+		})
+		return
+	end
+
+	local typedWrapLayer = wrapLayer :: WrapLayer
+	if typedWrapLayer.MaxSize ~= Vector3.new(0, 0, 0) then
+		reporter:fail(ErrorSourceStrings.Keys.LCWithinRenderBounds_NonZeroMaxSize, {})
+		return
+	end
+	if typedWrapLayer.Offset ~= Vector3.new(0, 0, 0) then
+		reporter:fail(ErrorSourceStrings.Keys.LCWithinRenderBounds_NonZeroOffset, {})
+		return
+	end
+
+	local isOOB = (UGCValidationService :: any):IsDeformedLayeredClothingOutOfRenderBounds(accessory)
+
+	if isOOB then
+		reporter:fail(ErrorSourceStrings.Keys.LCWithinRenderBounds_OutOfBounds, {
+			accessoryName = accessory.Name,
+		})
+	end
+end
+
+return LCWithinRenderBounds :: Types.ValidationModule
