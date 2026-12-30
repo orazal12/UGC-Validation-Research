@@ -17,9 +17,11 @@ The native pass confirmed five method registrations, followed four UGC service c
 
 The [complete catalogue](ugc_validation_inventory.md) links each module to the preserved source snapshot. The [JSON inventory](ugc_validation_inventory.json) includes source hashes, extracted categories, data requirements, prerequisite checks, service references, and diagnostic keys. Its regular-expression extraction is an index, not a complete Luau parser or proof of runtime execution.
 
+[Browse all 469 Luau source files](LUA_SOURCE.md), including the helpers and rule definitions used by these checks.
+
 ## Pipeline
 
-`init.lua` exports `ValidateAsset` and `ValidateFinalizedBundle` from `validationSystem/ValidationManager.lua`. Legacy entry points remain present and route through `validation/validateInternal.lua` and specialized accessory/body validators. This build therefore contains both a newer modular framework and legacy validation paths; the presence of a module does not establish which path a particular Studio action uses.
+[`init.lua`](sources/UGCValidation/init.lua) exports `ValidateAsset` and `ValidateFinalizedBundle` from [`validationSystem/ValidationManager.lua`](sources/UGCValidation/validationSystem/ValidationManager.lua). Legacy entry points remain present and route through [`validation/validateInternal.lua`](sources/UGCValidation/validation/validateInternal.lua) and specialized accessory/body validators. This build therefore contains both a newer modular framework and legacy validation paths; the presence of a module does not establish which path a particular Studio action uses.
 
 ```mermaid
 flowchart TD
@@ -32,35 +34,35 @@ flowchart TD
     E --> G[Aggregate states, failures, warnings and diagnostic strings]
 ```
 
-`ValidationModuleLoader.lua` loads general modules from `validationFolders/` and quality modules from `assetQualityFolders/`. Modules declare categories, required and conditional data, prerequisite tests, a run function, and optional feature/shadow gates. Quality modules additionally receive required asset-quality data.
+[`ValidationModuleLoader.lua`](sources/UGCValidation/validationSystem/ValidationModuleLoader.lua) loads general modules from `validationFolders/` and quality modules from `assetQualityFolders/`. Modules declare categories, required and conditional data, prerequisite tests, a run function, and optional feature/shadow gates. Quality modules additionally receive required asset-quality data.
 
-`ValidationManager.lua` selects the applicable checks, constructs their prerequisite graph, and first runs `ExpectedRootSchema`. A schema failure returns results before the remaining checks. It fetches the requested shared data and schedules tests in layers. Asset-quality tests wait for their fetched summary. The result includes `pass`, `states`, `numFailures`, `numWarnings`, `failureMap`, `warningMap`, `relevantSourceStrings`, `ranIntoInternalError`, and an asset-quality job identifier.
+[`ValidationManager.lua`](sources/UGCValidation/validationSystem/ValidationManager.lua) selects the applicable checks, constructs their prerequisite graph, and first runs [`ExpectedRootSchema`](sources/UGCValidation/validationFolders/ExpectedRootSchema/ExpectedRootSchema.lua). A schema failure returns results before the remaining checks. It fetches the requested shared data and schedules tests in layers. Asset-quality tests wait for their fetched summary. The result includes `pass`, `states`, `numFailures`, `numWarnings`, `failureMap`, `warningMap`, `relevantSourceStrings`, `ranIntoInternalError`, and an asset-quality job identifier.
 
-`ValidationTestWrapper.lua` verifies prerequisite success and required data, handles quality-service error summaries, invokes a module under `pcall`, and completes its reporter. The states distinguish `PASS`, `FAIL`, `ERROR`, `TIMEOUT`, and `CANNOT_START`. Warnings and failed checks are separate concepts. For example, the shipped manifold quality consumer emits warnings rather than directly failing validation.
+[`ValidationTestWrapper.lua`](sources/UGCValidation/validationSystem/ValidationTestWrapper.lua) verifies prerequisite success and required data, handles quality-service error summaries, invokes a module under `pcall`, and completes its reporter. The states distinguish `PASS`, `FAIL`, `ERROR`, `TIMEOUT`, and `CANNOT_START`. Warnings and failed checks are separate concepts. For example, the shipped manifold quality consumer emits warnings rather than directly failing validation.
 
-Evidence: `init.lua:42`, `validationSystem/ValidationModuleLoader.lua:72`, `validationSystem/ValidationManager.lua:96`, `validationSystem/ValidationManager.lua:396`, `validationSystem/ValidationManager.lua:502`, and `validationSystem/ValidationTestWrapper.lua:78`.
+Evidence: [`init.lua:42`](sources/UGCValidation/init.lua#L42), [`validationSystem/ValidationModuleLoader.lua:72`](sources/UGCValidation/validationSystem/ValidationModuleLoader.lua#L72), [`validationSystem/ValidationManager.lua:96`](sources/UGCValidation/validationSystem/ValidationManager.lua#L96), [`validationSystem/ValidationManager.lua:396`](sources/UGCValidation/validationSystem/ValidationManager.lua#L396), [`validationSystem/ValidationManager.lua:502`](sources/UGCValidation/validationSystem/ValidationManager.lua#L502), and [`validationSystem/ValidationTestWrapper.lua:78`](sources/UGCValidation/validationSystem/ValidationTestWrapper.lua#L78).
 
 ## Confirmed check families
 
 | Family | Representative shipped modules | What the source establishes |
 |---|---|---|
-| Root and instance schema | `ExpectedRootSchema`, `SingleInstanceSelected`, `InstanceTreeMatchesSchema`, `PropertyRequirementsValid` | Checks selection/root shape, allowed instance organization, and required properties. |
-| Content dependencies | `DescendantIdsAllowed`, `DescendantIdsNotMissing`, `DescendantIdsPublished`, `ContentNotEditable` | Validates referenced content and publication/editability constraints. |
-| Geometry budgets | `TriangleCountBounded`, `TriangleAreaValid`, `VertexDensityBounded`, `SurfaceAreaBounded` | Combines native mesh measurements with category-specific acceptance logic. |
-| Dimensions and placement | `MeshBoundsValid`, `AssetBoundsValid`, `MeshSizePropertyCorrect`, `IndividualMeshPartBoundsValid`, `AttachmentBoundsValid` | Checks mesh and declared dimensions, placement, and attachment bounds. |
-| Mesh appearance | `VertexColorsOpaque`, `AssetOpacityValid`, `SurfaceAppearanceOpacityValid`, `MaterialsAllowed` | Applies vertex-color, transparency, material, and appearance rules. |
-| Texture budgets | `TextureSizeBounded`, `SurfaceAppearanceTexturesBounded`, `TexturePackConsistent` | Checks image dimensions and texture/map consistency. |
-| Cages and layering | `CageUVValuesCorrect`, `CageUVNoDuplicates`, `CageMeshDistanceBounded`, `LCWithinRenderBounds`, `VerticesNotCoincident` | Checks cage reference UVs, duplicate coordinates, spatial relationships, and coincident vertices. |
-| Rig and dynamic heads | `BodySkinnedToSchema`, `LCSkinnedToSchema`, `DynamicHeadFacsPresent`, `DynamicHeadControlsActive`, `FacsJointBoundsValid` | Checks skinning schema and facial animation/control data. |
-| Animations | The `CurveAnim*` modules, `AnimationWeightPositive`, `AnimationPackNoDuplicateIds` | Checks animation schemas, numerical data, duration/speed/bounds, and joint/bone relationships. |
-| Serialized payload budget | `SerializedAssetSizeBounded` | Measures serialized asset size against a category-specific maximum in its applicable consumer context. |
+| Root and instance schema | [`ExpectedRootSchema`](sources/UGCValidation/validationFolders/ExpectedRootSchema/ExpectedRootSchema.lua), [`SingleInstanceSelected`](sources/UGCValidation/validationFolders/SingleInstanceSelected/SingleInstanceSelected.lua), [`InstanceTreeMatchesSchema`](sources/UGCValidation/validationFolders/InstanceTreeMatchesSchema/InstanceTreeMatchesSchema.lua), [`PropertyRequirementsValid`](sources/UGCValidation/validationFolders/PropertyRequirementsValid/PropertyRequirementsValid.lua) | Checks selection/root shape, allowed instance organization, and required properties. |
+| Content dependencies | [`DescendantIdsAllowed`](sources/UGCValidation/validationFolders/DescendantIdsAllowed/DescendantIdsAllowed.lua), [`DescendantIdsNotMissing`](sources/UGCValidation/validationFolders/DescendantIdsNotMissing/DescendantIdsNotMissing.lua), [`DescendantIdsPublished`](sources/UGCValidation/validationFolders/DescendantIdsPublished/DescendantIdsPublished.lua), [`ContentNotEditable`](sources/UGCValidation/validationFolders/ContentNotEditable/ContentNotEditable.lua) | Validates referenced content and publication/editability constraints. |
+| Geometry budgets | [`TriangleCountBounded`](sources/UGCValidation/validationFolders/TriangleCountBounded/TriangleCountBounded.lua), [`TriangleAreaValid`](sources/UGCValidation/validationFolders/TriangleAreaValid/TriangleAreaValid.lua), [`VertexDensityBounded`](sources/UGCValidation/validationFolders/VertexDensityBounded/VertexDensityBounded.lua), [`SurfaceAreaBounded`](sources/UGCValidation/validationFolders/SurfaceAreaBounded/SurfaceAreaBounded.lua) | Combines native mesh measurements with category-specific acceptance logic. |
+| Dimensions and placement | [`MeshBoundsValid`](sources/UGCValidation/validationFolders/MeshBoundsValid/MeshBoundsValid.lua), [`AssetBoundsValid`](sources/UGCValidation/validationFolders/AssetBoundsValid/AssetBoundsValid.lua), [`MeshSizePropertyCorrect`](sources/UGCValidation/validationFolders/MeshSizePropertyCorrect/MeshSizePropertyCorrect.lua), [`IndividualMeshPartBoundsValid`](sources/UGCValidation/validationFolders/IndividualMeshPartBoundsValid/IndividualMeshPartBoundsValid.lua), [`AttachmentBoundsValid`](sources/UGCValidation/validationFolders/AttachmentBoundsValid/AttachmentBoundsValid.lua) | Checks mesh and declared dimensions, placement, and attachment bounds. |
+| Mesh appearance | [`VertexColorsOpaque`](sources/UGCValidation/validationFolders/VertexColorsOpaque/VertexColorsOpaque.lua), [`AssetOpacityValid`](sources/UGCValidation/validationFolders/AssetOpacityValid/AssetOpacityValid.lua), [`SurfaceAppearanceOpacityValid`](sources/UGCValidation/validationFolders/SurfaceAppearanceOpacityValid/SurfaceAppearanceOpacityValid.lua), [`MaterialsAllowed`](sources/UGCValidation/validationFolders/MaterialsAllowed/MaterialsAllowed.lua) | Applies vertex-color, transparency, material, and appearance rules. |
+| Texture budgets | [`TextureSizeBounded`](sources/UGCValidation/validationFolders/TextureSizeBounded/TextureSizeBounded.lua), [`SurfaceAppearanceTexturesBounded`](sources/UGCValidation/validationFolders/SurfaceAppearanceTexturesBounded/SurfaceAppearanceTexturesBounded.lua), [`TexturePackConsistent`](sources/UGCValidation/validationFolders/TexturePackConsistent/TexturePackConsistent.lua) | Checks image dimensions and texture/map consistency. |
+| Cages and layering | [`CageUVValuesCorrect`](sources/UGCValidation/validationFolders/CageUVValuesCorrect/CageUVValuesCorrect.lua), [`CageUVNoDuplicates`](sources/UGCValidation/validationFolders/CageUVNoDuplicates/CageUVNoDuplicates.lua), [`CageMeshDistanceBounded`](sources/UGCValidation/validationFolders/CageMeshDistanceBounded/CageMeshDistanceBounded.lua), [`LCWithinRenderBounds`](sources/UGCValidation/validationFolders/LCWithinRenderBounds/LCWithinRenderBounds.lua), [`VerticesNotCoincident`](sources/UGCValidation/validationFolders/VerticesNotCoincident/VerticesNotCoincident.lua) | Checks cage reference UVs, duplicate coordinates, spatial relationships, and coincident vertices. |
+| Rig and dynamic heads | [`BodySkinnedToSchema`](sources/UGCValidation/validationFolders/BodySkinnedToSchema/BodySkinnedToSchema.lua), [`LCSkinnedToSchema`](sources/UGCValidation/validationFolders/LCSkinnedToSchema/LCSkinnedToSchema.lua), [`DynamicHeadFacsPresent`](sources/UGCValidation/validationFolders/DynamicHeadFacsPresent/DynamicHeadFacsPresent.lua), [`DynamicHeadControlsActive`](sources/UGCValidation/validationFolders/DynamicHeadControlsActive/DynamicHeadControlsActive.lua), [`FacsJointBoundsValid`](sources/UGCValidation/validationFolders/FacsJointBoundsValid/FacsJointBoundsValid.lua) | Checks skinning schema and facial animation/control data. |
+| Animations | The `CurveAnim*` modules, [`AnimationWeightPositive`](sources/UGCValidation/validationFolders/AnimationWeightPositive/AnimationWeightPositive.lua), [`AnimationPackNoDuplicateIds`](sources/UGCValidation/validationFolders/AnimationPackNoDuplicateIds/AnimationPackNoDuplicateIds.lua) | Checks animation schemas, numerical data, duration/speed/bounds, and joint/bone relationships. |
+| Serialized payload budget | [`SerializedAssetSizeBounded`](sources/UGCValidation/validationFolders/SerializedAssetSizeBounded/SerializedAssetSizeBounded.lua) | Measures serialized asset size against a category-specific maximum in its applicable consumer context. |
 | Asset quality | 22 `Measure_*` consumer modules | Interprets externally obtained quality summaries for manifoldness, watertightness, intersections, UV bounds, texture metrics, cages, and other measurements. |
 
 ## Specific predicates recovered from shipped source
 
 ### Triangle counts
 
-`validationFolders/TriangleCountBounded/TriangleCountBounded.lua` calls `UGCValidationService:GetEditableMeshTriCount`.
+[`validationFolders/TriangleCountBounded/TriangleCountBounded.lua`](sources/UGCValidation/validationFolders/TriangleCountBounded/TriangleCountBounded.lua) calls `UGCValidationService:GetEditableMeshTriCount`.
 
 - Accessories: each render mesh fails when its triangle count exceeds `Constants.MAX_HAT_TRIANGLES`.
 - Torso/limbs and dynamic heads: render-mesh counts are summed for the asset type. Failure occurs above the configured per-type maximum plus its percentage tolerance.
@@ -70,31 +72,31 @@ The comparison and aggregation are visible in Luau; the native method provides t
 
 ### Texture dimensions
 
-`validationFolders/TextureSizeBounded/TextureSizeBounded.lua` reads image dimensions through `UGCValidationService:GetEditableImageSize`. It fails when **either** width or height exceeds the selected maximum. Loading failures produce a separate diagnostic.
+[`validationFolders/TextureSizeBounded/TextureSizeBounded.lua`](sources/UGCValidation/validationFolders/TextureSizeBounded/TextureSizeBounded.lua) reads image dimensions through `UGCValidationService:GetEditableImageSize`. It fails when **either** width or height exceeds the selected maximum. Loading failures produce a separate diagnostic.
 
 `ConstantsInterface.getTextureLimit` resolves limits by asset type and texture property, with a general fallback. It distinguishes maps such as ColorMap, MetalnessMap, NormalMap, and RoughnessMap. Body-part PBR maps and non-PBR direct textures are handled in this module; accessory SurfaceAppearance budgets have a separate validator.
 
 ### Vertex colors
 
-`validationFolders/VertexColorsOpaque/VertexColorsOpaque.lua` calls `ValidateEditableMeshVertColors(editableMesh, checkTransparency)` for every render mesh. The transparency argument is enabled for torso/limbs and dynamic heads. The source's documented intent is white vertex colors, with an additional transparency requirement for those body categories. A false result emits `VertexColors_NotOpaque`.
+[`validationFolders/VertexColorsOpaque/VertexColorsOpaque.lua`](sources/UGCValidation/validationFolders/VertexColorsOpaque/VertexColorsOpaque.lua) calls `ValidateEditableMeshVertColors(editableMesh, checkTransparency)` for every render mesh. The transparency argument is enabled for torso/limbs and dynamic heads. The source's documented intent is white vertex colors, with an additional transparency requirement for those body categories. A false result emits `VertexColors_NotOpaque`.
 
 ### Degenerate triangles and coplanar intersections
 
-`TriangleAreaValid` invokes `ValidateEditableMeshTriangleArea` on render meshes and available outer cages. A false result maps to `MeshGeometry_ZeroAreaTriangle`.
+[`TriangleAreaValid`](sources/UGCValidation/validationFolders/TriangleAreaValid/TriangleAreaValid.lua) invokes `ValidateEditableMeshTriangleArea` on render meshes and available outer cages. A false result maps to `MeshGeometry_ZeroAreaTriangle`.
 
-`NoCoplanarTriangles` computes an allowed intersection count as the floor of a configured percentage of triangle count, then invokes `IsEditableMeshNumCoplanarIntersectionsOverLimit` with the editable mesh and its scale. This describes the caller's interpretation; it does not by itself recover the native intersection algorithm or numerical tolerances.
+[`NoCoplanarTriangles`](sources/UGCValidation/validationFolders/NoCoplanarTriangles/NoCoplanarTriangles.lua) computes an allowed intersection count as the floor of a configured percentage of triangle count, then invokes `IsEditableMeshNumCoplanarIntersectionsOverLimit` with the editable mesh and its scale. This describes the caller's interpretation; it does not by itself recover the native intersection algorithm or numerical tolerances.
 
 ### Cage UVs and coincident vertices
 
-`CageUVNoDuplicates` combines the shipped reference UV values and calls `ValidateEditableMeshUVDuplicates` for inner and outer cages. It compares the returned count against a configured duplicate threshold.
+[`CageUVNoDuplicates`](sources/UGCValidation/validationFolders/CageUVNoDuplicates/CageUVNoDuplicates.lua) combines the shipped reference UV values and calls `ValidateEditableMeshUVDuplicates` for inner and outer cages. It compares the returned count against a configured duplicate threshold.
 
-`VerticesNotCoincident` calls `GetEditableMeshVerticesSimilarityRate` with unit scale. It floors the returned ratio multiplied by 100 and compares that percentage with a configured maximum. The distance metric behind the ratio is native and cannot be inferred solely from this caller.
+[`VerticesNotCoincident`](sources/UGCValidation/validationFolders/VerticesNotCoincident/VerticesNotCoincident.lua) calls `GetEditableMeshVerticesSimilarityRate` with unit scale. It floors the returned ratio multiplied by 100 and compares that percentage with a configured maximum. The distance metric behind the ratio is native and cannot be inferred solely from this caller.
 
 ## Where limits originate
 
 Many important limits are **not hard-coded numeric constants in these validators**.
 
-`util/ValidationRulesUtil.lua:36` caches `AvatarCreationService:GetValidationRules()`. `Constants.lua:29` obtains `MeshRules.AccessoryMaxTriangles`; `Constants.lua:31` obtains `TextureRules.MaxTextureSize`; the body-part triangle map at `Constants.lua:579` uses `MeshRules.BodyPartMaxTriangles` by asset type. `ConstantsInterface.lua:70` resolves per-map texture limits from the same rules object.
+[`util/ValidationRulesUtil.lua:36`](sources/UGCValidation/util/ValidationRulesUtil.lua#L36) caches `AvatarCreationService:GetValidationRules()`. [`Constants.lua:29`](sources/UGCValidation/Constants.lua#L29) obtains `MeshRules.AccessoryMaxTriangles`; [`Constants.lua:31`](sources/UGCValidation/Constants.lua#L31) obtains `TextureRules.MaxTextureSize`; the body-part triangle map at [`Constants.lua:579`](sources/UGCValidation/Constants.lua#L579) uses `MeshRules.BodyPartMaxTriangles` by asset type. [`ConstantsInterface.lua:70`](sources/UGCValidation/ConstantsInterface.lua#L70) resolves per-map texture limits from the same rules object.
 
 Consequently, this static investigation establishes the field names and comparisons, but does not claim a live value for those rule fields. It also does not treat a flag's source default as proof of its effective value in a running Studio or backend job.
 
@@ -130,7 +132,7 @@ No explicit epsilon threshold is visible in this function. This establishes the 
 
 The callback rejects a missing EditableMesh and selects a count-accessor path based on an internal feature value. One recovered accessor computes a stored counter plus twice another stored counter; another can return only the first counter. The semantic identities of those two internal counters were not established in this pass.
 
-The budget comparison is clearly visible in the shipped Luau `TriangleCountBounded` module. The recovered native callback does not itself contain the accessory maximum or the body-part tolerance comparison. This distinction prevents mistaking a measurement accessor for the entire validation rule.
+The budget comparison is clearly visible in the shipped Luau [`TriangleCountBounded`](sources/UGCValidation/validationFolders/TriangleCountBounded/TriangleCountBounded.lua) module. The recovered native callback does not itself contain the accessory maximum or the body-part tolerance comparison. This distinction prevents mistaking a measurement accessor for the entire validation rule.
 
 ### Coplanar intersections and validation rules
 
@@ -163,7 +165,7 @@ No test asset was supplied, no asset was uploaded, and no server-side acceptance
 
 `ValidationManager.fetchQualityResults` obtains a quality summary through `AssetQualityService`. Depending on supplied context, the code can work from a generated scene/glTF, a job ID, or a summary URL. It decodes returned JSON into `aqsSummaryData`, tracks fetch status and retries, and then permits the quality consumer modules to run.
 
-The shipped `Measure_Mesh_Manifold` module, for example, consumes a summary score and emits a warning when a part's score differs from 100. This is evidence about the **consumer**, not recovery of the quality service's mesh-analysis implementation.
+The shipped [`Measure_Mesh_Manifold`](sources/UGCValidation/assetQualityFolders/Measure_Mesh_Manifold/Measure_Mesh_Manifold.lua) module, for example, consumes a summary score and emits a warning when a part's score differs from 100. This is evidence about the **consumer**, not recovery of the quality service's mesh-analysis implementation.
 
 The source distinguishes Studio, backend, and in-experience consumer environments. No upload was performed in this investigation, and no backend acceptance or enforcement behavior was exercised. Passing an inspected local predicate is not evidence that an asset will be accepted by publication services.
 

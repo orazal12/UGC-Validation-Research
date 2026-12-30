@@ -4,6 +4,8 @@ Research into Roblox Studio's UGC validation pipeline, combining the validation 
 
 ## Findings and evidence
 
+[Read all 469 Luau files by folder](LUA_SOURCE.md) or jump to the [entry points](sources/UGCValidation/init.lua#L42) and [validation pipeline](sources/UGCValidation/validationSystem/ValidationManager.lua#L502).
+
 - [Analysis report](ugc_validation_analysis.md): pipeline, check families, recovered native predicates, addresses, and coverage limits.
 - [Module catalogue](ugc_validation_inventory.md): 103 general checks and 22 asset-quality consumers, linked to the preserved source.
 - [Machine-readable inventory](ugc_validation_inventory.json): module metadata, data dependencies, native service references, diagnostic keys, and hashes.
